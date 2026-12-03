@@ -1,0 +1,58 @@
+# Voice Memo Bot — standing SOP (all rules to date)
+
+Compiled 2026-12-03 from AGNG Posting `docs/SOP_CURRENT.md` (rules t3072u, t3116u, t3139u, t3475u–t3489u, t3550u, t3560u–t3578u), `docs/SCHEDULE_RULES.md`, `PARALLEL_FEED_FROM_109.md`, `PHOTO_POOL.md`, and Edgar's GAR-72 call. Reference copies are in `docs/engine-sop/`.
+
+## 0. Modes
+- **Write-forward only.** Never delete, overwrite or rewrite history. New facts are appended (new ledger rows, new commits). No force-push.
+- **Maximum rigor.** Never claim POSTED, GREEN or LIVE without a verified permalink and an observed playback check. Every mirror is SHA-256 verified.
+- Never touch `AG_NG_GITHUB_TOKEN`. Never type passwords, never extract cookies/session tokens, never write to iCloud from a posting lane.
+
+## 1. Queue
+- Strict catalog order (`data/ARCHIVE_CATALOG.csv` positions). No random picks.
+- **Resume from the last posted memo only**: the next memo is the first catalog position after the last in-order posted memo (seed: 158 → **159**).
+- **Never re-post** a memo on a platform that already has it (`data/posted-memos.json`, plus every engine ledger). `scripts/preflight.py` refuses it.
+- Owner holds stay held until Edgar decides: **91** (caption/transcript problem), **99** (1.15 s silence), **119** (already live on 5 platforms), **16** owner-skipped (near-silent; live on Facebook only). Pre-post ID-scan holds are added automatically (SSN/ITIN/card patterns; the number is never logged).
+- Unposted gaps below the frontier (**141**, **155**) need Edgar's call before they are posted out of order.
+
+## 2. Platforms (8, in this order) and hosts
+1. X @pornotheologist — Mini
+2. Facebook page AntiGod NotGod (page only) — Studio/Mini
+3. Instagram @pure_atheologist — **Studio**
+4. Instagram @edgar.dela.cruz — **Mini**
+5. Threads @pure_atheologist — Mini
+6. Bluesky edgarinthemoment.bsky.social — Studio (API)
+7. Truth Social @daidalos — Studio/Mini
+8. YouTube @Daidalos_Zeus — Studio
+Instagram runs in parallel: **Mini = @edgar.dela.cruz, Studio = @pure_atheologist**. One Chrome posting session per browser profile at a time.
+
+## 3. Captions
+- Verbatim, word-for-word transcript in Edgar's voice; never a summary; no hashtags added.
+- Anonymize only Lionel, Samantha, Christine Stevens, Judge Tricia Dare (never mention Samantha publicly).
+- **Instagram** and **Truth Social**: cut at a word boundary ending with "et cetera" when over the limit (IG 2,200). Truth Social: part 1 only, **no reply threads**.
+- **Threads** and **Bluesky**: threaded with the minimal number of parts, full verbatim transcript (Threads ≤500 chars/part, Bluesky ≤300 chars/part numbered i/n, video on the first post).
+- **Threads**: if the video is over 5:00, post a **text-only thread** (never skip, never truncate).
+- X: one long post. Facebook: Reel if it accepts the full video, otherwise a regular page video; never truncate.
+- YouTube: title from catalog (≤100 chars), description verbatim (≤5,000, "et cetera" cut). Never click Verify.
+
+## 4. Visuals (memo 109 onward)
+- Random photo **or** video from the Studio photo pool (`~/tmp/vm-posts/photo-pool/`, NudeNet-filtered, global no-reuse ledger, even spread).
+- Video clips are **muted** and **looped to the full memo length**; Edgar's voice is the audio; the **verbatim text overlay** runs on screen. 1080p.
+- No nudity of any kind: no nipples, no buttocks, no artistic nudes.
+- Never show Lionel, Samantha, Christine Stevens, Judge Tricia Dare or Joy Dominick.
+- Videos only (no text-only posts except the Threads >5:00 rule).
+
+## 5. Pacing and stops
+- Minimum spacing per platform (engine default 8 min).
+- **Batch of 200 memos → 8-hour break** (engine also enforces 100 posts/platform → 8 h break). Batch 1 runs from 134 with cap 200; after batch 1 a six-day break.
+- Every 10 memos: reconcile all platforms and catch up laggards before the next ten; no platform drifts >10 memos behind.
+- **Rate limit / warning / block / verification prompt → stop that platform and archive its backlog**; when the limit lifts, catch up at **10 per day for 6 days**. Never force a rate-limited platform.
+- Mini keeps the 5 GB free-disk floor; never stage large media on the Mini when it is below it.
+
+## 6. Reporting
+- One **8-platform rundown per memo**, only once the memo is live on every non-rate-limited platform: each platform with its link or the reason it is missing. Sequential memo order. No piecemeal updates, no second rundown for an already-reported memo.
+
+## 7. Playable commands
+- `AGNG app: post next` → next 1 memo in order.
+- `post next N` → next N memos.
+- `post <memo#>` → that memo only, after preflight (refuses held/posted).
+- `post the 200 memos` → a 200-memo batch from the current start, then the 8-hour break.

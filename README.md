@@ -1,0 +1,35 @@
+# Voice Memo Bot (`voice-memo-bot`)
+
+Dedicated lane/app for Edgar de la Cruz's voice-memo posting workflow, split out of the main GbotAR0 chat (GAR-72, live call 2026-12-03 7:58 AM ET, America/Detroit).
+
+It is a **thin, lean wrapper**: it holds the rules, the verified posted ledger, the next queue and a pre-flight guard. The canonical posting engine stays **AGNG Posting** (`~/Desktop/AGNG-Posting/` on the Mac Studio = master, Mac Mini = X / IG / Threads lanes). No video or audio media lives in this repo.
+
+## Where it lives (write-forward mirrors)
+| Host | Path | Role |
+|---|---|---|
+| Mac Studio `46e57831` | `~/Desktop/voice-memo-bot` | canonical |
+| Box | `/workspace/voice-memo-bot` | mirror |
+| MacBook Air `9a4a92f7` | `~/Desktop/voice-memo-bot` | mirror |
+| Mac Mini `ec55850d` | `~/Desktop/voice-memo-bot` | lean mirror (code + manifests only, < 5 MB) |
+| GitHub | `de0la0cruz/voice-memo-bot` (private), branch `main` | tree |
+
+Linked to GbotAR0 through `GbotAR0/apps/voice-memo-bot-link.json` (no shared git history; AGNG2 history is never merged in).
+
+## Status at seed time (verified, see `data/POSTED-MEMOS.md`)
+- Catalog: **2,312** voice memos (`data/ARCHIVE_CATALOG.csv`).
+- Live on at least one platform: **157** memos. Never posted anywhere: **2,155**.
+- Last in-order memo posted: **158** "Traffic and freedom" (Nov 26, 2026). Early out-of-order posts: 195, 252, 254.
+- **Next to post: memo 159** "Discourse on western civilization". Queue: `data/next-queue.json` (2,151 memos; holds 91/99 and unposted gaps 141/155 kept aside for Edgar).
+- Ledger freshness: newest POSTED receipt in any ledger is Nov 26, 2026, 3:51 PM ET; nothing newer found on Studio, Mini or box at the Dec 3 audit.
+
+## Commands (`scripts/vmb.py`, Python 3 stdlib only)
+```
+python3 scripts/vmb.py status                 # ledger summary
+python3 scripts/vmb.py next [N]               # next N memos in strict order
+python3 scripts/vmb.py preflight <memo#> [platform...]   # refuse anything already posted / held
+python3 scripts/vmb.py plan "AGNG app: post next 10"     # parse a playable command into a checked plan
+python3 scripts/vmb.py verify                 # check SHA256SUMS
+```
+Playable commands Edgar uses: `AGNG app: post next`, `post next N`, `post <memo#>`, `post the 200 memos`. `vmb.py plan` turns them into a pre-flighted plan and hands it to the AGNG Posting engine (`app.py --dryrun …`, then LIVE only through the engine's own `state/control/LIVE` gate). This repo never posts by itself.
+
+See `SOP.md` for every standing rule.
