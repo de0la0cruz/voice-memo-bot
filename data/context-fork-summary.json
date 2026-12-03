@@ -1,0 +1,100 @@
+{
+ "compiled_et": "2026-12-03 ~08:15 America/Detroit",
+ "stream": "GAR-73 Stream B",
+ "mode": "read-only sweep",
+ "catalog_total": 2312,
+ "catalog_evidence": [
+  "Mini CloudRecordings.db ZCLOUDRECORDING=2312",
+  "box ARCHIVE_CATALOG.csv=2312 rows",
+  "iCloud ALL_VOICE_MEMOS.txt header ALL 2312"
+ ],
+ "transcript_status": {
+  "DONE": 2294,
+  "DONE_TRANSCRIBED_FINAL_BUILD": 1,
+  "SKIPPED_NO_SPEECH": 9,
+  "UNRECOVERABLE": 8
+ },
+ "posted_countable_x_or_igpure": 156,
+ "posted_any_platform": 157,
+ "posted_set": "1-158 except 16,91,99,141,155; plus 195,252,254",
+ "fb_only": [
+  16
+ ],
+ "batch1": {
+  "count": 156,
+  "cap": 200,
+  "left_to_cap": 44
+ },
+ "remaining_not_countably_posted": 2156,
+ "remaining_forward": 2151,
+ "backfills": [
+  16,
+  91,
+  99,
+  141,
+  155
+ ],
+ "resume_memo": 159,
+ "skip_when_reached": [
+  195,
+  252,
+  254
+ ],
+ "last_posted": {
+  "memo": 158,
+  "et": "2026-11-26 15:44-15:51"
+ },
+ "per_platform_posted": {
+  "x": 156,
+  "facebook": 137,
+  "instagram_pure_atheologist": 156,
+  "instagram_edgar.dela.cruz": 127,
+  "threads": 151,
+  "bluesky": 58,
+  "truthsocial": 85,
+  "youtube": 0
+ },
+ "owed_1_158": {
+  "facebook": 20,
+  "instagram_edgar.dela.cruz": 29,
+  "threads": 4,
+  "bluesky": 95,
+  "truthsocial": 68,
+  "youtube": 153,
+  "x": 0,
+  "instagram_pure_atheologist": 0
+ },
+ "holds": {
+  "vm_holds": [
+   91,
+   99,
+   119
+  ],
+  "vm_include": [
+   16,
+   136
+  ],
+  "pack_failed": [
+   141,
+   155
+  ]
+ },
+ "blockers": [
+  "owner pause 2026-11-26 ~14:41 ET",
+  "rhizome_first gate (rh 25/100 most platforms)",
+  "facebook STOP advanced protection",
+  "ig_edgar STOP/disabled",
+  "bluesky daily_vid_limit",
+  "youtube STOP",
+  "truth sign-in/disabled",
+  "mini disk < 5GB floor (ENOSPC 2026-12-02)"
+ ],
+ "discrepancies": [
+  "GAR-21 115/200 not found on any host; apps show 156/200",
+  "vm_include is [16,136] not 16/91/136"
+ ],
+ "files": {
+  "context_fork": "/workspace/voice-memo-bot-staging/CONTEXT-FORK-COMPILED.md",
+  "summary": "/workspace/voice-memo-bot-staging/context-fork-summary.json"
+ }
+}
