@@ -169,3 +169,14 @@ Six platforms complete (X, FB, both IGs, Threads, Truth): 57 memos. X + FB + bot
 5. Then go forward from **memo 159** in strict catalog order. The batch-1 cap is reached at 44 more countable memos (156 → 200). Then take the break.
 6. Backfill 16, 141 and 155 when their packs are ready. Keep 91, 99 and 119 held unless Edgar releases them.
 7. Send rundown-only reports. Write-forward only.
+
+---
+
+## Verified Cross-Audit Addendum (2026-12-03)
+Full verified edition: `docs/CONTEXT-FORK-VERIFIED.md` (cross-audited against the repo ledger, box `posted.jsonl`, and engine SOPs; the text above is preserved unchanged). Key verified deltas:
+- **X 155 vs 156 and Bluesky 57 vs 58**: both differ by exactly memo 1 ("The Metrics Of Brené Brown"). An X post (vm002-verbatim) and a POSTED_BROKEN Bluesky post exist from the early Nov 24 hand-posts; the repo ledger lists memo 1 as X skipped / Bluesky queued. Do not repost either; append a corrected ledger row rather than editing. Countable batch-1 = 156/200; the "115/200" GAR-21 figure was a Nov 25 ~9 PM ET snapshot.
+- **Memo 119 SAFETY FLAG**: its video visibly exposed a full SSN and is live on X, Facebook, IG @pure_atheologist, Bluesky and Truth Social. Whether to take those posts down is Edgar's decision; no action taken. Keep 119 held.
+- **Break after batch 1**: Edgar restored the post-batch pause to **8 hours** on Nov 26 (~11:46 PM ET); engine settings still carry `batch1_done_break_days 6` and `SOP.md`/`README.md` still say six days. Pending Edgar's confirmation.
+- **Gaps 141 and 155** never packed (repetition-loop QFAIL, Nov 25); `scripts/preflight.py` now refuses them ("unposted gap pending Edgar decision"). 16 was re-included (`vm_include [16, 136]`, Facebook only); 91/99/119 stay held.
+- **Current routing is `docs/engine-sop/platforms.json`**: IG @pure_atheologist on Studio, IG @edgar.dela.cruz on Mini, Facebook listed on Mini, X/Threads on Mini, Bluesky on Studio via API. Older HELP/SCHEDULE_RULES text differs.
+- **8 active blockers**: Edgar's Nov 26 pause; Rhizome-first gate (~25/100); Facebook Advanced Protection STOP; IG edgar STOP/disabled; Bluesky daily video limit; YouTube STOP; Truth Social sign-in; Mini disk below the 5 GB floor. No post has been made since Nov 26, 3:51 PM ET and none is authorized until Edgar says go.

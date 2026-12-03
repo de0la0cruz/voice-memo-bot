@@ -4,6 +4,7 @@ import json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLATFORMS = ['x','facebook','instagram_pure_atheologist','instagram_edgar.dela.cruz','threads','bluesky','truthsocial','youtube']
 HOLDS = {91, 99, 119, 16}
+GAPS = {141, 155}  # never packed; need Edgar's decision before any out-of-order post
 
 def load():
     return json.load(open(os.path.join(ROOT, 'data', 'posted-memos.json'), encoding='utf-8'))
@@ -15,6 +16,7 @@ def check(memo, platforms=None):
     for p in platforms:
         if p not in PLATFORMS: out[p] = 'REFUSE: unknown platform'; continue
         if memo in HOLDS: out[p] = 'REFUSE: owner hold/skip'; continue
+        if memo in GAPS: out[p] = 'REFUSE: unposted gap pending Edgar decision'; continue
         m = idx.get(memo)
         if m and p in m['posted']:
             out[p] = 'REFUSE: already posted ' + (m['posted'][p].get('url') or '(no url)')

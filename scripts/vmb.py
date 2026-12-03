@@ -19,7 +19,7 @@ def nxt(n=1):
 def plan(cmd):
     c = cmd.lower().replace('agng app:', '').strip()
     if m := re.fullmatch(r'post next(?: (\d+))?', c): memos = [x['memo'] for x in j('next-queue.json')['queue'][: int(m.group(1) or 1)]]
-    elif c == 'post the 200 memos': memos = [x['memo'] for x in j('next-queue.json')['queue'][:200]]
+    elif re.fullmatch(r'post the 200 memos(?: \(complete posting progress\))?(?: on all available platforms per sop)?', c): memos = [x['memo'] for x in j('next-queue.json')['queue'][:200]]
     elif m := re.fullmatch(r'post (\d+)', c): memos = [int(m.group(1))]
     else: print('unknown command:', cmd); return 2
     ok = []
@@ -44,7 +44,7 @@ if __name__ == '__main__':
     a = sys.argv[1:] or ['status']
     if a[0] == 'status': status()
     elif a[0] == 'next': nxt(int(a[1]) if len(a) > 1 else 1)
-    elif a[0] == 'preflight': sys.argv = ['preflight.py'] + a[1:]; r = preflight.check(int(a[1]), a[2:] or None); [print(f'{k:28s} {v}') for k, v in r.items()]
+    elif a[0] == 'preflight': sys.argv = ['preflight.py'] + a[1:]; r = preflight.check(int(a[1]), a[2:] or None); [print(f'{k:28s} {v}') for k, v in r.items()]; sys.exit(0 if all(v.startswith('OK') for v in r.values()) else 1)
     elif a[0] == 'plan': sys.exit(plan(' '.join(a[1:])))
     elif a[0] == 'verify': sys.exit(verify())
     else: print(__doc__)
