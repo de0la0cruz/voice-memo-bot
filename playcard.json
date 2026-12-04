@@ -119,13 +119,13 @@
       "mode": "write-forward"
     },
     {
-      "id": 201,
+      "id": 109,
       "cmd": "vmb.voice.config",
       "summary": "Print the ElevenLabs AI Creator voice defaults (python3 scripts/vmb.py voice); generated voiceover = ElevenLabs via Chrome, female/male FR/EN as specified; memos keep Edgar's original voice",
       "mode": "read"
     },
     {
-      "id": 202,
+      "id": 110,
       "cmd": "vmb.voice.check <job>",
       "summary": "Gate: confirm a generated voiceover job specifies gender+language (ask if not) and is not a voice memo being re-voiced without Edgar's explicit ask",
       "mode": "gate"
