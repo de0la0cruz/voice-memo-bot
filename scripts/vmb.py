@@ -32,6 +32,9 @@ def plan(cmd):
     print('LIVE posting happens only through the engine\'s own state/control/LIVE gate.')
     return 0
 
+def voice():
+    print(json.dumps(j('voice-config.json'), indent=2, ensure_ascii=False)); return 0
+
 def verify():
     bad = 0
     for line in open(os.path.join(ROOT, 'SHA256SUMS')):
@@ -46,5 +49,6 @@ if __name__ == '__main__':
     elif a[0] == 'next': nxt(int(a[1]) if len(a) > 1 else 1)
     elif a[0] == 'preflight': sys.argv = ['preflight.py'] + a[1:]; r = preflight.check(int(a[1]), a[2:] or None); [print(f'{k:28s} {v}') for k, v in r.items()]; sys.exit(0 if all(v.startswith('OK') for v in r.values()) else 1)
     elif a[0] == 'plan': sys.exit(plan(' '.join(a[1:])))
+    elif a[0] == 'voice': sys.exit(voice())
     elif a[0] == 'verify': sys.exit(verify())
     else: print(__doc__)

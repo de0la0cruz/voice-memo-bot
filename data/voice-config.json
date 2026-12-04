@@ -1,0 +1,18 @@
+{
+  "schema": "voice-memo-bot.voice-config/v1",
+  "effective": "2026-12-03",
+  "source": "Edgar de la Cruz group-chat instruction 2026-12-03",
+  "generated_voiceover": {
+    "engine": "elevenlabs",
+    "plan": "Creator",
+    "access": "Chrome (signed-in session on the rendering host; no API key or cookies in git)",
+    "gender": "female|male, as specified per job (ask if unspecified)",
+    "languages": ["fr", "en"],
+    "replaces": "macOS Daniel TTS (say) for AGNG/Spark text-to-video and generated podcast/video audio"
+  },
+  "voice_memos": {
+    "engine": "original-recording",
+    "note": "Edgar's own recorded voice is preserved for every voice memo (incl. 109+) unless Edgar explicitly asks to re-voice a specific memo."
+  },
+  "doc": "docs/SOP-ELEVENLABS-VOICE.md"
+}

@@ -56,3 +56,8 @@ Instagram runs in parallel: **Mini = @edgar.dela.cruz, Studio = @pure_atheologis
 - `post next N` → next N memos.
 - `post <memo#>` → that memo only, after preflight (refuses held/posted).
 - `post the 200 memos` → a 200-memo batch from the current start, then the 8-hour break.
+
+## 8. Voice engine — ElevenLabs AI Creator (added 2026-12-03, write-forward)
+- All **generated** video/podcast voiceover (AGNG/Spark text-to-video, narrated posts, podcast intros/outros, narrated episodes) uses **ElevenLabs AI** (Edgar's Creator subscription, via Chrome), **female or male, French or English as specified**. This replaces the older macOS Daniel TTS rule for generated audio; the earlier text stays in history.
+- **Voice memos keep Edgar's original recorded voice** (including `109+`) unless Edgar explicitly asks to re-voice a specific memo. Captions stay verbatim.
+- Details: `docs/SOP-ELEVENLABS-VOICE.md`; defaults in `data/voice-config.json` (`python3 scripts/vmb.py voice`).

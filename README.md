@@ -33,3 +33,6 @@ python3 scripts/vmb.py verify                 # check SHA256SUMS
 Playable commands Edgar uses: `AGNG app: post next`, `post next N`, `post <memo#>`, `post the 200 memos`. `vmb.py plan` turns them into a pre-flighted plan and hands it to the AGNG Posting engine (`app.py --dryrun …`, then LIVE only through the engine's own `state/control/LIVE` gate). This repo never posts by itself.
 
 See `SOP.md` for every standing rule.
+
+## Voice engine (2026-12-03)
+Generated video/podcast voiceover = **ElevenLabs AI Creator via Chrome** (female/male, French/English as specified); Edgar's voice memos keep his original recording. See `docs/SOP-ELEVENLABS-VOICE.md`, `data/voice-config.json`, `python3 scripts/vmb.py voice`. Play commands: `./run.exe --list` (see `PLAYBOOK.md`, `playcard.json`).

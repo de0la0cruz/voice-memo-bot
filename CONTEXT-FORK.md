@@ -180,3 +180,11 @@ Full verified edition: `docs/CONTEXT-FORK-VERIFIED.md` (cross-audited against th
 - **Gaps 141 and 155** never packed (repetition-loop QFAIL, Nov 25); `scripts/preflight.py` now refuses them ("unposted gap pending Edgar decision"). 16 was re-included (`vm_include [16, 136]`, Facebook only); 91/99/119 stay held.
 - **Current routing is `docs/engine-sop/platforms.json`**: IG @pure_atheologist on Studio, IG @edgar.dela.cruz on Mini, Facebook listed on Mini, X/Threads on Mini, Bluesky on Studio via API. Older HELP/SCHEDULE_RULES text differs.
 - **8 active blockers**: Edgar's Nov 26 pause; Rhizome-first gate (~25/100); Facebook Advanced Protection STOP; IG edgar STOP/disabled; Bluesky daily video limit; YouTube STOP; Truth Social sign-in; Mini disk below the 5 GB floor. No post has been made since Nov 26, 3:51 PM ET and none is authorized until Edgar says go.
+
+---
+
+## ElevenLabs AI Creator Voice SOP Addendum (2026-12-03)
+Edgar's new standing rule (group chat, 2026-12-03). The earlier line in §3 ("AGNG and Spark posts use the **Daniel voice**…", and the Nov 9 Spark capsule Daniel pacing) is preserved unchanged above and is **superseded going forward** for generated audio:
+- **Generated video/podcast voiceovers** (AGNG/Spark text-to-video, narrated posts, podcast intros/outros, narrated/generated episodes) → **ElevenLabs AI**, Edgar's **Creator** subscription via **Chrome**, **female or male voice, French or English, as specified** per job.
+- **Voice memos** (every memo, incl. the Poetic Voice Memos from `109+`) → **Edgar's own original recording**; re-voice only if Edgar explicitly says so for that memo.
+- Full SOP: `docs/SOP-ELEVENLABS-VOICE.md`; config: `data/voice-config.json`. No login to Chrome/ElevenLabs was performed by this addendum.

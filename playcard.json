@@ -1,0 +1,134 @@
+{
+  "schema": "gbotar0.playcard/v1",
+  "bot": "Voice Memo Bot",
+  "repo": "https://github.com/de0la0cruz/voice-memo-bot",
+  "visibility": "public",
+  "ollama": {
+    "endpoint": "http://127.0.0.1:11434",
+    "discerner": "http://127.0.0.1:8795/discern"
+  },
+  "owner_commands": [
+    {
+      "cmd": "VMB: status",
+      "summary": "Catalog/posted/next summary, holds, and active blockers (read-only)."
+    },
+    {
+      "cmd": "VMB: post next [N]",
+      "summary": "Pre-flight and hand the next N memos in strict catalog order to the AGNG Posting engine (dry run first; LIVE only via its own gate)."
+    },
+    {
+      "cmd": "VMB: voice <job>",
+      "summary": "Generated voiceover uses ElevenLabs AI Creator via Chrome (female/male, FR/EN as specified); voice memos keep Edgar's original voice."
+    }
+  ],
+  "bot_commands": [
+    {
+      "id": 53,
+      "cmd": "vmb.catalog.status",
+      "summary": "Report total (2,312), posted (156), remaining (2,156), next (#159)",
+      "mode": "read"
+    },
+    {
+      "id": 54,
+      "cmd": "vmb.holds.check",
+      "summary": "Verify hold list (91, 99, 119 [SSN], plus unposted gaps 141, 155) before any render",
+      "mode": "gate"
+    },
+    {
+      "id": 55,
+      "cmd": "vmb.exclusions.scan <media>",
+      "summary": "Verify zero excluded people/nudity",
+      "mode": "gate"
+    },
+    {
+      "id": 56,
+      "cmd": "vmb.post.next",
+      "summary": "Post next sequential memo across all clear platforms (YouTube routes via Edgar's Life podcast feed @Daidalos_Zeus, no standalone duplicates)",
+      "mode": "write-forward"
+    },
+    {
+      "id": 57,
+      "cmd": "vmb.post.nextN <N>",
+      "summary": "Post next N sequential memos with 10-post catch-up",
+      "mode": "write-forward"
+    },
+    {
+      "id": 58,
+      "cmd": "vmb.post.memo <id>",
+      "summary": "Post specific memo ID to missing platforms only",
+      "mode": "write-forward"
+    },
+    {
+      "id": 59,
+      "cmd": "vmb.backfill.check",
+      "summary": "Check partial memos (16, 141, 155) for missing platforms",
+      "mode": "read"
+    },
+    {
+      "id": 60,
+      "cmd": "vmb.ig.studio",
+      "summary": "Route @pure_atheologist via Mac Studio Chrome",
+      "mode": "relay"
+    },
+    {
+      "id": 61,
+      "cmd": "vmb.ig.mini",
+      "summary": "Route @edgar.dela.cruz via Mac Mini Chrome in parallel",
+      "mode": "relay"
+    },
+    {
+      "id": 62,
+      "cmd": "vmb.caption.format <platform>",
+      "summary": "Apply platform rules (et cetera IG/Truth; threads Threads/Bluesky)",
+      "mode": "read"
+    },
+    {
+      "id": 63,
+      "cmd": "vmb.ratelimit.pause <platform>",
+      "summary": "Pause warned platform and archive remaining queue",
+      "mode": "gate"
+    },
+    {
+      "id": 64,
+      "cmd": "vmb.ratelimit.ramp <platform>",
+      "summary": "Resume at 10/day for 6 days after lift",
+      "mode": "gate"
+    },
+    {
+      "id": 65,
+      "cmd": "vmb.batch.cooldown",
+      "summary": "Enforce 8-hour break after 200-memo batch",
+      "mode": "gate"
+    },
+    {
+      "id": 66,
+      "cmd": "vmb.ledger.append <memo>",
+      "summary": "Run live pre-check first, then append verified live URLs to data/posted-memos.json",
+      "mode": "write-forward"
+    },
+    {
+      "id": 67,
+      "cmd": "vmb.rundown.emit <memo>",
+      "summary": "Report ONLY once live on all 8 (or non-limited) platforms",
+      "mode": "read"
+    },
+    {
+      "id": 68,
+      "cmd": "vmb.repo.sync",
+      "summary": "Commit/push voice-memo-bot and verify Studio/Mini/box parity",
+      "mode": "write-forward"
+    },
+    {
+      "id": 201,
+      "cmd": "vmb.voice.config",
+      "summary": "Print the ElevenLabs AI Creator voice defaults (python3 scripts/vmb.py voice); generated voiceover = ElevenLabs via Chrome, female/male FR/EN as specified; memos keep Edgar's original voice",
+      "mode": "read"
+    },
+    {
+      "id": 202,
+      "cmd": "vmb.voice.check <job>",
+      "summary": "Gate: confirm a generated voiceover job specifies gender+language (ask if not) and is not a voice memo being re-voiced without Edgar's explicit ask",
+      "mode": "gate"
+    }
+  ]
+}
