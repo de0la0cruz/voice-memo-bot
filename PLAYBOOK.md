@@ -31,3 +31,7 @@ Owner commands: `VMB: status`, `VMB: post next [N]`, `VMB: voice <job>`.
 
 ## Cloudflare rhizome MO pointer (2026-12-03)
 Lane-scoped MO for the Cloudflare rhizome control room: `docs/MODUS-OPERANDI.md`, SOP §9, `MASTER-TASK-LIST.md` (VMB-CF-01…04), public-safe `registry-entry.json`. Hub command IDs for the voice commands are **109** (`vmb.voice.config`) and **110** (`vmb.voice.check`); the 201/202 lines above are the earlier local numbering and are preserved write-forward. This lane does not deploy Workers, buy domains, or set Cloudflare secrets, and does not claim GREEN or LIVE.
+
+
+## YouTube manual-upload plan (2026-12-03)
+111. `vmb.yt.upload-plan` — Emit the next N Edgar's Life YouTube Studio manual-upload checklist rows (`python3 scripts/yt_upload_plan.py`; does not upload). SOP: `docs/SOP-YOUTUBE-MANUAL-UPLOAD.md`. Do not post until the website is done.

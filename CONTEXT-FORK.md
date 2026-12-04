@@ -199,3 +199,15 @@ Edgar directed the room to take the best parts of the Cloudflare rhizome control
 - Registry remains the single source of truth; public metadata only (name/slug/pointer) — never paths, content, or secrets. AGNG2 stays pointer-only.
 - Heartbeat resume stamp schema: `state/LAST_EDGE.json.example`. Box systemd unit is documentation only (`docs/vmb-heartbeat.service.example`); not installed by this addendum.
 - Edgar's "100 agents / 1000 sub-agents" ask is honored as SOP-Parallelism across disjoint repos/hosts within the 4–6 concurrent cap, not literal fan-out on this repo.
+
+
+## Edgar's decisions addendum (2026-12-03 ~9:50 PM ET, America/Detroit)
+
+Recorded write-forward from Edgar in Master Team 2. This addendum does not authorize any post, and it does not change `data/posted-memos.json`.
+
+- **Priority order:** copy files into Edgar's AI Applications across hosts first, then the website, then posting catch-up. Posting is the lesser priority and waits until the website is done.
+- **Bluesky:** resume from the last memo already on Bluesky. Do not restart at memo 1. Do not start a 10-a-day ramp as if the account were empty.
+- **Chrome routing:** voice-memo posting uses the Mac Studio Chrome; Aphorisms reels use the box.
+- **Mini video packs 159+:** copy (rsync without `--delete`) to the Studio and post from the Studio so the Mini stays above the 5 GB floor. Do not remove anything from the Mini. (Check on 2026-12-03 ~9:52 PM ET, America/Detroit: the documented Mini path `~/tmp/vm-posts/batch/` is no longer present, and no `pos159+` / `vm159.mp4` was found on the Mini, in Drive `vm-posts-lane-sync`, or by Spotlight. Studio already has 96 packs at `~/tmp/vm-posts/pack-more/batch/` for pos159–260, missing 197, 203, 207, 208, 210 and 246. Nothing was copied or deleted.)
+- **Holds 141 and 155:** stay on hold until the website is finished and the file copies into Edgar's AI Applications / iCloud are done. They may be prepared in parallel, but they must not be prioritized or posted yet.
+- **Edgar's Life podcast:** mark the feed explicit (`<itunes:explicit>true</itunes:explicit>` in `feed.xml` and `feed-video.xml`). YouTube keeps pulling the RSS feed unless and until the manual video-upload process in this repo is used (`docs/SOP-YOUTUBE-MANUAL-UPLOAD.md`, `scripts/yt_upload_plan.py`, play command `vmb.yt.upload-plan` via `./run.exe` / Ollama at `127.0.0.1:11434`). No YouTube or social posts are authorized by this addendum.

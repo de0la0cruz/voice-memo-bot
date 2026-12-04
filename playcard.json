@@ -19,6 +19,10 @@
     {
       "cmd": "VMB: voice <job>",
       "summary": "Generated voiceover uses ElevenLabs AI Creator via Chrome (female/male, FR/EN as specified); voice memos keep Edgar's original voice."
+    },
+    {
+      "cmd": "VMB: youtube upload plan [N]",
+      "summary": "Emit the next N Edgar's Life YouTube Studio manual-upload checklist rows (scripts/yt_upload_plan.py; does not upload)."
     }
   ],
   "bot_commands": [
@@ -129,6 +133,12 @@
       "cmd": "vmb.voice.check <job>",
       "summary": "Gate: confirm a generated voiceover job specifies gender+language (ask if not) and is not a voice memo being re-voiced without Edgar's explicit ask",
       "mode": "gate"
+    },
+    {
+      "id": 111,
+      "cmd": "vmb.yt.upload-plan [N]",
+      "summary": "Emit the next N Edgar's Life YouTube Studio manual-upload checklist rows from the feed and posted ledger (python3 scripts/yt_upload_plan.py); does not upload",
+      "mode": "read"
     }
   ]
 }
