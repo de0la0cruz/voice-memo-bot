@@ -65,3 +65,7 @@ current pointer, running service, active media or queue is changed by this amend
 The GitHub row in the host table above still says `(private)` as originally written; **the `de0la0cruz/voice-memo-bot` repo is public as of 2026-12-03** (`playcard.json` already records `"visibility": "public"`). That wording is left in place write-forward; this note supersedes it.
 
 Lane-scoped modus operandi for Edgar's Cloudflare rhizome control room (2026-12-03): `docs/MODUS-OPERANDI.md`, SOP §9, `MASTER-TASK-LIST.md`, and public-safe `registry-entry.json` (group `group/02-independent-bot-apps`). Voice Memo Bot does not deploy Workers, buy domains, or set Cloudflare secrets. Do not claim GREEN or LIVE.
+
+## WRITE_FORWARD: Ollama play file (2026-12-04)
+
+`ollama-plays.json` at the tree root lists the read-only plays that local Ollama (`qwen3-coder:30b`) may choose from: `status`, `next` and `vmb.yt.upload-plan` (play 111). The runner sends Ollama these docs and that allowlist, accepts only an exact `cmd` match, and executes it. The runners are `scripts/ollama_run_play.sh` for play 111 and the generic sandboxed `ollama_run_app.sh` from the 2026-12-04 all-apps Ollama audit. The stock `run.exe` is still plan-only: it prints Ollama's plan and runs nothing. No play posts, uploads, sends or signs in. Nothing here is GREEN or LIVE.

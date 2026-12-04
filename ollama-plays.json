@@ -1,0 +1,19 @@
+{
+ "schema": "ollama-plays/1",
+ "app": "voice-memo-bot",
+ "added": "2026-12-04 2:30 PM ET by GbotV1 · Voice (write-forward; Edgar's 2:01 PM ET ask: every app must be runnable by Ollama on its own)",
+ "default_play": "status",
+ "rules": "Read-only. Never post, send, upload, delete or sign in. Ollama must reply with one cmd from this list, verbatim; the runner refuses anything else.",
+ "runners": [
+  "scripts/ollama_run_play.sh (play 111 vmb.yt.upload-plan)",
+  "/workspace/ollama-app-audit-2026-12-04/ollama_run_app.sh (any play below; sandboxed, allowlisted)"
+ ],
+ "plays": [
+  {"id": "status", "cmd": "python3 scripts/vmb.py status", "kind": "exec",
+   "desc": "posting summary from data/posted-memos.json (read-only)"},
+  {"id": "next", "cmd": "python3 scripts/vmb.py next 3", "kind": "exec",
+   "desc": "the next 3 memos in data/next-queue.json (read-only)"},
+  {"id": "vmb.yt.upload-plan", "cmd": "python3 scripts/yt_upload_plan.py --n 1 --json", "kind": "exec",
+   "desc": "play 111: YouTube manual-upload plan for the next memo, dry run; never uploads"}
+ ]
+}
