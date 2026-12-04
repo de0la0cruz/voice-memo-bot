@@ -1,0 +1,33 @@
+{
+ "schema": "voice-memo-bot.podcast-upload-status/v1",
+ "created_et": "2026-12-04 5:33 PM ET (America/Detroit)",
+ "rule": "docs/SOP-PODCAST-VIDEO-DIRECT-UPLOAD.md",
+ "state": "HOLD - no uploads yet",
+ "log_policy": "append one entry per show/platform/episode upload; never delete or rewrite entries",
+ "shows": {
+  "Edgar's Life": {
+   "youtube": {
+    "uploads": [],
+    "go_from_edgar": false
+   },
+   "spotify": {
+    "uploads": [],
+    "go_from_edgar": false
+   },
+   "apple": {
+    "uploads": [],
+    "go_from_edgar": false
+   }
+  }
+ },
+ "entry_template": {
+  "show": "",
+  "platform": "youtube|spotify|apple",
+  "episode": 0,
+  "format": "video/mp4",
+  "uploaded_et": "",
+  "url_or_id": "",
+  "sha256": "",
+  "go_reference": ""
+ }
+}

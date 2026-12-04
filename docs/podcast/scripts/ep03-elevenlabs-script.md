@@ -1,3 +1,5 @@
+> Note 2026-12-04 5:33 PM ET (America/Detroit): Apple is direct upload only, as video (mp4), under the same show name (Edgar's Life) as on YouTube and Spotify. See docs/SOP-PODCAST-VIDEO-DIRECT-UPLOAD.md. HOLD until Edgar's go per platform.
+
 # Episode 03 — ElevenLabs narration script (SPECIFICATION ONLY, nothing generated)
 
 - Show: Edgar's Life

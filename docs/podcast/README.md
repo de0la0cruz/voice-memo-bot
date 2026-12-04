@@ -23,3 +23,6 @@ Ask: Edgar, 2026-12-04 2:45 PM ET via GbotAR0 — start the voice-memo podcasts 
 
 ## Assembly (after the narration clips are generated and reviewed)
 For each episode: INTRO clip, then for each memo its SEGUE clip followed by the untouched memo audio from the Studio Recordings folder, then the OUTRO clip. Export on the Studio only (never stage media on the Mini; keep its 5 GB free floor). Hash every clip and the final episode file and append to the lane ledger.
+
+## 2026-12-04 5:33 PM ET addendum: video podcasts + Apple direct upload
+Per Edgar: Apple is direct upload only (paid Podcasters Program, no RSS for Apple); every show keeps the same name and episodes on YouTube, Spotify and Apple; episodes are video (mp4) wherever allowed. Edgar's Life stays a separate show from AntiGod NotGod Rhizombics (6842717667). See `docs/SOP-PODCAST-VIDEO-DIRECT-UPLOAD.md`, `data/podcast-episodes.v2-video.json`, `data/podcast-upload-status.json`. HOLD until Edgar's explicit go per platform.

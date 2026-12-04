@@ -63,3 +63,6 @@ Edgar asked to spot a hundred agents and a thousand sub-agents for this work. Vo
 - AGNG2 pointer-only rule.
 - Deploy order (tooling → domain → deploy → secret → heartbeats → verify) — owned by GbotAR0 + Edgar.
 - Existing voice-memo posting SOP, ElevenLabs voice SOP, holds, and the posting pause. No post is authorized until Edgar says go.
+
+## 2026-12-04 5:33 PM ET addendum: video podcasts + Apple direct upload
+Per Edgar: Apple is direct upload only (paid Podcasters Program, no RSS for Apple); every show keeps the same name and episodes on YouTube, Spotify and Apple; episodes are video (mp4) wherever allowed. Edgar's Life stays a separate show from AntiGod NotGod Rhizombics (6842717667). See `docs/SOP-PODCAST-VIDEO-DIRECT-UPLOAD.md`, `data/podcast-episodes.v2-video.json`, `data/podcast-upload-status.json`. HOLD until Edgar's explicit go per platform.

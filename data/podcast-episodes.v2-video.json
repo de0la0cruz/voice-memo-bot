@@ -1,0 +1,1586 @@
+{
+ "schema": "voice-memo-bot.podcast-episodes/v2-video",
+ "generated_et": "2026-12-04 5:33 PM ET (America/Detroit)",
+ "state": "SPECIFICATION_ONLY",
+ "audio_generated": false,
+ "uploaded": false,
+ "posted": false,
+ "show": "Edgar's Life",
+ "language_default": "en (unconfirmed)",
+ "voice": {
+  "engine": "elevenlabs",
+  "plan": "Creator",
+  "access": "Chrome manual",
+  "voice_name": null,
+  "gender": null,
+  "note": "voice not yet specified for this lane; ask before generating"
+ },
+ "source_audio_root": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/ (Studio, read-only)",
+ "pack_root": "~/tmp/vm-posts/pack-more/batch/ (Studio; pos159-260 video packs, not used as podcast body)",
+ "body_policy": "Edgar's original memo audio unchanged; ElevenLabs only for intro, segues, outro",
+ "grouping_rule": "catalog order, memo audio 20-30 min, no memo split; ep 10 and 16 short by construction",
+ "excluded": [
+  {
+   "memo": 119,
+   "title": null,
+   "reason": "owner hold"
+  },
+  {
+   "memo": 141,
+   "title": "OoOoOo",
+   "reason": "held until website and file copies done (not posted)"
+  },
+  {
+   "memo": 155,
+   "title": "Volkswagon",
+   "reason": "held until website and file copies done (not posted)"
+  },
+  {
+   "memo": 197,
+   "title": "Home 16",
+   "reason": "failed QA / no pack"
+  },
+  {
+   "memo": 203,
+   "title": "Henri Brulard XVIII",
+   "reason": "held"
+  },
+  {
+   "memo": 207,
+   "title": "Home 17",
+   "reason": "failed QA / no pack"
+  },
+  {
+   "memo": 208,
+   "title": "Planet Rock Madison Heights",
+   "reason": "held"
+  },
+  {
+   "memo": 210,
+   "title": "Home 20",
+   "reason": "failed QA / no pack"
+  },
+  {
+   "memo": 246,
+   "title": "MI-10 S",
+   "reason": "failed QA / no pack"
+  }
+ ],
+ "scripts": {
+  "01": {
+   "path": "docs/podcast/scripts/ep01-elevenlabs-script.md",
+   "sha256": "cdae760ceae9a8960a81a63af2f273c46a487410076ad6c63d1b9028fe29a45a"
+  },
+  "02": {
+   "path": "docs/podcast/scripts/ep02-elevenlabs-script.md",
+   "sha256": "4f39dff3ddf2f266c5d44ff9626e6a629cf64ea6f5cfa0ca05d3f07b71dcf91e"
+  },
+  "03": {
+   "path": "docs/podcast/scripts/ep03-elevenlabs-script.md",
+   "sha256": "3cf0bf3de04ad018ed1ed2424559f3b230cef07427ff76d19709a29299fc8223"
+  }
+ },
+ "episodes": [
+  {
+   "episode": 1,
+   "status": "PLANNED",
+   "script": "docs/podcast/scripts/ep01-elevenlabs-script.md",
+   "memo_audio_seconds": 1643.9,
+   "script_chars": 1110,
+   "memos": [
+    {
+     "memo": 109,
+     "title": "la verité",
+     "date_et": "2018-04-25 21:19:49",
+     "duration_s": 453.0,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180425 211949-B74166BD.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos109",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos109/vm109.mp4"
+    },
+    {
+     "memo": 110,
+     "title": "Au revoir",
+     "date_et": "2018-05-02 21:14:58",
+     "duration_s": 152.9,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180502 211458-1BC50C0C.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos110",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos110/vm110.mp4"
+    },
+    {
+     "memo": 111,
+     "title": "New Recording 19",
+     "date_et": "2018-05-05 20:08:34",
+     "duration_s": 38.5,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180505 200834-2629B890.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos111",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos111/vm111.mp4"
+    },
+    {
+     "memo": 112,
+     "title": "Essence of email",
+     "date_et": "2018-05-10 22:08:24",
+     "duration_s": 133.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180510 220824-FC09BC98.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos112",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos112/vm112.mp4"
+    },
+    {
+     "memo": 113,
+     "title": "Jigsaw falling into place",
+     "date_et": "2018-05-19 11:39:48",
+     "duration_s": 115.7,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180519 113948-C2C511F5.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos113",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos113/vm113.mp4"
+    },
+    {
+     "memo": 114,
+     "title": "L",
+     "date_et": "2018-05-23 22:39:02",
+     "duration_s": 46.9,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180523 223902-6612DC6E.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos114",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos114/vm114.mp4"
+    },
+    {
+     "memo": 115,
+     "title": "Ultra LB",
+     "date_et": "2018-05-24 12:12:37",
+     "duration_s": 187.0,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180524 121237-8061001B.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos115",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos115/vm115.mp4"
+    },
+    {
+     "memo": 116,
+     "title": "Signs of Vocation",
+     "date_et": "2018-05-28 20:03:17",
+     "duration_s": 145.9,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180528 200317-98B984D8.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos116",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos116/vm116.mp4"
+    },
+    {
+     "memo": 117,
+     "title": "Canto 13 Pound Apricot",
+     "date_et": "2018-06-08 14:37:41",
+     "duration_s": 46.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180608 143741-DD353CC4.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos117",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos117/vm117.mp4"
+    },
+    {
+     "memo": 118,
+     "title": "E Pound Canto 13 Apricot 2",
+     "date_et": "2018-06-08 14:42:50",
+     "duration_s": 59.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180608 144250-63723CCB.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos118",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos118/vm118.mp4"
+    },
+    {
+     "memo": 120,
+     "title": "La Burro Poder Cracia",
+     "date_et": "2018-06-09 01:22:19",
+     "duration_s": 117.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180609 012219-6517CEAE.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos120",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos120/vm120.mp4"
+    },
+    {
+     "memo": 121,
+     "title": "Los Tios Mis Indios (sin dios!)",
+     "date_et": "2018-06-12 20:16:07",
+     "duration_s": 148.0,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180612 201607-4A54690E.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos121",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos121/vm121.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 2,
+   "status": "PLANNED",
+   "script": "docs/podcast/scripts/ep02-elevenlabs-script.md",
+   "memo_audio_seconds": 1698.5,
+   "script_chars": 1020,
+   "memos": [
+    {
+     "memo": 122,
+     "title": "le naturel",
+     "date_et": "2018-06-26 18:22:40",
+     "duration_s": 37.9,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180626 182240-678A7ADE.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos122",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos122/vm122.mp4"
+    },
+    {
+     "memo": 123,
+     "title": "the same",
+     "date_et": "2018-06-26 18:31:55",
+     "duration_s": 37.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180626 183155-83FB57F2.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos123",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos123/vm123.mp4"
+    },
+    {
+     "memo": 124,
+     "title": "The Happy Monk",
+     "date_et": "2018-07-03 19:31:05",
+     "duration_s": 202.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180703 193105-C4D91A6A.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos124",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos124/vm124.mp4"
+    },
+    {
+     "memo": 125,
+     "title": "Menschenbeifall",
+     "date_et": "2018-07-03 19:36:58",
+     "duration_s": 44.0,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180703 193658-88E41518.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos125",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos125/vm125.mp4"
+    },
+    {
+     "memo": 126,
+     "title": "Der gute Glauben",
+     "date_et": "2018-07-03 19:39:42",
+     "duration_s": 32.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180703 193942-5660DC9A.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos126",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos126/vm126.mp4"
+    },
+    {
+     "memo": 127,
+     "title": "Spur of the moment",
+     "date_et": "2018-07-20 21:05:08",
+     "duration_s": 41.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180720 210508-9B9F0EC6.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos127",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos127/vm127.mp4"
+    },
+    {
+     "memo": 128,
+     "title": "New Recording 21",
+     "date_et": "2018-07-20 21:06:35",
+     "duration_s": 42.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180720 210635-8835277E.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos128",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos128/vm128.mp4"
+    },
+    {
+     "memo": 129,
+     "title": "When I talk a thought",
+     "date_et": "2018-07-20 21:50:16",
+     "duration_s": 324.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180720 215016-AA597C01.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos129",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos129/vm129.mp4"
+    },
+    {
+     "memo": 130,
+     "title": "Language and thought rant pedantic",
+     "date_et": "2018-07-21 19:53:28",
+     "duration_s": 353.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180721 195328-BBCF916A.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos130",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos130/vm130.mp4"
+    },
+    {
+     "memo": 131,
+     "title": "Cantico Espiritual",
+     "date_et": "2018-07-22 11:04:35",
+     "duration_s": 584.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180722 110435-C2718540.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos131",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos131/vm131.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 3,
+   "status": "PLANNED",
+   "script": "docs/podcast/scripts/ep03-elevenlabs-script.md",
+   "memo_audio_seconds": 1618.7,
+   "script_chars": 822,
+   "memos": [
+    {
+     "memo": 132,
+     "title": "Le bateau ivre",
+     "date_et": "2018-07-22 11:17:58",
+     "duration_s": 228.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180722 111758-D6C7FFDA.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos132",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos132/vm132.mp4"
+    },
+    {
+     "memo": 133,
+     "title": "New Recording 22",
+     "date_et": "2018-07-31 16:18:35",
+     "duration_s": 50.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180731 161835-015DA396.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos133",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos133/vm133.mp4"
+    },
+    {
+     "memo": 134,
+     "title": "Real Rant de Nada",
+     "date_et": "2018-08-02 20:40:06",
+     "duration_s": 950.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180802 204006-097FE280.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos134",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos134/vm134.mp4"
+    },
+    {
+     "memo": 135,
+     "title": "Silent Spectacle: In Memoria  Suis",
+     "date_et": "2018-08-03 21:38:58",
+     "duration_s": 132.5,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180803 213858-FA17B2B1.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos135",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos135/vm135.mp4"
+    },
+    {
+     "memo": 136,
+     "title": "TMEWBAR",
+     "date_et": "2018-08-03 21:44:05",
+     "duration_s": 92.7,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180803 214405-37538956.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos136",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos136/vm136.mp4"
+    },
+    {
+     "memo": 137,
+     "title": "le devoir",
+     "date_et": "2018-08-05 15:48:12",
+     "duration_s": 164.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180805 154812-0B36632C.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos137",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos137/vm137.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 4,
+   "status": "PLANNED",
+   "script": null,
+   "memo_audio_seconds": 1510.5,
+   "script_chars": 1117,
+   "memos": [
+    {
+     "memo": 138,
+     "title": "Saying the said",
+     "date_et": "2018-08-09 16:16:52",
+     "duration_s": 119.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180809 161652-286A5160.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos138",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos138/vm138.mp4"
+    },
+    {
+     "memo": 139,
+     "title": "Nieztsche shows the utility of music its value",
+     "date_et": "2018-08-09 20:28:26",
+     "duration_s": 145.7,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180809 202826-4B864CB8.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos139",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos139/vm139.mp4"
+    },
+    {
+     "memo": 140,
+     "title": "Lalalala",
+     "date_et": "2018-08-11 18:31:48",
+     "duration_s": 20.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180811 183148-301A3EEE.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos140",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos140/vm140.mp4"
+    },
+    {
+     "memo": 142,
+     "title": "Two small thoughts",
+     "date_et": "2018-08-14 18:27:56",
+     "duration_s": 473.6,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180814 182756-661A6664.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos142",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos142/vm142.mp4"
+    },
+    {
+     "memo": 143,
+     "title": "Malone",
+     "date_et": "2018-08-14 20:15:36",
+     "duration_s": 161.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180814 201536-4F6AA478.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos143",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos143/vm143.mp4"
+    },
+    {
+     "memo": 144,
+     "title": "Third rant of the day",
+     "date_et": "2018-08-14 20:30:08",
+     "duration_s": 232.6,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180814 203008-533AA54F.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos144",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos144/vm144.mp4"
+    },
+    {
+     "memo": 145,
+     "title": "Beauty and Morality",
+     "date_et": "2018-08-15 12:32:23",
+     "duration_s": 58.5,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180815 123223-7D57ADC9.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos145",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos145/vm145.mp4"
+    },
+    {
+     "memo": 146,
+     "title": "De vita sui",
+     "date_et": "2018-08-15 17:26:25",
+     "duration_s": 11.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180815 172625-9439F65D.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos146",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos146/vm146.mp4"
+    },
+    {
+     "memo": 147,
+     "title": "Thought and act",
+     "date_et": "2018-08-20 15:24:37",
+     "duration_s": 9.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180820 152437-FE3D9739.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos147",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos147/vm147.mp4"
+    },
+    {
+     "memo": 148,
+     "title": "Futurity gone to immigration song",
+     "date_et": "2018-08-23 09:56:50",
+     "duration_s": 160.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180823 095650-CBE45C60.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos148",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos148/vm148.mp4"
+    },
+    {
+     "memo": 149,
+     "title": "New Recording 23",
+     "date_et": "2018-08-23 20:24:27",
+     "duration_s": 117.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180823 202427-B70FA956.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos149",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos149/vm149.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 5,
+   "status": "PLANNED",
+   "script": null,
+   "memo_audio_seconds": 1600.8,
+   "script_chars": 1121,
+   "memos": [
+    {
+     "memo": 150,
+     "title": "Love hedonism",
+     "date_et": "2018-08-29 17:15:26",
+     "duration_s": 50.7,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180829 171526-509148C6.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos150",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos150/vm150.mp4"
+    },
+    {
+     "memo": 151,
+     "title": "How do you get to substance",
+     "date_et": "2018-09-01 14:52:59",
+     "duration_s": 222.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180901 145259-7460BBC7.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos151",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos151/vm151.mp4"
+    },
+    {
+     "memo": 152,
+     "title": "Bernada Alba",
+     "date_et": "2018-09-12 22:30:41",
+     "duration_s": 36.5,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180912 223041-4436C389.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos152",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos152/vm152.mp4"
+    },
+    {
+     "memo": 153,
+     "title": "BA 2",
+     "date_et": "2018-09-12 22:32:13",
+     "duration_s": 46.7,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180912 223213-91A530D5.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos153",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos153/vm153.mp4"
+    },
+    {
+     "memo": 154,
+     "title": "New Recording 24",
+     "date_et": "2018-09-12 22:36:05",
+     "duration_s": 38.7,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180912 223605-3DC70409.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos154",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos154/vm154.mp4"
+    },
+    {
+     "memo": 156,
+     "title": "vs Plato",
+     "date_et": "2018-09-18 12:25:33",
+     "duration_s": 42.0,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180918 122533-E3E09FFC.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos156",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos156/vm156.mp4"
+    },
+    {
+     "memo": 157,
+     "title": "The rail car",
+     "date_et": "2018-09-18 16:12:34",
+     "duration_s": 206.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180918 161234-928319D6.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos157",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos157/vm157.mp4"
+    },
+    {
+     "memo": 158,
+     "title": "Traffic and freedom",
+     "date_et": "2018-09-19 18:39:34",
+     "duration_s": 386.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180919 183934-BFA15A42.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos158",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos158/vm158.mp4"
+    },
+    {
+     "memo": 159,
+     "title": "Discourse on western civilization",
+     "date_et": "2018-09-21 10:03:58",
+     "duration_s": 180.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180921 100358-C1727001.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos159",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos159/vm159.mp4"
+    },
+    {
+     "memo": 160,
+     "title": "24561–24945 Beck Rd",
+     "date_et": "2018-09-22 15:01:03",
+     "duration_s": 155.5,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180922 150103-630753CC.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos160",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos160/vm160.mp4"
+    },
+    {
+     "memo": 161,
+     "title": "New Recording 25",
+     "date_et": "2018-09-28 17:04:48",
+     "duration_s": 235.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20180928 170448-233AB3F6.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos161",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos161/vm161.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 6,
+   "status": "PLANNED",
+   "script": null,
+   "memo_audio_seconds": 1523.8,
+   "script_chars": 914,
+   "memos": [
+    {
+     "memo": 162,
+     "title": "I-75 S",
+     "date_et": "2018-10-01 19:27:29",
+     "duration_s": 340.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181001 192729-28965A91.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos162",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos162/vm162.mp4"
+    },
+    {
+     "memo": 163,
+     "title": "Woodward Ave",
+     "date_et": "2018-10-02 10:47:53",
+     "duration_s": 207.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181002 104753-811077CD.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos163",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos163/vm163.mp4"
+    },
+    {
+     "memo": 164,
+     "title": "For the Love of Sugar",
+     "date_et": "2018-10-02 19:20:08",
+     "duration_s": 178.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181002 192008-C70F24C3.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos164",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos164/vm164.mp4"
+    },
+    {
+     "memo": 165,
+     "title": "New Recording 26",
+     "date_et": "2018-10-04 18:56:16",
+     "duration_s": 210.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181004 185616-245A2846.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos165",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos165/vm165.mp4"
+    },
+    {
+     "memo": 166,
+     "title": "Woodward Ave 2",
+     "date_et": "2018-10-11 09:51:47",
+     "duration_s": 39.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181011 095147-AB2D973D.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos166",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos166/vm166.mp4"
+    },
+    {
+     "memo": 167,
+     "title": "New Recording 27",
+     "date_et": "2018-10-15 17:53:42",
+     "duration_s": 139.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181015 175342-641051AE.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos167",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos167/vm167.mp4"
+    },
+    {
+     "memo": 168,
+     "title": "New Recording 28",
+     "date_et": "2018-10-15 19:57:15",
+     "duration_s": 345.9,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181015 195715-7436778F.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos168",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos168/vm168.mp4"
+    },
+    {
+     "memo": 169,
+     "title": "I-75 N",
+     "date_et": "2018-10-18 18:32:12",
+     "duration_s": 63.0,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181018 183212-EA18A1EE.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos169",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos169/vm169.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 7,
+   "status": "PLANNED",
+   "script": null,
+   "memo_audio_seconds": 1404.9,
+   "script_chars": 824,
+   "memos": [
+    {
+     "memo": 170,
+     "title": "29081–29087 Stephenson Hwy",
+     "date_et": "2018-10-24 20:24:06",
+     "duration_s": 227.9,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181024 202406-01182929.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos170",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos170/vm170.mp4"
+    },
+    {
+     "memo": 171,
+     "title": "I-75 N 2",
+     "date_et": "2018-10-26 18:31:57",
+     "duration_s": 111.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181026 183157-6595B723.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos171",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos171/vm171.mp4"
+    },
+    {
+     "memo": 172,
+     "title": "New Recording 29",
+     "date_et": "2018-10-28 13:21:45",
+     "duration_s": 335.9,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181028 132145-E973DCA5.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos172",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos172/vm172.mp4"
+    },
+    {
+     "memo": 173,
+     "title": "Forest Park Dr E",
+     "date_et": "2018-10-28 15:56:41",
+     "duration_s": 17.7,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181028 155641-AC76A2BC.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos173",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos173/vm173.mp4"
+    },
+    {
+     "memo": 174,
+     "title": "Erskine St",
+     "date_et": "2018-10-29 18:40:33",
+     "duration_s": 247.6,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181029 184033-70DB0075.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos174",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos174/vm174.mp4"
+    },
+    {
+     "memo": 175,
+     "title": "Home",
+     "date_et": "2018-10-29 19:03:55",
+     "duration_s": 464.6,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181029 190355-DD4312C9.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos175",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos175/vm175.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 8,
+   "status": "PLANNED",
+   "script": null,
+   "memo_audio_seconds": 1586.3,
+   "script_chars": 1105,
+   "memos": [
+    {
+     "memo": 176,
+     "title": "Home copy",
+     "date_et": "2018-10-29 19:03:55",
+     "duration_s": 464.5,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181029 190355-999A00E6.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos176",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos176/vm176.mp4"
+    },
+    {
+     "memo": 177,
+     "title": "Home 2",
+     "date_et": "2018-10-31 17:00:25",
+     "duration_s": 12.5,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181031 170025-18112D76.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos177",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos177/vm177.mp4"
+    },
+    {
+     "memo": 178,
+     "title": "Home 3",
+     "date_et": "2018-11-01 20:25:56",
+     "duration_s": 85.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181101 202556-968B4DC8.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos178",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos178/vm178.mp4"
+    },
+    {
+     "memo": 179,
+     "title": "I-96 W",
+     "date_et": "2018-11-04 13:17:09",
+     "duration_s": 245.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181104 131709-02788AF2.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos179",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos179/vm179.mp4"
+    },
+    {
+     "memo": 180,
+     "title": "Home 4",
+     "date_et": "2018-11-07 20:12:38",
+     "duration_s": 43.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181107 201238-D0E329BB.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos180",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos180/vm180.mp4"
+    },
+    {
+     "memo": 181,
+     "title": "Home 5",
+     "date_et": "2018-11-07 20:14:43",
+     "duration_s": 20.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181107 201443-DB6253E4.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos181",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos181/vm181.mp4"
+    },
+    {
+     "memo": 182,
+     "title": "Home 6",
+     "date_et": "2018-11-12 19:00:51",
+     "duration_s": 32.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181112 190051-82CACC75.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos182",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos182/vm182.mp4"
+    },
+    {
+     "memo": 183,
+     "title": "Home 7",
+     "date_et": "2018-11-12 19:02:54",
+     "duration_s": 59.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181112 190254-D75D1ECF.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos183",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos183/vm183.mp4"
+    },
+    {
+     "memo": 184,
+     "title": "Home 8",
+     "date_et": "2018-11-16 16:31:02",
+     "duration_s": 314.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181116 163102-1C837B15.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos184",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos184/vm184.mp4"
+    },
+    {
+     "memo": 185,
+     "title": "Erskine St 2",
+     "date_et": "2018-11-19 18:54:01",
+     "duration_s": 115.6,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181119 185401-0396BBA6.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos185",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos185/vm185.mp4"
+    },
+    {
+     "memo": 186,
+     "title": "Home 9 copy",
+     "date_et": "2018-11-30 16:15:03",
+     "duration_s": 45.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181130 161503-98997C1A.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos186",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos186/vm186.mp4"
+    },
+    {
+     "memo": 187,
+     "title": "Home 9",
+     "date_et": "2018-11-30 16:15:03",
+     "duration_s": 48.9,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181130 161503-C9CCC662.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos187",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos187/vm187.mp4"
+    },
+    {
+     "memo": 188,
+     "title": "Woodward Ave 3",
+     "date_et": "2018-12-02 15:47:49",
+     "duration_s": 99.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181202 154749-3A4CCA57.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos188",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos188/vm188.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 9,
+   "status": "PLANNED",
+   "script": null,
+   "memo_audio_seconds": 1418.9,
+   "script_chars": 981,
+   "memos": [
+    {
+     "memo": 189,
+     "title": "Home 10",
+     "date_et": "2018-12-07 16:53:51",
+     "duration_s": 138.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181207 165351-A7914BB7.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos189",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos189/vm189.mp4"
+    },
+    {
+     "memo": 190,
+     "title": "Home 11",
+     "date_et": "2018-12-13 12:32:50",
+     "duration_s": 195.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181213 123250-9575F8D4.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos190",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos190/vm190.mp4"
+    },
+    {
+     "memo": 191,
+     "title": "Home 12",
+     "date_et": "2018-12-13 12:47:00",
+     "duration_s": 14.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181213 124700-ED190068.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos191",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos191/vm191.mp4"
+    },
+    {
+     "memo": 192,
+     "title": "Home 13",
+     "date_et": "2018-12-13 12:48:46",
+     "duration_s": 99.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181213 124846-805994E6.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos192",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos192/vm192.mp4"
+    },
+    {
+     "memo": 193,
+     "title": "Woodward Ave 4",
+     "date_et": "2018-12-13 13:02:34",
+     "duration_s": 124.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181213 130234-69C5D8A6.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos193",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos193/vm193.mp4"
+    },
+    {
+     "memo": 194,
+     "title": "Home 14",
+     "date_et": "2018-12-15 14:08:54",
+     "duration_s": 39.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181215 140854-0552560D.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos194",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos194/vm194.mp4"
+    },
+    {
+     "memo": 195,
+     "title": "Home 15",
+     "date_et": "2018-12-19 19:35:11",
+     "duration_s": 424.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20181219 193511-08816319.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos195",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos195/vm195.mp4"
+    },
+    {
+     "memo": 196,
+     "title": "I-75 N 3",
+     "date_et": "2019-01-03 17:43:17",
+     "duration_s": 34.6,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190103 174317-10CDDA14.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos196",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos196/vm196.mp4"
+    },
+    {
+     "memo": 198,
+     "title": "Woodward Ave 5",
+     "date_et": "2019-01-31 19:26:38",
+     "duration_s": 147.9,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190131 192638-3D4FDC14.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos198",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos198/vm198.mp4"
+    },
+    {
+     "memo": 199,
+     "title": "Home 18",
+     "date_et": "2019-02-08 19:18:47",
+     "duration_s": 199.7,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190208 191847-1C7F5801.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos199",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos199/vm199.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 10,
+   "status": "PLANNED",
+   "script": null,
+   "memo_audio_seconds": 1107.0,
+   "script_chars": 789,
+   "memos": [
+    {
+     "memo": 200,
+     "title": "Heidegger | Nietzsche - Part 1.1",
+     "date_et": "2019-02-08 19:24:28",
+     "duration_s": 530.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190208 192428-F8950548.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos200",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos200/vm200.mp4"
+    },
+    {
+     "memo": 201,
+     "title": "Heidegger - Nietzsche Part 1.2",
+     "date_et": "2019-02-10 22:01:46",
+     "duration_s": 127.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190210 220146-07DC96D5.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos201",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos201/vm201.mp4"
+    },
+    {
+     "memo": 202,
+     "title": "Heidegger - Nietzsche Part 2.1",
+     "date_et": "2019-02-10 22:04:20",
+     "duration_s": 173.7,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190210 220420-B5243F21.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos202",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos202/vm202.mp4"
+    },
+    {
+     "memo": 204,
+     "title": "Henri Brulard XIX",
+     "date_et": "2019-02-11 18:19:39",
+     "duration_s": 276.0,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190211 181939-25C40878.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos204",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos204/vm204.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 11,
+   "status": "PLANNED",
+   "script": null,
+   "memo_audio_seconds": 1587.4,
+   "script_chars": 1021,
+   "memos": [
+    {
+     "memo": 205,
+     "title": "Henri Brulard XX part 1",
+     "date_et": "2019-02-11 20:31:50",
+     "duration_s": 816.0,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190211 203150-4B87F792.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos205",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos205/vm205.mp4"
+    },
+    {
+     "memo": 206,
+     "title": "New Recording 30",
+     "date_et": "2019-02-17 14:43:56",
+     "duration_s": 46.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190217 144356-3A6AEC69.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos206",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos206/vm206.mp4"
+    },
+    {
+     "memo": 209,
+     "title": "Home 19",
+     "date_et": "2019-02-26 11:32:19",
+     "duration_s": 80.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190226 113219-1646308F.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos209",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos209/vm209.mp4"
+    },
+    {
+     "memo": 211,
+     "title": "Home 21",
+     "date_et": "2019-03-06 18:03:39",
+     "duration_s": 66.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190306 180339-398944BF.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos211",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos211/vm211.mp4"
+    },
+    {
+     "memo": 212,
+     "title": "Home 22",
+     "date_et": "2019-03-11 18:11:49",
+     "duration_s": 33.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190311 181149-2BF5BA82.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos212",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos212/vm212.mp4"
+    },
+    {
+     "memo": 213,
+     "title": "Home 23",
+     "date_et": "2019-03-11 18:13:17",
+     "duration_s": 9.0,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190311 181317-77D20200.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos213",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos213/vm213.mp4"
+    },
+    {
+     "memo": 214,
+     "title": "Francis Bacon - Michel Leiris pt 1",
+     "date_et": "2019-03-11 18:13:47",
+     "duration_s": 229.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190311 181347-075962DF.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos214",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos214/vm214.mp4"
+    },
+    {
+     "memo": 215,
+     "title": "Home 24",
+     "date_et": "2019-03-11 18:28:14",
+     "duration_s": 121.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190311 182814-8162E918.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos215",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos215/vm215.mp4"
+    },
+    {
+     "memo": 216,
+     "title": "De Anima (materialiter)",
+     "date_et": "2019-03-11 18:28:14",
+     "duration_s": 42.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190311 182814-13B3A242.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos216",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos216/vm216.mp4"
+    },
+    {
+     "memo": 217,
+     "title": "the elevator",
+     "date_et": "2019-03-11 18:39:48",
+     "duration_s": 142.6,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190311 183948-DBCF46A3.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos217",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos217/vm217.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 12,
+   "status": "PLANNED",
+   "script": null,
+   "memo_audio_seconds": 1572.8,
+   "script_chars": 929,
+   "memos": [
+    {
+     "memo": 218,
+     "title": "Planet Rock Madison Heights 2",
+     "date_et": "2019-03-12 19:15:30",
+     "duration_s": 307.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190312 191530-4C2291D8.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos218",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos218/vm218.mp4"
+    },
+    {
+     "memo": 219,
+     "title": "Woodward Ave 6",
+     "date_et": "2019-03-12 19:29:30",
+     "duration_s": 261.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190312 192930-9686CA18.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos219",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos219/vm219.mp4"
+    },
+    {
+     "memo": 220,
+     "title": "Planet Rock Madison Heights 3",
+     "date_et": "2019-03-14 19:46:08",
+     "duration_s": 50.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190314 194608-0707E83E.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos220",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos220/vm220.mp4"
+    },
+    {
+     "memo": 221,
+     "title": "Home 25",
+     "date_et": "2019-03-15 20:37:27",
+     "duration_s": 106.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190315 203727-D36D4DD4.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos221",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos221/vm221.mp4"
+    },
+    {
+     "memo": 222,
+     "title": "Home 26",
+     "date_et": "2019-03-18 19:38:03",
+     "duration_s": 212.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190318 193803-191803A4.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos222",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos222/vm222.mp4"
+    },
+    {
+     "memo": 223,
+     "title": "Home 27",
+     "date_et": "2019-03-19 12:01:25",
+     "duration_s": 173.5,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190319 120125-939D8AA7.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos223",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos223/vm223.mp4"
+    },
+    {
+     "memo": 224,
+     "title": "Planet Rock Madison Heights 4",
+     "date_et": "2019-03-21 19:05:00",
+     "duration_s": 314.7,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190321 190500-11CF223A.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos224",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos224/vm224.mp4"
+    },
+    {
+     "memo": 225,
+     "title": "Home 28",
+     "date_et": "2019-03-29 19:38:56",
+     "duration_s": 146.5,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190329 193856-AE01882E.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos225",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos225/vm225.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 13,
+   "status": "PLANNED",
+   "script": null,
+   "memo_audio_seconds": 1695.8,
+   "script_chars": 966,
+   "memos": [
+    {
+     "memo": 226,
+     "title": "Planet Rock Madison Heights 5",
+     "date_et": "2019-04-05 19:20:54",
+     "duration_s": 439.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190405 192054-84088C16.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos226",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos226/vm226.mp4"
+    },
+    {
+     "memo": 227,
+     "title": "Home 29",
+     "date_et": "2019-04-05 19:38:52",
+     "duration_s": 98.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190405 193852-75BE9F14.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos227",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos227/vm227.mp4"
+    },
+    {
+     "memo": 228,
+     "title": "Detroit Medical Center",
+     "date_et": "2019-04-09 16:04:38",
+     "duration_s": 223.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190409 160438-84BB3884.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos228",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos228/vm228.mp4"
+    },
+    {
+     "memo": 229,
+     "title": "Woodward Ave 7",
+     "date_et": "2019-04-11 16:04:25",
+     "duration_s": 124.5,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190411 160425-603F8918.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos229",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos229/vm229.mp4"
+    },
+    {
+     "memo": 230,
+     "title": "I-75 N 4",
+     "date_et": "2019-04-15 19:44:02",
+     "duration_s": 145.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190415 194402-936457DF.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos230",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos230/vm230.mp4"
+    },
+    {
+     "memo": 231,
+     "title": "New Recording 31",
+     "date_et": "2019-04-26 21:51:07",
+     "duration_s": 22.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190426 215107-EF00F0FD.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos231",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos231/vm231.mp4"
+    },
+    {
+     "memo": 232,
+     "title": "1975 Michigan St",
+     "date_et": "2019-04-26 21:51:40",
+     "duration_s": 35.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190426 215140-EC7A7081.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos232",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos232/vm232.mp4"
+    },
+    {
+     "memo": 233,
+     "title": "1975 Michigan St 2",
+     "date_et": "2019-04-26 21:52:55",
+     "duration_s": 281.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190426 215255-4840C1C8.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos233",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos233/vm233.mp4"
+    },
+    {
+     "memo": 234,
+     "title": "Woodward Ave 8",
+     "date_et": "2019-05-01 00:07:38",
+     "duration_s": 325.6,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190501 000738-521CD6FB.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos234",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos234/vm234.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 14,
+   "status": "PLANNED",
+   "script": null,
+   "memo_audio_seconds": 1678.6,
+   "script_chars": 1190,
+   "memos": [
+    {
+     "memo": 235,
+     "title": "Woodward Ave 9",
+     "date_et": "2019-05-03 12:42:16",
+     "duration_s": 87.6,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190503 124216-C0F0F6C8.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos235",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos235/vm235.mp4"
+    },
+    {
+     "memo": 236,
+     "title": "Woodward Ave 10",
+     "date_et": "2019-05-04 18:58:11",
+     "duration_s": 132.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190504 185811-32C334BB.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos236",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos236/vm236.mp4"
+    },
+    {
+     "memo": 237,
+     "title": "Woodward Ave 11",
+     "date_et": "2019-05-07 22:19:03",
+     "duration_s": 95.0,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190507 221903-08A7B5EA.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos237",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos237/vm237.mp4"
+    },
+    {
+     "memo": 238,
+     "title": "Woodward Ave 12",
+     "date_et": "2019-05-07 22:31:35",
+     "duration_s": 67.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190507 223135-35931B21.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos238",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos238/vm238.mp4"
+    },
+    {
+     "memo": 239,
+     "title": "Woodward Ave 13",
+     "date_et": "2019-05-09 18:34:50",
+     "duration_s": 64.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190509 183450-D275D501.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos239",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos239/vm239.mp4"
+    },
+    {
+     "memo": 240,
+     "title": "Woodward Ave 14",
+     "date_et": "2019-05-10 16:25:22",
+     "duration_s": 31.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190510 162522-731B27C2.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos240",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos240/vm240.mp4"
+    },
+    {
+     "memo": 241,
+     "title": "Woodward Ave 15",
+     "date_et": "2019-05-10 18:42:30",
+     "duration_s": 25.6,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190510 184230-A3F39424.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos241",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos241/vm241.mp4"
+    },
+    {
+     "memo": 242,
+     "title": "Home 30",
+     "date_et": "2019-05-15 19:32:22",
+     "duration_s": 184.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190515 193222-D4B94C32.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos242",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos242/vm242.mp4"
+    },
+    {
+     "memo": 243,
+     "title": "Stephenson Hwy",
+     "date_et": "2019-05-20 19:22:42",
+     "duration_s": 27.7,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190520 192242-AC47AE7F.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos243",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos243/vm243.mp4"
+    },
+    {
+     "memo": 244,
+     "title": "Stephenson Hwy 2",
+     "date_et": "2019-05-22 19:14:27",
+     "duration_s": 107.6,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190522 191427-52E460B5.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos244",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos244/vm244.mp4"
+    },
+    {
+     "memo": 245,
+     "title": "29757–29799 Southfield Rd",
+     "date_et": "2019-05-23 19:17:27",
+     "duration_s": 364.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190523 191727-3A87D964.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos245",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos245/vm245.mp4"
+    },
+    {
+     "memo": 247,
+     "title": "De anima (materialiter et ἐμφύτως)",
+     "date_et": "2019-05-23 19:29:55",
+     "duration_s": 123.6,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190523 192955-2F2ED780.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos247",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos247/vm247.mp4"
+    },
+    {
+     "memo": 248,
+     "title": "Home 31",
+     "date_et": "2019-05-25 13:34:27",
+     "duration_s": 2.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190525 133427-C18317B9.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos248",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos248/vm248.mp4"
+    },
+    {
+     "memo": 249,
+     "title": "Stephenson Hwy 3",
+     "date_et": "2019-05-28 19:55:39",
+     "duration_s": 365.9,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190528 195539-877F9484.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos249",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos249/vm249.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 15,
+   "status": "PLANNED",
+   "script": null,
+   "memo_audio_seconds": 1526.6,
+   "script_chars": 847,
+   "memos": [
+    {
+     "memo": 250,
+     "title": "Detroit Medical Center 2",
+     "date_et": "2019-05-28 20:08:08",
+     "duration_s": 214.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190528 200808-B5C0ED08.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos250",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos250/vm250.mp4"
+    },
+    {
+     "memo": 251,
+     "title": "Detroit Medical Center 3",
+     "date_et": "2019-05-29 13:58:33",
+     "duration_s": 162.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190529 135833-3424D6B3.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos251",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos251/vm251.mp4"
+    },
+    {
+     "memo": 252,
+     "title": "E Canfield St",
+     "date_et": "2019-06-01 00:32:54",
+     "duration_s": 60.2,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190601 003254-1C05CA2E.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos252",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos252/vm252.mp4"
+    },
+    {
+     "memo": 253,
+     "title": "Stephenson Hwy 4",
+     "date_et": "2019-06-05 19:47:15",
+     "duration_s": 110.4,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190605 194715-D3E8352D.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos253",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos253/vm253.mp4"
+    },
+    {
+     "memo": 254,
+     "title": "Pâques",
+     "date_et": "2019-06-05 20:16:22",
+     "duration_s": 266.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190605 201622-8E44BF75.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos254",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos254/vm254.mp4"
+    },
+    {
+     "memo": 255,
+     "title": "Home 32",
+     "date_et": "2019-06-05 20:26:09",
+     "duration_s": 540.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190605 202609-568B2C51.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos255",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos255/vm255.mp4"
+    },
+    {
+     "memo": 256,
+     "title": "Home 33",
+     "date_et": "2019-06-10 20:25:19",
+     "duration_s": 172.6,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190610 202519-586C8FB7.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos256",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos256/vm256.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  },
+  {
+   "episode": 16,
+   "status": "PLANNED",
+   "script": null,
+   "memo_audio_seconds": 546.5,
+   "script_chars": 708,
+   "memos": [
+    {
+     "memo": 257,
+     "title": "Home 34",
+     "date_et": "2019-06-12 18:51:47",
+     "duration_s": 195.1,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190612 185147-51D36E04.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos257",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos257/vm257.mp4"
+    },
+    {
+     "memo": 258,
+     "title": "Home 36",
+     "date_et": "2019-06-12 18:59:22",
+     "duration_s": 164.8,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190612 185922-10DC8AFF.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos258",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos258/vm258.mp4"
+    },
+    {
+     "memo": 259,
+     "title": "Home 35",
+     "date_et": "2019-06-13 23:10:49",
+     "duration_s": 56.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190613 231049-CB52BFE3.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos259",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos259/vm259.mp4"
+    },
+    {
+     "memo": 260,
+     "title": "Planet Rock Madison Heights 6",
+     "date_et": "2019-06-17 19:50:05",
+     "duration_s": 130.3,
+     "source_audio": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings/20190617 195005-3235AEA1.m4a",
+     "video_pack": "~/tmp/vm-posts/pack-more/batch/pos260",
+     "video_mp4": "~/tmp/vm-posts/pack-more/batch/pos260/vm260.mp4"
+    }
+   ],
+   "format": "video",
+   "container": "mp4",
+   "video_pack_coverage": "full"
+  }
+ ],
+ "derived_from": "data/podcast-episodes.json (v1, unchanged)",
+ "format": "video",
+ "container": "mp4",
+ "video_policy": {
+  "rule_et": "2026-12-04 5:33 PM ET (America/Detroit)",
+  "rule_quote": "\"I am podcast $20 subscriber no. Direct upload no more rss for apple. Keep in sync with all shows in youtube and spotify. Video podcasts from now on wjere possible.\"",
+  "sop": "docs/SOP-PODCAST-VIDEO-DIRECT-UPLOAD.md",
+  "body": "Edgar's original memo audio unchanged, over the memo's built video pack (picture or muted looped clip with verbatim text)",
+  "narration": "ElevenLabs female English voice for intro, segues, outro only, over a title card",
+  "upload_order": [
+   "youtube",
+   "spotify",
+   "apple"
+  ],
+  "apple": "direct upload as video in Apple Podcasts Connect, no RSS",
+  "same_show_same_episodes": true,
+  "state": "HOLD until Edgar gives an explicit go per platform"
+ },
+ "show_separation": "Edgar's Life is its own show; not merged into AntiGod NotGod Rhizombics (Apple 6842717667) unless Edgar says so",
+ "missing_video_pack": [],
+ "episodes_full_video_coverage": 16,
+ "scripts_note": "ep01-03 scripts gained a prepended dated note on 2026-12-04; v1 sha256 values refer to the pre-note text"
+}
