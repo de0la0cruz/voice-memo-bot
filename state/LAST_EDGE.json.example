@@ -1,0 +1,15 @@
+{
+  "schema": "vmb.last-edge/v1",
+  "purpose": "Host-local last-successful-heartbeat stamp. Copy to state/LAST_EDGE.json on the host (that live file is not committed). Used to resume after sleep or a network drop without double-claiming jobs.",
+  "host_id": "box",
+  "host_id_enum": ["studio", "mini", "air", "box"],
+  "agent": "HostStatusAgent",
+  "interval_seconds": 300,
+  "last_successful_heartbeat_at": null,
+  "last_successful_heartbeat_at_comment": "RFC 3339 timestamp in UTC, set only after a confirmed successful heartbeat.",
+  "last_attempt_at": null,
+  "last_result": "never",
+  "last_result_enum": ["never", "ok", "error", "skipped"],
+  "claimed_job_id": null,
+  "notes": "Template only. Do not invent a successful heartbeat. Do not claim GREEN or LIVE from this file."
+}

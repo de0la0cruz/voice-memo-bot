@@ -1,0 +1,27 @@
+{
+  "schema": "edgar-ai-apps.registry-entry/v1",
+  "name": "Voice Memo Bot",
+  "slug": "voice-memo-bot",
+  "group": "group/02-independent-bot-apps",
+  "repo": "https://github.com/de0la0cruz/voice-memo-bot",
+  "commit": "",
+  "commit_fill": "GbotAR0 hub fills this field after the publishing commit is on main",
+  "playcard_ids": [53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 109, 110],
+  "pointer_only": false,
+  "contains_secrets": false,
+  "visibility": "public",
+  "status": {
+    "source": "data/posted-memos.json summary counts only",
+    "as_of_et": "2026-11-26 3:51 PM ET (America/Detroit)",
+    "catalog_total": 2312,
+    "posted_at_least_one_platform": 157,
+    "last_sequential_posted": 158,
+    "next_in_order": 159,
+    "live_or_green_claimed": false
+  },
+  "notes": [
+    "No personal memo content, no filesystem paths, and no secrets belong in this public registry record.",
+    "Hub /app/voice-memo-bot should project the status counts above (VMB-CF-03).",
+    "This entry does not claim GREEN or LIVE."
+  ]
+}

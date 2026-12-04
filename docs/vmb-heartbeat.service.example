@@ -1,0 +1,34 @@
+# Voice Memo Bot — box heartbeat systemd unit (DOCUMENTATION / TEMPLATE ONLY)
+# Dated 2026-12-03. Not installed and not enabled by this repo.
+# VMB-CF-02: do not `systemctl enable` / `systemctl start` this unit unless Edgar
+# explicitly asks and the change is local and trivially safe.
+# Pair with a timer (vmb-heartbeat.timer) at 5-minute cadence, or use
+# OnUnitActiveSec=300 in a timer unit owned by the hub.
+# The live stamp file is /workspace/voice-memo-bot/state/LAST_EDGE.json
+# (see state/LAST_EDGE.json.example). That live file is host-local and is
+# not committed. The actual heartbeat sender is owned by GbotAR0; this
+# template only documents the box equivalent of the Mac launchd plist.
+#
+# [Unit]
+# Description=Voice Memo Bot edge heartbeat (template only; not installed)
+# After=network-online.target
+#
+# [Service]
+# Type=oneshot
+# WorkingDirectory=/workspace/voice-memo-bot
+# # The ExecStart binary/script is supplied by the hub; do not invent a sender here.
+# # ExecStart=/usr/bin/true
+# # Read and update state/LAST_EDGE.json only after a confirmed successful send.
+#
+# [Install]
+# WantedBy=multi-user.target
+#
+# Timer sketch (also not installed):
+# [Unit]
+# Description=Voice Memo Bot edge heartbeat every 5 minutes (template only)
+# [Timer]
+# OnBootSec=2min
+# OnUnitActiveSec=5min
+# Persistent=true
+# [Install]
+# WantedBy=timers.target

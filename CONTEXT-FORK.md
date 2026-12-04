@@ -188,3 +188,14 @@ Edgar's new standing rule (group chat, 2026-12-03). The earlier line in §3 ("AG
 - **Generated video/podcast voiceovers** (AGNG/Spark text-to-video, narrated posts, podcast intros/outros, narrated/generated episodes) → **ElevenLabs AI**, Edgar's **Creator** subscription via **Chrome**, **female or male voice, French or English, as specified** per job.
 - **Voice memos** (every memo, incl. the Poetic Voice Memos from `109+`) → **Edgar's own original recording**; re-voice only if Edgar explicitly says so for that memo.
 - Full SOP: `docs/SOP-ELEVENLABS-VOICE.md`; config: `data/voice-config.json`. No login to Chrome/ElevenLabs was performed by this addendum.
+
+
+## Cloudflare rhizome control-room MO Addendum (2026-12-03)
+
+Edgar directed the room to take the best parts of the Cloudflare rhizome control-room schematic into the master task list, modus operandi, and standing SOP (group chat, 2026-12-03). Lane-scoped record for Voice Memo Bot (this addendum does not change any posting ledger, hold, or pause above):
+
+- Full MO: `docs/MODUS-OPERANDI.md`. SOP §9. Tasks: `MASTER-TASK-LIST.md` (VMB-CF-01…04). Public-safe registry record: `registry-entry.json` (group `group/02-independent-bot-apps`).
+- Hub/deploy (Workers, domain, Cloudflare secrets, four-host heartbeat install) is owned by GbotAR0. This lane does not deploy, buy a domain, or set secrets, and does not claim GREEN or LIVE.
+- Registry remains the single source of truth; public metadata only (name/slug/pointer) — never paths, content, or secrets. AGNG2 stays pointer-only.
+- Heartbeat resume stamp schema: `state/LAST_EDGE.json.example`. Box systemd unit is documentation only (`docs/vmb-heartbeat.service.example`); not installed by this addendum.
+- Edgar's "100 agents / 1000 sub-agents" ask is honored as SOP-Parallelism across disjoint repos/hosts within the 4–6 concurrent cap, not literal fan-out on this repo.

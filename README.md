@@ -58,3 +58,10 @@ Mini adoption here is **guidance/config only**, not verified engine enforcement 
 four-host deployment. See `docs/narration-policy.v1.json` at this tree root. Main agent
 retains browser/publication ownership. No publication ledger, receipt, account-status,
 current pointer, running service, active media or queue is changed by this amendment.
+
+
+## WRITE_FORWARD — Cloudflare rhizome MO + public repo note (2026-12-03)
+
+The GitHub row in the host table above still says `(private)` as originally written; **the `de0la0cruz/voice-memo-bot` repo is public as of 2026-12-03** (`playcard.json` already records `"visibility": "public"`). That wording is left in place write-forward; this note supersedes it.
+
+Lane-scoped modus operandi for Edgar's Cloudflare rhizome control room (2026-12-03): `docs/MODUS-OPERANDI.md`, SOP §9, `MASTER-TASK-LIST.md`, and public-safe `registry-entry.json` (group `group/02-independent-bot-apps`). Voice Memo Bot does not deploy Workers, buy domains, or set Cloudflare secrets. Do not claim GREEN or LIVE.

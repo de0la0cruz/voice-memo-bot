@@ -98,3 +98,20 @@ entitlement. No generation, credit use, upgrade, API call or voice cloning occur
 in the reported sign-in. Existing approved cuts, Chrome ownership and all production
 guards remain unchanged. Blank per-production specifications still require a fresh
 observation and actual generated audio; this evidence does not complete them.
+
+
+## 9. Cloudflare rhizome control room — modus operandi (added 2026-12-03, write-forward)
+
+Edgar's new modus operandi for the Cloudflare rhizome control room (group chat, 2026-12-03), recorded here lane-scoped to Voice Memo Bot. Full text: `docs/MODUS-OPERANDI.md`. This lane does **not** deploy Workers, purchase domains, or set Cloudflare secrets; hub/deploy is owned by GbotAR0.
+
+- Stack: Cloudflare Workers Free + SQLite Durable Objects + Agents SDK, living inside `Edgar's AI Applications/` on every host (no second parallel tree).
+- Durable Object topology mirrors the rhizome: `HostStatusAgent` (studio / mini / air / box); `AppRegistryAgent` main + group facets (`group/01-core-hubs`, `group/gbotar0-apps`, `group/chaucer-apps`, `group/02-independent-bot-apps`, `group/03-extraneous`). This repo belongs to **`group/02-independent-bot-apps`**.
+- `/topology` (or `/rhizome`) is a live graph route: pure projection of the existing WebSocket stream, no new storage.
+- Registry (`build-registry.py` walking real folders on Studio → `src/registry.json`) is the single source of truth. The public registry carries name/slug/pointer metadata only — never paths, content, or secrets. AGNG2 stays pointer-only. This lane publishes `registry-entry.json` for the hub to ingest.
+- Heartbeats every 5 minutes. Hosts keep a local `state/LAST_EDGE.json` last-successful-heartbeat stamp to resume after sleep or network drop without double-claiming jobs (launchd on Macs; systemd unit on the box — template only here; this lane does not install the service). See `state/LAST_EDGE.json.example` and `docs/vmb-heartbeat.service.example`.
+- Domain hygiene: one public domain only (prefer `edgaraiapps.com`), one project folder. Writes stay behind `x-edgar-key`; public read-only for v1; Cloudflare Access later in front of `/` and `/topology`; `/api/registry` and `/health` may stay public.
+- Inline HTML + WebSocket in the Worker is acceptable for v1; the static shell may later move to Cloudflare Pages without touching the Durable Object layer.
+- Do not claim GREEN or LIVE. LIVE is only when the domain purchase is confirmed and all four host heartbeats report; this lane never invents that state.
+- Edgar's "100 agents / 1000 sub-agents" ask is honored here as SOP-Parallelism across disjoint repos/hosts within the 4–6 concurrent workstream cap, not as literal fan-out on this repo.
+
+Lane tasks: `MASTER-TASK-LIST.md` (VMB-CF-01…04). Public-safe registry record: `registry-entry.json`.

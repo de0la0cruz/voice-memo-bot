@@ -28,3 +28,6 @@ Owner commands: `VMB: status`, `VMB: post next [N]`, `VMB: voice <job>`.
 ## Rules in force
 - Write-forward only; never post by itself; LIVE only via the engine gate.
 - Generated voiceover = ElevenLabs AI Creator via Chrome (female/male, French/English as specified); voice memos keep Edgar's original voice (2026-12-03).
+
+## Cloudflare rhizome MO pointer (2026-12-03)
+Lane-scoped MO for the Cloudflare rhizome control room: `docs/MODUS-OPERANDI.md`, SOP §9, `MASTER-TASK-LIST.md` (VMB-CF-01…04), public-safe `registry-entry.json`. Hub command IDs for the voice commands are **109** (`vmb.voice.config`) and **110** (`vmb.voice.check`); the 201/202 lines above are the earlier local numbering and are preserved write-forward. This lane does not deploy Workers, buy domains, or set Cloudflare secrets, and does not claim GREEN or LIVE.

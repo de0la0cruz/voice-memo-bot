@@ -6,3 +6,6 @@
 *.tgz
 .DS_Store
 __pycache__/
+
+# Host-local heartbeat stamp (template state/LAST_EDGE.json.example is tracked)
+state/LAST_EDGE.json
