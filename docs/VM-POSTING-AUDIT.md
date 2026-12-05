@@ -70,3 +70,5 @@ Append-only. Machine-readable: `data/vm-posting-audit.jsonl`. Copy filed forward
 - 2026-12-04 10:04 PM ET · memo 137 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3vd2weco72o
 - 2026-12-04 10:07 PM ET · memo 138 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3vd7y75bz2i
 - 2026-12-04 10:08 PM ET · memo 112 · truthsocial · https://truthsocial.com/@daidalos/posts/117731493102984183
+- 2026-12-04 10:10 PM ET · memo 139 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3vdf6woor2b
+- 2026-12-04 10:13 PM ET · memo 140 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3vdjk4qyz2f
