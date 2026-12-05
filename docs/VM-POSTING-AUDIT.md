@@ -21,3 +21,22 @@ Append-only. Machine-readable: `data/vm-posting-audit.jsonl`. Copy filed forward
 - First live run (memo 159 → X) through the AGNG Posting app's `codex_chrome` adapter failed before touching Chrome: "You've hit your usage limit … try again at Dec 10th, 2026 7:07 AM." **Nothing was posted.**
 - The app auto-wrote `state/control/STOP_x`; a correction row (FAILED, not posted) was appended to `state/results.jsonl` after the app's UNCERTAIN row.
 - Every Chrome platform (X, Facebook, both IGs, Threads, Truth, YouTube) uses this adapter, so all browser posting waits on Codex credits or a different sanctioned driver. Bluesky (API adapter) is separately under `STOP_bluesky`.
+
+### Live posts this session (appended as they are verified; memo · platform · link)
+- 2026-12-04 8:40 PM ET · memo 109 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3v6czgmyg2c
+- 2026-12-04 8:41 PM ET · memo 110 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3v6gcaj7m2l
+- 2026-12-04 8:44 PM ET · memo 111 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3v6l72hgg2c
+- 2026-12-04 8:47 PM ET · memo 112 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3v6qtpmdg2u
+- 2026-12-04 8:50 PM ET · memo 113 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3v6w2uigk2e
+- 2026-12-04 8:53 PM ET · memo 114 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3v72osjoe2b
+- 2026-12-04 8:54 PM ET · memo 159 · x · https://x.com/pornotheologist/status/2129031589543788852
+- 2026-12-04 8:56 PM ET · memo 115 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3v7acl5sm2l
+- 2026-12-04 8:58 PM ET · memo 123 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3v7ewluwr2f
+- 2026-12-04 9:02 PM ET · memo 124 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3v7kvatdk2e
+- 2026-12-04 9:04 PM ET · memo 125 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3v7pfck7m2l
+- 2026-12-04 9:06 PM ET · memo 160 · x · https://x.com/pornotheologist/status/2129034444317036545
+- 2026-12-04 9:11 PM ET · memo 126 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3va3o6azj2b
+- 2026-12-04 9:14 PM ET · memo 127 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3vaa7udih2u
+- 2026-12-04 9:16 PM ET · memo 128 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3vaesrxsm2l
+- 2026-12-04 9:19 PM ET · memo 161 · x · https://x.com/pornotheologist/status/2129035975188005210
+- 2026-12-04 9:20 PM ET · memo 129 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3vakncqob2b
