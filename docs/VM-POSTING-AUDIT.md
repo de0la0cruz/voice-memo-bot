@@ -58,3 +58,6 @@ Append-only. Machine-readable: `data/vm-posting-audit.jsonl`. Copy filed forward
 - Bluesky 134: uploadVideo HTTP 400 (15:52 video); nothing posted; STOP_bluesky active.
 - IG pure 160 / FB 137 / Truth 109: Grok runs hung (0 events) with 4 concurrent drivers; killed, nothing posted; STOP files left active (driver hang). Run one Grok driver at a time next.
 - Stop criterion met: memos 123–133 fully posted on all non-blocked platforms; X through 165.
+
+### Correction (~10:05 PM ET)
+- Truth 109 DID post at 9:31 PM ET before the kill: https://truthsocial.com/@daidalos/posts/117731353622551694 (verified). The 'hang' was the shim buffering events until exit. IG 160 and FB 137 did not publish (live checked).
