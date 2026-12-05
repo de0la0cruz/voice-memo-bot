@@ -162,3 +162,5 @@ Append-only. Machine-readable: `data/vm-posting-audit.jsonl`. Copy filed forward
 - 2026-12-05 4:31 AM ET · memo 166 · truthsocial · https://truthsocial.com/@daidalos/posts/117733000055307890
 - 2026-12-05 4:33 AM ET · memo 166 · x · https://x.com/pornotheologist/status/2129146980794237439
 - 2026-12-05 4:42 AM ET · memo 167 · facebook · https://www.facebook.com/reel/1490051640859119
+- 2026-12-05 5:05 AM ET · memo 167 · truthsocial · https://truthsocial.com/@daidalos/posts/117733131478647537
+- 2026-12-05 5:08 AM ET · memo 167 · x · https://x.com/pornotheologist/status/2129155751901839831
