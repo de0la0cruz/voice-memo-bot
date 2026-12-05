@@ -27,3 +27,13 @@ Dated 2026-12-03 (America/Detroit). Write-forward lane list. This document does 
 - Never touch `AG_NG_GITHUB_TOKEN`, Claude credentials, or Cloudflare secrets from this lane.
 - Do not touch `ledger/cosmos_chain.jsonl` from this lane (GbotAR0 appends ledger blocks).
 - SOP-Parallelism (disjoint repos/hosts, 4–6 concurrent workstream cap) honors Edgar's "100 agents / 1000 sub-agents" ask without literal fan-out on this repo.
+
+## Update 2026-12-05 10:40 AM ET (append-only; earlier rows above left as written)
+
+| ID | New status | Evidence |
+|---|---|---|
+| VMB-BS-01 | Done: correction row appended | `data/vm-posting-audit.jsonl` event `ledger_correction` (memo 1 Bluesky = POSTED_BROKEN, URL recorded, do not repost). |
+| VMB-MN-01 | Pause lifted by Edgar | `data/vm-posting-audit.jsonl` first row: "Edgar GO 7:59 PM: resume from memo 109 onward on all platforms" (2026-12-04). Posting has since reached memo 172 to 173. Mini 5 GB disk floor still to be checked on the Mini itself. |
+| VMB-SI-01 | Still blocked on Edgar, wider than before | 2026-12-05 6:49 AM blocker: Chrome Profile 1 is signed out of Facebook, X and Truth Social; posting of 172/173+ on those is paused until Edgar signs back in. |
+| VMB-EL-02 | Still waiting on Edgar's go | YouTube publish stays STOP until Edgar says go. |
+| VMB-CF-01 to CF-04 | Unchanged | Hub ingest, heartbeat install and domain confirmation still wait on GbotAR0 and Edgar. |

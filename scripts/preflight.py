@@ -9,8 +9,33 @@ GAPS = {141, 155}  # never packed; need Edgar's decision before any out-of-order
 def load():
     return json.load(open(os.path.join(ROOT, 'data', 'posted-memos.json'), encoding='utf-8'))
 
+def audit_refusals():
+    """Read data/vm-posting-audit.jsonl (append-only, newer than posted-memos.json) -> {(memo, platform): reason}.
+    Counts: posted, verified_live, ledger_correction and skipped_duplicate_* rows. Later rows win."""
+    out = {}
+    def plats(v):
+        if v in (None, '', 'all'): return PLATFORMS
+        if isinstance(v, str): v = [s.strip().split(' ')[0] for s in v.split(',')]
+        return [p for p in v if p in PLATFORMS]
+    try: lines = open(os.path.join(ROOT, 'data', 'vm-posting-audit.jsonl'), encoding='utf-8')
+    except FileNotFoundError: return out
+    for line in lines:
+        try: r = json.loads(line)
+        except ValueError: continue
+        e = r.get('event') or ''
+        if e == 'posted' and r.get('memo') is not None and r.get('platform') in PLATFORMS:
+            out[(int(r['memo']), r['platform'])] = 'already posted (audit %s) %s' % (r.get('ts_et', ''), r.get('url') or '(no url)')
+        elif e == 'ledger_correction' and r.get('memo') is not None and r.get('platform') in PLATFORMS:
+            out[(int(r['memo']), r['platform'])] = 'ledger correction %s: %s %s' % (r.get('id', ''), r.get('status', ''), r.get('url') or '(no url)')
+        elif e == 'verified_live' and r.get('platform') in PLATFORMS and isinstance(r.get('memos'), list):
+            for m in r['memos']: out.setdefault((int(m), r['platform']), 'verified live (audit %s)' % r.get('ts_et', ''))
+        elif e.startswith('skipped_duplicate') and r.get('memo') is not None:
+            for p in plats(r.get('platforms')): out[(int(r['memo']), p)] = 'skipped as %s (audit %s)' % (e, r.get('ts_et', ''))
+    return out
+
 def check(memo, platforms=None):
     d = load(); idx = {m['memo']: m for m in d['memos']}
+    audit = audit_refusals()
     platforms = platforms or PLATFORMS
     out = {}
     for p in platforms:
@@ -18,7 +43,9 @@ def check(memo, platforms=None):
         if memo in HOLDS: out[p] = 'REFUSE: owner hold/skip'; continue
         if memo in GAPS: out[p] = 'REFUSE: unposted gap pending Edgar decision'; continue
         m = idx.get(memo)
-        if m and p in m['posted']:
+        if (memo, p) in audit:
+            out[p] = 'REFUSE: ' + audit[(memo, p)]
+        elif m and p in m['posted']:
             out[p] = 'REFUSE: already posted ' + (m['posted'][p].get('url') or '(no url)')
         else:
             out[p] = 'OK: not in ledger'

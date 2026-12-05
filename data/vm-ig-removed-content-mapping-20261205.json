@@ -1,0 +1,14 @@
+{"checked_et": "2026-12-05 5:28-5:37 AM ET", "source": "Instagram @pure_atheologist Settings > Account Status > Removed content (read-only); thumbnails saved to ~/tmp/vm-posts/vmb-resume-20261204/ig2/removed_20261205/ (and Chaucer mirror)",
+ "detail_available": "thumbnail only; clicking an item opens no detail, post id, or caption",
+ "items": [
+  {"i":0,"date":"December 01","reason":"nudity or sexual activity","visual":"screenshot of the iPhone Photos app (albums list + Wallpaper Suggestions with two small children), 720x960","memo":"no match"},
+  {"i":1,"date":"November 08","reason":"nudity or sexual activity","visual":"Guernica/Picasso-style painting with stylized nude figures and phallic shapes","memo":"no match"},
+  {"i":2,"date":"November 07","reason":"nudity or sexual activity","visual":"video frame of a woman in a low-cut top on a staircase; 'Official Shopping' account overlay (a repost/screen capture), 720x960","memo":"no match"},
+  {"i":3,"date":"November 07","reason":"nudity","visual":"illustration of a nude woman (breasts) by a pool","memo":"no match"},
+  {"i":4,"date":"November 07","reason":"nudity or sexual activity","visual":"black-and-white photo of a nude man seated","memo":"no match"},
+  {"i":5,"date":"November 07","reason":"nudity or sexual activity","visual":"explicit illustration of a sex act (multiple nude figures)","memo":"no match"},
+  {"i":6,"date":"November 07","reason":"nudity or sexual activity","visual":"explicit illustration of nude women and a man","memo":"no match"},
+  {"i":7,"date":"October 07","reason":"nudity or sexual activity","visual":"black-and-white photo of a nude woman reclining","memo":"no match"}],
+ "matching": "16x16 grayscale center-crop comparison of each thumbnail vs the 1 s frame of every local memo pack 1-168 (165 found) and every Rhizome video (100): no close match (best distances 33-61, where an identical image is near 0). Agrees with records: this pipeline's IG posts were Nov 25-26 and Dec 5 (state/results.jsonl), none on Oct 7, Nov 7-8 or Dec 1.",
+ "conclusion": "None of the 8 removed items maps to a voice-memo-bot memo or Rhizome pack, so the pipeline records show no copy of these visuals on Facebook, Threads or other platforms. They look like earlier posts made outside this pipeline; if they were also posted by hand elsewhere, these records can't show it.",
+ "live_posts_touched": "none"}
