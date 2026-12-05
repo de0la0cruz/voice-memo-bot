@@ -1,0 +1,5 @@
+{"ts_et": "2026-12-04 8:00 PM ET", "event": "session_start", "note": "Edgar GO 7:59 PM ET: resume from memo 109 onward on all platforms"}
+{"ts_et": "2026-12-04 8:16 PM ET", "event": "rebuild", "memo": 119, "note": "whole frame blurred (SS card with number + excluded name); id-scan CLEAN; 0 digit tokens in 205 frames; sha256 ab20d4166f1cee6e602e9b434bed3b0686e1d69fc2a51e3e2ffa282a4fd53a32", "path": "~/tmp/vm-posts/vm119-blur-rebuild-20261204/pos119-rebuild/vm119.mp4"}
+{"ts_et": "2026-12-04 8:20 PM ET", "event": "packed", "memo": 203, "note": "Collage art 1BCBDAA4 (Picasso still life); id-scan CLEAN", "path": "~/tmp/vm-posts/pack-more/batch/pos203/"}
+{"ts_et": "2026-12-04 8:20 PM ET", "event": "packed", "memo": 208, "note": "edgar_only portrait 5B7DFA92; id-scan CLEAN", "path": "~/tmp/vm-posts/pack-more/batch/pos208/"}
+{"ts_et": "2026-12-04 8:22 PM ET", "event": "silence_check", "range": "109-215", "skipped": [], "note": "no pure-silence memos"}

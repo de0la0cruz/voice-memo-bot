@@ -19,3 +19,8 @@ Set by Edgar de la Cruz on 2026-12-04, 5:33 PM ET (America/Detroit). His words:
 
 ## Status
 **HOLD.** Nothing is uploaded until Edgar gives an explicit go for each platform. Never claim GREEN or LIVE.
+
+## 2026-12-04 8:08 PM ET update (Edgar), supersedes any audio-only-Spotify wording above
+- Apple Podcasts: audio, by direct upload (Podcasters Program).
+- YouTube and Spotify: the same animated, captioned video file.
+- Still HOLD per platform until Edgar reviews and gives the go.
