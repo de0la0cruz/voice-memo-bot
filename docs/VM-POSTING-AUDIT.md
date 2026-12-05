@@ -94,3 +94,6 @@ Append-only. Machine-readable: `data/vm-posting-audit.jsonl`. Copy filed forward
 - 2026-12-04 11:19 PM ET · memo 157 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3vh7yelup2h
 - 2026-12-04 11:20 PM ET · memo 137 · facebook · https://www.facebook.com/reel/1168351569035803
 - 2026-12-04 11:01 PM ET · memo 162 · instagram_pure_atheologist · https://www.instagram.com/pure_atheologist/reel/DgjXtMZMlj3/
+
+### IG 162 caption (11:25 PM ET)
+- https://www.instagram.com/pure_atheologist/reel/DgjXtMZMlj3/ is live with video but NO caption; edit-save not persisting from automation. IG pure stopped (STOP file active). Caption text: AGNG-Posting/state/runs/20261204T225355-vm162-instagram_pure_atheologist/ig.txt
