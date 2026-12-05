@@ -46,3 +46,6 @@ Append-only. Machine-readable: `data/vm-posting-audit.jsonl`. Copy filed forward
 ### Blockers (9:40 PM ET)
 - Threads: signed out in Studio Chrome — sign in at https://www.threads.com/login (STOP_threads active; nothing posted to Threads this session).
 - YouTube: upload limit until 8:20 AM ET Sat Dec 5 (STOP_youtube active). Shorts pre-built for 109–113 in ~/tmp/vm-posts/yt-shorts-20261204/.
+- 2026-12-04 9:27 PM ET · memo 131 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3vaxhjbim2g
+- 2026-12-04 9:27 PM ET · memo 159 · instagram_pure_atheologist · https://www.instagram.com/pure_atheologist/reel/DgjLzM8Mkmn/
+- 2026-12-04 9:30 PM ET · memo 132 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3vb5b6ogx2u
