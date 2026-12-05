@@ -1443,3 +1443,4 @@ Append-only. Machine-readable: `data/vm-posting-audit.jsonl`. Copy filed forward
 - memo 195 · youtube · https://youtu.be/gT8z39jz3WU · Private · posted from: not recorded at upload time
 - memo 252 · youtube · https://youtu.be/GC8-AdNa51s · Private · posted from: not recorded at upload time
 - memo 254 · youtube · https://youtu.be/I43LO4zF-5I · Private · posted from: not recorded at upload time
+- 2026-12-05 12:27 PM ET · memo 159 · youtube · https://youtu.be/zE0nT7RneR8 · posted from: Mac Studio · Claude Code (Opus 5.5) session · Claude in Chrome extension · YouTube Studio upload in Edgar's Google Chrome (Default profile) · video: /Users/edgardelacruz/tmp/vm-posts/pack-more/batch/pos159/vm159.mp4 (pack-more archive built by the Codex pack builder (aesthetic workers, logs/pack.log), Studio ~/tmp/vm-posts/pack-more/batch)
