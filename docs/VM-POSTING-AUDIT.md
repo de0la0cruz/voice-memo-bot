@@ -16,3 +16,8 @@ Append-only. Machine-readable: `data/vm-posting-audit.jsonl`. Copy filed forward
 
 ## Posts (memo · platform · live link · time ET)
 (none yet this session)
+
+### 8:23–8:27 PM ET — BLOCKER: posting adapter has no Codex credits
+- First live run (memo 159 → X) through the AGNG Posting app's `codex_chrome` adapter failed before touching Chrome: "You've hit your usage limit … try again at Dec 10th, 2026 7:07 AM." **Nothing was posted.**
+- The app auto-wrote `state/control/STOP_x`; a correction row (FAILED, not posted) was appended to `state/results.jsonl` after the app's UNCERTAIN row.
+- Every Chrome platform (X, Facebook, both IGs, Threads, Truth, YouTube) uses this adapter, so all browser posting waits on Codex credits or a different sanctioned driver. Bluesky (API adapter) is separately under `STOP_bluesky`.
