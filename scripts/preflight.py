@@ -31,6 +31,13 @@ def audit_refusals():
             for m in r['memos']: out.setdefault((int(m), r['platform']), 'verified live (audit %s)' % r.get('ts_et', ''))
         elif e.startswith('skipped_duplicate') and r.get('memo') is not None:
             for p in plats(r.get('platforms')): out[(int(r['memo']), p)] = 'skipped as %s (audit %s)' % (e, r.get('ts_et', ''))
+        elif e == 'hold' and r.get('memo') is not None:
+            # write-forward hold (e.g. visual breaks SOP section 4, video over a platform's limit); lifted by a later release_hold row
+            for p in plats(r.get('platforms')):
+                if (int(r['memo']), p) not in out: out[(int(r['memo']), p)] = 'HOLD %s (audit %s)' % (r.get('reason', ''), r.get('ts_et', ''))
+        elif e == 'release_hold' and r.get('memo') is not None:
+            for p in plats(r.get('platforms')):
+                if out.get((int(r['memo']), p), '').startswith('HOLD'): out.pop((int(r['memo']), p))
     return out
 
 def check(memo, platforms=None):
