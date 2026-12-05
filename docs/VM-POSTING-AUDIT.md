@@ -40,3 +40,5 @@ Append-only. Machine-readable: `data/vm-posting-audit.jsonl`. Copy filed forward
 - 2026-12-04 9:16 PM ET · memo 128 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3vaesrxsm2l
 - 2026-12-04 9:19 PM ET · memo 161 · x · https://x.com/pornotheologist/status/2129035975188005210
 - 2026-12-04 9:20 PM ET · memo 129 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3vakncqob2b
+- 2026-12-04 9:23 PM ET · memo 130 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3vaqmakb22d
+- 2026-12-04 9:25 PM ET · memo 162 · x · https://x.com/pornotheologist/status/2129039004372709868
