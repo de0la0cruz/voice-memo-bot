@@ -229,3 +229,9 @@ Recorded write-forward from Edgar in Master Team 2 (GO at 7:59 PM ET). Text abov
 
 ## 2026-12-04 8:08 PM ET podcast rule (Edgar), supersedes earlier audio-only-Spotify wording
 Apple Podcasts = **audio by direct upload**. YouTube **and Spotify** both get the **same animated, captioned video**. Still HOLD per platform until Edgar's go after review.
+
+## 2026-12-04 9:15 PM ET addendum (Edgar t3945u, relayed by GbotAR0 8:30 PM ET)
+- **Driver:** Codex CLI is out of credits until Dec 10, 7:07 AM. The AGNG Posting app's Chrome adapter now runs **Grok headless** (`grok -p`, permission-mode dontAsk + narrow allow rules; never always-approve) through `~/Desktop/AGNG-Posting/hooks/grok_exec_shim.py`, which drives Edgar's default-profile Chrome only through Apple Events JS (`hooks/chrome_ae.py`, own tabs only). Config change: `config/hosts.json` studio `codex` → shim (original kept as `codex_original`; backup `config/hosts.json.bak-pre-grok-driver-20261204T2045ET`). Claude is the fallback only if Grok can't. No Grok TUI window was opened for this lane.
+- **Stops cleared (Edgar approved):** `STOP_x` and `STOP_bluesky` moved (not deleted) into `state/control/_cleared-20261204/`. Bluesky's quota is checked by the adapter before every upload.
+- **Memo 119:** released only as the fully blurred rebuild (`~/tmp/vm-posts/agng-cache/pos119`, found first by the app). Held list forward-only: `hosts.json` studio `held_files` → `~/tmp/vm-posts/codex/held_ids.20261204-119-released.txt` (originals untouched, kept as `held_files_original`); `CLEAN memo=119` appended to the scan result. The five old live 119 posts stay up (Edgar).
+- **YouTube (supersedes "YouTube only via the Edgar's Life feed, no standalone duplicates"):** every memo gets its own standalone YouTube video **plus** a YouTube Short. Never click Verify.
