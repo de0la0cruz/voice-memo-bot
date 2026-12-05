@@ -208,3 +208,4 @@ Append-only. Machine-readable: `data/vm-posting-audit.jsonl`. Copy filed forward
 - 2026-12-05 11:37 AM ET · memo 175 · x · https://x.com/pornotheologist/status/2129253714095456677
 - 2026-12-05 11:37 AM ET · memo 175 · facebook · https://www.facebook.com/reel/2359032954883702
 - 2026-12-05 11:39 AM ET · memo 209 · bluesky · https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3wqknkuti2d
+- 2026-12-05 11:41 AM ET · memo 168 · instagram_pure_atheologist · https://www.instagram.com/pure_atheologist/reel/DgkuoLAsh9r/
