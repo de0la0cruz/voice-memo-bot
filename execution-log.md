@@ -46,3 +46,14 @@
 > - The memos must be successfully handed over to the AGNG Posting engine.
 > - The SHA256SUMS must match the expected values.
 > - The next-queue and posted memos documentation must be updated accurately.
+
+## Ollama steer 2026-12-05 1:20 PM ET — llama3.3:70b-32k (45.9s)
+  - facebook memo 185: post not before 1:15 PM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 178: post not before 1:17 PM — next_memo_preflight_ok and within spacing rules
+  - x memo 185: post not before 1:20 PM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 165: post not before 1:22 PM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 224: wait not before 2026-12-05 12:07 PM ET — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with Facebook, Instagram @pure_atheologist, X, and YouTube ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.

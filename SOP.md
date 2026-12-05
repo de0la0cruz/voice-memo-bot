@@ -115,3 +115,13 @@ Edgar's new modus operandi for the Cloudflare rhizome control room (group chat, 
 - Edgar's "100 agents / 1000 sub-agents" ask is honored here as SOP-Parallelism across disjoint repos/hosts within the 4–6 concurrent workstream cap, not as literal fan-out on this repo.
 
 Lane tasks: `MASTER-TASK-LIST.md` (VMB-CF-01…04). Public-safe registry record: `registry-entry.json`.
+
+## 10. YouTube visibility — PUBLIC, always (Edgar 2026-12-05 ~1:15 PM ET, write-forward)
+
+Edgar, 2026-12-05: "Why are the YouTubes being submitted as private? They should be public. Please reset all videos that you have posted as private as public, and all future videos."
+
+- Every voice-memo upload to YouTube @Daidalos_Zeus is **Public** — at upload time, every time. Never Private, never Unlisted, never "Saved as private" as a resting state. (This was already the rule in `docs/engine-sop/sop/6-YouTube.md` and `docs/SOP-YOUTUBE-MANUAL-UPLOAD.md` step 8; it is restated here so no lane copies the old Private precedent.)
+- Root cause of the Private uploads: the Claude Code lane (2026-12-05, memos 159–164) matched the 155 earlier channel uploads, which were Private (most likely forced Private by YouTube for an unverified API upload app), instead of following this SOP. That was wrong; the SOP wins over precedent.
+- Correction: memos 159–164 and the 155 earlier voice-memo uploads (memos 1–158 except 16/91/99/119/141/155, plus 195/252/254) are switched to Public in YouTube Studio by bulk edit, matched by video id only. None of them is on a hold (holds: 16, 91, 99, 119, 141, 155, and the SOP §4 hold list 166–258). Each change gets a `visibility_change` row in `data/vm-posting-audit.jsonl`.
+- Not switched: the superseded duplicate Short of memo 160 (`iPFrPcluyJ8`, replaced by the regular upload `V4gKswgS0t0`) stays Private so the memo is not public twice; and any private video that is not a voice memo (e.g. the French "voix masculine" series) is left untouched.
+- Held memos stay unpublished on YouTube as on every platform. Never click Verify.

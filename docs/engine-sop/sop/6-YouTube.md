@@ -4,3 +4,5 @@
 - **Audience**: "No, it's not made for kids". **Visibility**: Public.
 - **NEVER click Verify** or any phone / identity verification. If YouTube asks for verification or shows the daily upload limit → RATE_LIMITED, STOP, wait for the next day.
 - Record the youtu.be / shorts URL after processing starts.
+
+- **2026-12-05 (Edgar):** Visibility is **Public** for every upload and every future upload — never Private. Uploads made Private on 2026-12-05 were switched to Public (see `SOP.md` §10).

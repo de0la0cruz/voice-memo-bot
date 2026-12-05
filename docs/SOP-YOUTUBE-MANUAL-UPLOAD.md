@@ -41,3 +41,6 @@ Do these only when posting is authorized. One episode at a time, catalog order, 
 
 ## Status
 Written 2026-12-03 ~9:55 PM ET (America/Detroit). No YouTube or social post was made while adding this SOP. No channel Verify was clicked.
+
+## 2026-12-05 — Visibility rule restated (Edgar, write-forward)
+Step 8 stands: **Public**. Never leave a voice-memo upload Private or Unlisted. Edgar: "They should be public ... and all future videos." See `SOP.md` §10.
