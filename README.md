@@ -72,3 +72,6 @@ Lane-scoped modus operandi for Edgar's Cloudflare rhizome control room (2026-12-
 
 ## WRITE_FORWARD: posting backlog across every series (2026-12-06)
 Everything still to post on this host's records: the Rhizome originals, Passage Studies 69, Teatro Lluvia, Wes Zissou 100, Aphorism Reel, the Rhizombics, Edgar's Life and Weekly AI Updates podcasts, and the voice memos per account. See `docs/POSTING-BACKLOG-2026-12-06.md` (read-only snapshot; recheck each account before posting).
+
+## WRITE_FORWARD: Passage Studies 69 narrated release kit (2026-12-06)
+Edgar's request to post Passage Studies 69 to nine destinations with ElevenLabs narration, Collage-album animation and transcript captions: kit, spec and queue in `series/passage-studies-69/` (built by `scripts/passage_studies_kit.py`). Not yet rendered or posted; see that README's Status.

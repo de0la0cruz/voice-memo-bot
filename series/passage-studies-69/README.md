@@ -1,0 +1,67 @@
+# Passage Studies 69: narrated release kit (2026-12-06)
+
+69 original vertical micro-essays (Spinoza, Derrida, Artaud, Benjamin's *Arcades Project*). Media,
+captions and subtitles live in iCloud Drive `Passage Studies 69/`; this folder holds the posting kit.
+Rebuild it any time: `python3 -I scripts/passage_studies_kit.py`.
+
+## What Edgar asked for (2026-12-06)
+
+Post all 69 to nine destinations, voiced with ElevenLabs, animated with images from the Apple Photos
+album **Collage**, with the transcript as the caption up to each platform's length limit (local
+Ollama where it helps).
+
+| Destination | Caption used |
+|---|---|
+| YouTube Podcast (playlist "Passage Studies") | long |
+| Apple Podcasts (independent show "Passage Studies") | long |
+| Spotify for Creators (show "Passage Studies") | long |
+| X @pornotheologist | `x` (≤ 280, weighted) |
+| Facebook AntiGod NotGod | long |
+| Instagram @edgar.dela.cruz | long |
+| Instagram @pure_atheologist | long |
+| Bluesky edgarinthemoment.bsky.social | `bluesky` (≤ 300) |
+| YouTube Shorts @Daidalos_Zeus | long; title from `youtube_title` (≤ 100) |
+
+Sign-ins are never recorded in git.
+
+## Files
+
+- `episodes.json`: per episode, the title, the transcript (= ElevenLabs narration script, with its
+  SHA-256), the YouTube title and the three captions. Long captions are never cut. X and Bluesky
+  captions are cut at a word boundary with "…" (X: 69 of 69 cut; Bluesky: 67 of 69 cut).
+- `queue.json`: 621 placements (69 × 9). Two already exist from the music-only v1 films
+  (001 on Instagram @pure_atheologist and Facebook). They are marked `posted_v1_music_only`:
+  do not repost them. Everything else is `needs_render_v2`.
+
+## v2 render (narrated) — spec
+
+1. **Voice:** ElevenLabs (Creator plan, signed-in Chrome on the rendering host, no API key in git),
+   English. Per `docs/SOP-ELEVENLABS-VOICE.md`, the voice's gender must be named by Edgar before
+   any clip is generated. Script = `narration_script`. Record per clip: date, voice, gender,
+   language, script SHA-256 and output SHA-256 (append-only).
+2. **Picture:** images from the Photos album **Collage**, slow pan and zoom behind the episode's
+   title and text panels; 720 × 1280, 24 fps, H.264 + AAC. Run the photo-pool safety checks first
+   (`docs/engine-sop/PHOTO_POOL.md`: NudeNet and an ID scan for numbers and names). The memo 119
+   incident is why.
+3. **Sound:** the voice over the original composed score, with the score ducked under the voice.
+4. **Podcast audio:** an AAC `.m4a` of the same mix for Spotify and Apple; YouTube Podcast takes the MP4.
+5. **Check:** full decode, duration, audio level, and one sample frame per panel before an
+   episode becomes `ready`.
+
+## Posting rules
+
+- Strict order 001 → 069; one browser driver at a time; never two drivers in the same Chrome or on
+  the same account at once (the voice-memo lane posts to the same accounts).
+- Before every submission, check the account for an earlier upload of that episode. An unknown
+  outcome is reconciled, never retried.
+- Record each live permalink in `queue.json`, in iCloud `Passage Studies 69/PUBLICATION.jsonl`, and
+  on Cosmos.
+- Stop an account at its provider limit (YouTube's daily upload cap is shared with the voice memos)
+  and continue the others.
+
+## Status (2026-12-06 09:30 ET)
+
+Kit built. Not started: the v2 render (needs the voice gender, a host with FFmpeg, Pillow and
+NumPy, the Collage album, and the ElevenLabs session) and posting (the only connected Chrome is the
+Mac Studio's, which the voice-memo lane is using). Apple Podcasts also waits for Edgar's Apple
+sign-in and Podcasters Program confirmation (as RP-P0a in the Rhizombics app).
