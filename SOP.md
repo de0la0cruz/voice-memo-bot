@@ -126,3 +126,28 @@ Edgar, 2026-12-05: "Why are the YouTubes being submitted as private? They should
 - Not switched: the superseded duplicate Short of memo 160 (`iPFrPcluyJ8`, replaced by the regular upload `V4gKswgS0t0`) stays Private so the memo is not public twice; and any private video that is not a voice memo (e.g. the French "voix masculine" series) is left untouched.
 - Held memos stay unpublished on YouTube as on every platform. Never click Verify.
 - Correction (3:47 PM ET): the 155 earlier Private uploads came in through the podcast **RSS feed import**, which set them Private (not an API upload). After the manual switch YouTube stops syncing that field from the RSS feed. All 161 are Public; verified 0 voice memos left Private.
+
+## 11. A fresh photo for every post — never a repeat (Edgar 2026-12-06 ~9:45 AM ET, write-forward)
+
+Edgar, 2026-12-06: "i have seen reused images there is a 15k photos library in my iphtos to chosose from chose as thematic an image : art people places things and then post it -- keep list on tree and ledges ... keep list and vary fotos moving forward i should never see another repeat again".
+
+- **One photo, one post.** Every post on every platform gets its own photo. Two platforms never share a photo for the same memo, and no photo ever comes back for a later memo. This replaces "the same memo pack on every platform" from §4: the pack now gives only the audio (copied, unchanged); the picture is new each time.
+- **Thematic: art, people, places, things.** For each memo the largest local Ollama model reads the memo's own text and names one scene per theme and the theme that fits best. CLIP (ViT-B-32) matches each scene to the best unused photo in that theme. The four platforms of a memo get the four themes in turn, best theme first.
+  - *people* = Edgar alone (every tagged face is Edgar, and on-device Vision finds at most one face).
+  - *art / places / things* = no face at all.
+- **Never a repeat.**
+  - A photo is eligible only if its id appears in no earlier pack, pack log, post, audit row, ledger or plan.
+  - Its picture must also not be a near-twin (CLIP cosine 0.90 or more) of any frame of any earlier video, or of any photo already used. This catches edited copies and re-imports of the same picture.
+- **Hard exclusions stay.** These are all kept:
+  - the photo pool's screening (NudeNet, CLIP nude-art, hidden, screenshots, Lionel and any other-person tags);
+  - no children at all;
+  - no documents, receipts, screenshots, blurry, dark or messy shots;
+  - §4's never-show list.
+- **Eyeball first.** Every planned photo is looked at on a contact sheet before its video is made. A photo that fails is rejected into the rejected list and the slot is refilled.
+- **The list.**
+  - Each photo is appended to the pool's used ledger and the per-post photo ledger when its video is rendered.
+  - Its id and theme go into the post's audit row (`photo_uuid`, `photo_theme`, `photo_note`) when the post is recorded.
+  - `data/vm-photo-ledger.jsonl` / `docs/VM-PHOTO-LEDGER.md` in this repo list every fresh photo with its memo, platform, theme and post link. They hold ids and themes only: no file paths, no places, no faces.
+  - Every change is committed, pushed and given a Cosmos entry like every other post.
+- **The video.** Square 1080×1080 for X, Facebook and Instagram (the frame every earlier pack used); 16:9 1920×1080 for YouTube, so it is always a regular video and never a Short. The photo is fitted whole over a blurred fill of itself. The memo's audio is copied unchanged.
+- The YouTube 174 upload that reused a picture stays a Draft (never published). Edgar may delete it himself; posts and drafts are never deleted by an agent.

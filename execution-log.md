@@ -1388,3 +1388,61 @@
   - risk: Bluesky daily video quota used up
   - risk: Instagram @edgar.dela.cruz not signed in
   - note: All platforms are being considered for the next steps, with X, Facebook, YouTube, and Instagram @pure_atheologist ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 9:21 AM ET — llama3.3:70b-32k (60.3s)
+  - facebook memo 194: post not before 9:20 AM — next_memo_preflight_ok and within spacing rules
+  - x memo 193: post not before 9:16 AM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 188: post not before 9:22 AM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 174: post not before 9:27 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with X, Facebook, YouTube, and Instagram @pure_atheologist ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 9:29 AM ET — llama3.3:70b-32k (30.3s)
+  - x memo 194: post not before 9:30 AM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 189: post not before 9:36 AM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 174: post not before 9:27 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - dropped facebook memo 195: pre-flight: REFUSE: already posted https://www.facebook.com/reel/4596398087308621
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with X, Facebook, YouTube, and Instagram @pure_atheologist ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 9:39 AM ET — llama3.3:70b-32k (68.3s)
+  - x memo 194: post not before 9:30 AM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 174: post not before 9:27 AM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 189: post not before 9:36 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with X, YouTube, and Instagram @pure_atheologist ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 9:47 AM ET — llama3.3:70b-32k (29.6s)
+  - x memo 194: post not before 9:30 AM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 174: post not before 9:27 AM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 189: post not before 9:36 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with X, YouTube, and Instagram @pure_atheologist ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 9:56 AM ET — llama3.3:70b-32k (41.1s)
+  - x memo 196: post not before 9:57 AM — next_memo_preflight_ok and within spacing rules
+  - facebook memo 197: post not before 10:00 AM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 190: post not before 10:04 AM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 175: post not before 10:00 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with X, Facebook, YouTube, and Instagram @pure_atheologist ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## 2026-12-06 ~10:00 AM ET — fresh photo per post (SOP §11)
+- Edgar saw reused images. New rule: every post on every platform gets its own never-used thematic photo (art / people / places / things), eyeballed first; never a repeat.
+- `scripts/photo_ledger.py` writes `data/vm-photo-ledger.jsonl` + `docs/VM-PHOTO-LEDGER.md` from the audit (ids and themes only) and fails on any repeat.
+- Posted with fresh photos so far: YT 174 (re-upload; the reused-picture Draft stays unpublished), X 194, FB 196, IG 189. Rounds 7–20: 53 slots planned, 53 photos eyeballed, 53 unique; 20 picks rejected at the eyeball check and refilled.
