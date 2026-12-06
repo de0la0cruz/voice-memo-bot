@@ -69,3 +69,6 @@ Lane-scoped modus operandi for Edgar's Cloudflare rhizome control room (2026-12-
 ## WRITE_FORWARD: Ollama play file (2026-12-04)
 
 `ollama-plays.json` at the tree root lists the read-only plays that local Ollama (`qwen3-coder:30b`) may choose from: `status`, `next` and `vmb.yt.upload-plan` (play 111). The runner sends Ollama these docs and that allowlist, accepts only an exact `cmd` match, and executes it. The runners are `scripts/ollama_run_play.sh` for play 111 and the generic sandboxed `ollama_run_app.sh` from the 2026-12-04 all-apps Ollama audit. The stock `run.exe` is still plan-only: it prints Ollama's plan and runs nothing. No play posts, uploads, sends or signs in. Nothing here is GREEN or LIVE.
+
+## WRITE_FORWARD: posting backlog across every series (2026-12-06)
+Everything still to post on this host's records: the Rhizome originals, Passage Studies 69, Teatro Lluvia, Wes Zissou 100, Aphorism Reel, the Rhizombics, Edgar's Life and Weekly AI Updates podcasts, and the voice memos per account. See `docs/POSTING-BACKLOG-2026-12-06.md` (read-only snapshot; recheck each account before posting).
