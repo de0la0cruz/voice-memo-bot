@@ -67,7 +67,10 @@
  "episodes": [
   {
    "n": 1,
+   "lang": "en",
+   "voice": "female",
    "title": "Who Ordered the Rain?",
+   "title_en": "Who Ordered the Rain?",
    "author": "Spinoza",
    "source": "Ethics, Part I, Appendix.",
    "film_v1": "films/001.mp4",
@@ -92,22 +95,25 @@
   },
   {
    "n": 2,
-   "title": "The Other Side of Cold",
+   "lang": "fr",
+   "voice": "male",
+   "title": "L’autre côté du froid",
+   "title_en": "The Other Side of Cold",
    "author": "Spinoza",
-   "source": "Ethics, Part II, proposition 16 and its corollaries.",
+   "source": "Éthique, partie II, proposition 16 et ses corollaires.",
    "film_v1": "films/002.mp4",
-   "narration_script": "After kneading warm dough, I touch the steel counter and pull my hand away. My brother barely notices it. We're touching the same counter. We haven't brought the same hands. A sensation tells a story about the thing I touch, but also about the body doing the touching.",
-   "narration_sha256": "c5562e6798426280dfe34994fa5515397481198fb48b6ac82edf196f0076664d",
-   "youtube_title": "The Other Side of Cold · Passage Studies 002",
+   "narration_script": "Après avoir pétri une pâte tiède, je touche le plan de travail en inox et je retire ma main. Mon frère, lui, remarque à peine le froid. On touche le même plan de travail. On n’a pas apporté les mêmes mains. Une sensation raconte une histoire sur ce que je touche, mais aussi sur le corps qui touche.",
+   "narration_sha256": "4910a212198a1b917c9edeba0ad9d4c30d75f96fde26f921fcfa05a619340dbc",
+   "youtube_title": "L’autre côté du froid · Passage Studies 002",
    "captions": {
-    "long": "Passage Studies 002/069 · The Other Side of Cold\n\nAfter kneading warm dough, I touch the steel counter and pull my hand away. My brother barely notices it.\n\nWe're touching the same counter. We haven't brought the same hands.\n\nA sensation tells a story about the thing I touch, but also about the body doing the touching.\n\nReading: Ethics, Part II, proposition 16 and its corollaries.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Spinoza",
-    "x": "Passage Studies 002/069 · The Other Side of Cold\n\nAfter kneading warm dough, I touch the steel counter and pull my hand away. My brother barely notices it. We're touching the same counter. We haven't brought the same hands. A sensation tells a story about the thing I touch, but…",
-    "bluesky": "Passage Studies 002/069 · The Other Side of Cold\n\nAfter kneading warm dough, I touch the steel counter and pull my hand away. My brother barely notices it. We're touching the same counter. We haven't brought the same hands. A sensation tells a story about the thing I touch, but also about the body…"
+    "long": "Passage Studies 002/069 · L’autre côté du froid\n\nAprès avoir pétri une pâte tiède, je touche le plan de travail en inox et je retire ma main. Mon frère, lui, remarque à peine le froid.\n\nOn touche le même plan de travail. On n’a pas apporté les mêmes mains.\n\nUne sensation raconte une histoire sur ce que je touche, mais aussi sur le corps qui touche.\n\nLecture: Éthique, partie II, proposition 16 et ses corollaires.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Spinoza",
+    "x": "Passage Studies 002/069 · L’autre côté du froid\n\nAprès avoir pétri une pâte tiède, je touche le plan de travail en inox et je retire ma main. Mon frère, lui, remarque à peine le froid. On touche le même plan de travail. On n’a pas apporté les mêmes mains. Une sensation raconte…",
+    "bluesky": "Passage Studies 002/069 · L’autre côté du froid\n\nAprès avoir pétri une pâte tiède, je touche le plan de travail en inox et je retire ma main. Mon frère, lui, remarque à peine le froid. On touche le même plan de travail. On n’a pas apporté les mêmes mains. Une sensation raconte une histoire sur ce…"
    },
    "caption_lengths": {
-    "long": 477,
-    "x_weighted": 280,
-    "bluesky": 299
+    "long": 515,
+    "x_weighted": 279,
+    "bluesky": 298
    },
    "caption_trimmed": {
     "long": false,
@@ -117,21 +123,24 @@
   },
   {
    "n": 3,
-   "title": "A Staircase in a Peel",
+   "lang": "it",
+   "voice": "female",
+   "title": "Una scala nella buccia",
+   "title_en": "A Staircase in a Peel",
    "author": "Spinoza",
-   "source": "Ethics, Part II, proposition 18 and scholium.",
+   "source": "Etica, parte II, proposizione 18 e scolio.",
    "film_v1": "films/003.mp4",
-   "narration_script": "I break the skin on a tangerine and see, quite distinctly, a staircase that was demolished years ago. I used to sit halfway up it, eating those little wedges after school. The smell never contained a staircase. My body learned the two together and still takes the old route.",
-   "narration_sha256": "ddc78adb7f2420cdc3d7cf83535ad14ce6adfe834a1939c5516262ccc4536d8f",
-   "youtube_title": "A Staircase in a Peel · Passage Studies 003",
+   "narration_script": "Rompo la buccia di un mandarino e vedo, nitidissima, una scala demolita anni fa. Mi sedevo a metà rampa, a mangiare quegli spicchi dopo la scuola. L’odore non ha mai contenuto una scala. Il mio corpo ha imparato le due cose insieme e fa ancora la vecchia strada.",
+   "narration_sha256": "326a3b21abb075f014ed33ef5dcdb76e22117258968260e3469ad670b6cbbd53",
+   "youtube_title": "Una scala nella buccia · Passage Studies 003",
    "captions": {
-    "long": "Passage Studies 003/069 · A Staircase in a Peel\n\nI break the skin on a tangerine and see, quite distinctly, a staircase that was demolished years ago.\n\nI used to sit halfway up it, eating those little wedges after school.\n\nThe smell never contained a staircase. My body learned the two together and still takes the old route.\n\nReading: Ethics, Part II, proposition 18 and scholium.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Spinoza",
-    "x": "Passage Studies 003/069 · A Staircase in a Peel\n\nI break the skin on a tangerine and see, quite distinctly, a staircase that was demolished years ago. I used to sit halfway up it, eating those little wedges after school. The smell never contained a staircase. My body learned…",
-    "bluesky": "Passage Studies 003/069 · A Staircase in a Peel\n\nI break the skin on a tangerine and see, quite distinctly, a staircase that was demolished years ago. I used to sit halfway up it, eating those little wedges after school. The smell never contained a staircase. My body learned the two together and…"
+    "long": "Passage Studies 003/069 · Una scala nella buccia\n\nRompo la buccia di un mandarino e vedo, nitidissima, una scala demolita anni fa.\n\nMi sedevo a metà rampa, a mangiare quegli spicchi dopo la scuola.\n\nL’odore non ha mai contenuto una scala. Il mio corpo ha imparato le due cose insieme e fa ancora la vecchia strada.\n\nLettura: Etica, parte II, proposizione 18 e scolio.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Spinoza",
+    "x": "Passage Studies 003/069 · Una scala nella buccia\n\nRompo la buccia di un mandarino e vedo, nitidissima, una scala demolita anni fa. Mi sedevo a metà rampa, a mangiare quegli spicchi dopo la scuola. L’odore non ha mai contenuto una scala. Il mio corpo ha imparato le due cose…",
+    "bluesky": "Passage Studies 003/069 · Una scala nella buccia\n\nRompo la buccia di un mandarino e vedo, nitidissima, una scala demolita anni fa. Mi sedevo a metà rampa, a mangiare quegli spicchi dopo la scuola. L’odore non ha mai contenuto una scala. Il mio corpo ha imparato le due cose insieme e fa ancora la…"
    },
    "caption_lengths": {
-    "long": 475,
-    "x_weighted": 277,
+    "long": 471,
+    "x_weighted": 275,
     "bluesky": 297
    },
    "caption_trimmed": {
@@ -142,7 +151,10 @@
   },
   {
    "n": 4,
+   "lang": "en",
+   "voice": "male",
    "title": "The Spoon Is Still Bent",
+   "title_en": "The Spoon Is Still Bent",
    "author": "Spinoza",
    "source": "Ethics, Part II, proposition 35, scholium; Part IV, proposition 1, scholium.",
    "film_v1": "films/004.mp4",
@@ -167,22 +179,25 @@
   },
   {
    "n": 5,
-   "title": "Which Wheel Came Home?",
+   "lang": "fr",
+   "voice": "female",
+   "title": "Quelle roue est rentrée ?",
+   "title_en": "Which Wheel Came Home?",
    "author": "Spinoza",
-   "source": "Ethics, Part II, physical interlude after proposition 13, definition of an individual and lemma 4.",
+   "source": "Éthique, partie II, « petite physique » après la proposition 13, définition de l’individu et lemme 4.",
    "film_v1": "films/005.mp4",
-   "narration_script": "Over several winters the mechanic replaces my spokes, one by one. She keeps truing the wheel as she goes. It still carries me home in the rain. What persists needn't be a box of original parts. It can be the particular way the changing parts hold and move together.",
-   "narration_sha256": "440525a29d0c7c8c672068d7a7b3294554a3024f1534f0fa42854c53bd6eb5dd",
-   "youtube_title": "Which Wheel Came Home? · Passage Studies 005",
+   "narration_script": "Pendant plusieurs hivers, la mécanicienne remplace mes rayons un par un. Au fur et à mesure, elle recentre la roue. Elle me ramène toujours chez moi sous la pluie. Ce qui persiste n’est pas forcément une boîte de pièces d’origine. Ça peut être la manière singulière dont des pièces qui changent tiennent et bougent ensemble.",
+   "narration_sha256": "2a7afc12ee312139ebe5279bb79bebec840fcf7408c03dafff5a65e15820e481",
+   "youtube_title": "Quelle roue est rentrée ? · Passage Studies 005",
    "captions": {
-    "long": "Passage Studies 005/069 · Which Wheel Came Home?\n\nOver several winters the mechanic replaces my spokes, one by one. She keeps truing the wheel as she goes.\n\nIt still carries me home in the rain.\n\nWhat persists needn't be a box of original parts. It can be the particular way the changing parts hold and move together.\n\nReading: Ethics, Part II, physical interlude after proposition 13, definition of an individual and lemma 4.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Spinoza",
-    "x": "Passage Studies 005/069 · Which Wheel Came Home?\n\nOver several winters the mechanic replaces my spokes, one by one. She keeps truing the wheel as she goes. It still carries me home in the rain. What persists needn't be a box of original parts. It can be the particular way the…",
-    "bluesky": "Passage Studies 005/069 · Which Wheel Came Home?\n\nOver several winters the mechanic replaces my spokes, one by one. She keeps truing the wheel as she goes. It still carries me home in the rain. What persists needn't be a box of original parts. It can be the particular way the changing parts hold…"
+    "long": "Passage Studies 005/069 · Quelle roue est rentrée ?\n\nPendant plusieurs hivers, la mécanicienne remplace mes rayons un par un. Au fur et à mesure, elle recentre la roue.\n\nElle me ramène toujours chez moi sous la pluie.\n\nCe qui persiste n’est pas forcément une boîte de pièces d’origine. Ça peut être la manière singulière dont des pièces qui changent tiennent et bougent ensemble.\n\nLecture: Éthique, partie II, « petite physique » après la proposition 13, définition de l’individu et lemme 4.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Spinoza",
+    "x": "Passage Studies 005/069 · Quelle roue est rentrée ?\n\nPendant plusieurs hivers, la mécanicienne remplace mes rayons un par un. Au fur et à mesure, elle recentre la roue. Elle me ramène toujours chez moi sous la pluie. Ce qui persiste n’est pas forcément une boîte de pièces…",
+    "bluesky": "Passage Studies 005/069 · Quelle roue est rentrée ?\n\nPendant plusieurs hivers, la mécanicienne remplace mes rayons un par un. Au fur et à mesure, elle recentre la roue. Elle me ramène toujours chez moi sous la pluie. Ce qui persiste n’est pas forcément une boîte de pièces d’origine. Ça peut être la…"
    },
    "caption_lengths": {
-    "long": 520,
-    "x_weighted": 278,
-    "bluesky": 297
+    "long": 591,
+    "x_weighted": 274,
+    "bluesky": 300
    },
    "caption_trimmed": {
     "long": false,
@@ -192,22 +207,25 @@
   },
   {
    "n": 6,
-   "title": "A Bean Has No Blueprint",
+   "lang": "it",
+   "voice": "male",
+   "title": "Un fagiolo non ha un progetto",
+   "title_en": "A Bean Has No Blueprint",
    "author": "Spinoza",
-   "source": "Ethics, Part III, propositions 6–9.",
+   "source": "Etica, parte III, proposizioni 6–9.",
    "film_v1": "films/006.mp4",
-   "narration_script": "A bean sprouts in the seam of a damp kitchen sponge. Its root curls down; its stem finds a way up. Nobody needs to imagine a tiny gardener inside it, making plans. Spinoza calls this effort to keep being what one is striving. It comes before any conscious wish to survive.",
-   "narration_sha256": "e23a4f33e828b78b9cd325250831ed641374749d498def70ab5c56b43a478e58",
-   "youtube_title": "A Bean Has No Blueprint · Passage Studies 006",
+   "narration_script": "Un fagiolo germoglia nella piega di una spugnetta umida. La radice si arriccia in basso; lo stelo trova la via verso l’alto. Nessuno ha bisogno di immaginarci dentro un minuscolo giardiniere che fa progetti. Spinoza chiama «sforzo» questa tensione a continuare a essere ciò che si è. Viene prima di qualsiasi desiderio consapevole di sopravvivere.",
+   "narration_sha256": "0c45f5a19aa51b810086df21c0f61bf29d1607016d49e582358691495dd9d70b",
+   "youtube_title": "Un fagiolo non ha un progetto · Passage Studies 006",
    "captions": {
-    "long": "Passage Studies 006/069 · A Bean Has No Blueprint\n\nA bean sprouts in the seam of a damp kitchen sponge. Its root curls down; its stem finds a way up.\n\nNobody needs to imagine a tiny gardener inside it, making plans.\n\nSpinoza calls this effort to keep being what one is striving. It comes before any conscious wish to survive.\n\nReading: Ethics, Part III, propositions 6–9.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Spinoza",
-    "x": "Passage Studies 006/069 · A Bean Has No Blueprint\n\nA bean sprouts in the seam of a damp kitchen sponge. Its root curls down; its stem finds a way up. Nobody needs to imagine a tiny gardener inside it, making plans. Spinoza calls this effort to keep being what one is striving.…",
-    "bluesky": "Passage Studies 006/069 · A Bean Has No Blueprint\n\nA bean sprouts in the seam of a damp kitchen sponge. Its root curls down; its stem finds a way up. Nobody needs to imagine a tiny gardener inside it, making plans. Spinoza calls this effort to keep being what one is striving. It comes before any…"
+    "long": "Passage Studies 006/069 · Un fagiolo non ha un progetto\n\nUn fagiolo germoglia nella piega di una spugnetta umida. La radice si arriccia in basso; lo stelo trova la via verso l’alto.\n\nNessuno ha bisogno di immaginarci dentro un minuscolo giardiniere che fa progetti.\n\nSpinoza chiama «sforzo» questa tensione a continuare a essere ciò che si è. Viene prima di qualsiasi desiderio consapevole di sopravvivere.\n\nLettura: Etica, parte III, proposizioni 6–9.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Spinoza",
+    "x": "Passage Studies 006/069 · Un fagiolo non ha un progetto\n\nUn fagiolo germoglia nella piega di una spugnetta umida. La radice si arriccia in basso; lo stelo trova la via verso l’alto. Nessuno ha bisogno di immaginarci dentro un minuscolo giardiniere che fa progetti. Spinoza…",
+    "bluesky": "Passage Studies 006/069 · Un fagiolo non ha un progetto\n\nUn fagiolo germoglia nella piega di una spugnetta umida. La radice si arriccia in basso; lo stelo trova la via verso l’alto. Nessuno ha bisogno di immaginarci dentro un minuscolo giardiniere che fa progetti. Spinoza chiama «sforzo» questa…"
    },
    "caption_lengths": {
-    "long": 465,
-    "x_weighted": 278,
-    "bluesky": 297
+    "long": 556,
+    "x_weighted": 274,
+    "bluesky": 296
    },
    "caption_trimmed": {
     "long": false,
@@ -217,7 +235,10 @@
   },
   {
    "n": 7,
+   "lang": "en",
+   "voice": "female",
    "title": "The Last Apricot",
+   "title_en": "The Last Apricot",
    "author": "Spinoza",
    "source": "Ethics, Part III, proposition 9, scholium.",
    "film_v1": "films/007.mp4",
@@ -242,20 +263,23 @@
   },
   {
    "n": 8,
-   "title": "A Chord I Can Reach",
+   "lang": "fr",
+   "voice": "male",
+   "title": "Un accord à ma portée",
+   "title_en": "A Chord I Can Reach",
    "author": "Spinoza",
-   "source": "Ethics, Part III, proposition 11, scholium; Definitions of the Affects, II.",
+   "source": "Éthique, partie III, proposition 11, scolie ; Définitions des affects, II.",
    "film_v1": "films/008.mp4",
-   "narration_script": "For weeks my little finger drops off the last note. Tonight it lands, and the room seems wider. The chord sounds lovely. Better still, I can move from it into another chord I couldn't play yesterday. For Spinoza, joy is a change of capacity. Listen to what becomes possible after the note.",
-   "narration_sha256": "f6daeed675fc085cc1f52cb8ff37b99e1d75e89bff3a5943789bf4d5ae1af5aa",
-   "youtube_title": "A Chord I Can Reach · Passage Studies 008",
+   "narration_script": "Depuis des semaines, mon petit doigt dérape sur la dernière note. Ce soir, il tombe juste, et la pièce semble s’élargir. L’accord sonne à merveille. Mieux encore : je peux enchaîner avec un autre accord que je ne savais pas jouer hier. Pour Spinoza, la joie est un changement de capacité. Écoutez ce qui devient possible après la note.",
+   "narration_sha256": "4e701119dd6c8d2f3c9a0701de2c9f3576ef8bc1e927487196c42072cbeeb0fc",
+   "youtube_title": "Un accord à ma portée · Passage Studies 008",
    "captions": {
-    "long": "Passage Studies 008/069 · A Chord I Can Reach\n\nFor weeks my little finger drops off the last note. Tonight it lands, and the room seems wider.\n\nThe chord sounds lovely. Better still, I can move from it into another chord I couldn't play yesterday.\n\nFor Spinoza, joy is a change of capacity. Listen to what becomes possible after the note.\n\nReading: Ethics, Part III, proposition 11, scholium; Definitions of the Affects, II.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Spinoza",
-    "x": "Passage Studies 008/069 · A Chord I Can Reach\n\nFor weeks my little finger drops off the last note. Tonight it lands, and the room seems wider. The chord sounds lovely. Better still, I can move from it into another chord I couldn't play yesterday. For Spinoza, joy is a change of…",
-    "bluesky": "Passage Studies 008/069 · A Chord I Can Reach\n\nFor weeks my little finger drops off the last note. Tonight it lands, and the room seems wider. The chord sounds lovely. Better still, I can move from it into another chord I couldn't play yesterday. For Spinoza, joy is a change of capacity. Listen to…"
+    "long": "Passage Studies 008/069 · Un accord à ma portée\n\nDepuis des semaines, mon petit doigt dérape sur la dernière note. Ce soir, il tombe juste, et la pièce semble s’élargir.\n\nL’accord sonne à merveille. Mieux encore : je peux enchaîner avec un autre accord que je ne savais pas jouer hier.\n\nPour Spinoza, la joie est un changement de capacité. Écoutez ce qui devient possible après la note.\n\nLecture: Éthique, partie III, proposition 11, scolie ; Définitions des affects, II.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Spinoza",
+    "x": "Passage Studies 008/069 · Un accord à ma portée\n\nDepuis des semaines, mon petit doigt dérape sur la dernière note. Ce soir, il tombe juste, et la pièce semble s’élargir. L’accord sonne à merveille. Mieux encore : je peux enchaîner avec un autre accord que je ne savais pas jouer…",
+    "bluesky": "Passage Studies 008/069 · Un accord à ma portée\n\nDepuis des semaines, mon petit doigt dérape sur la dernière note. Ce soir, il tombe juste, et la pièce semble s’élargir. L’accord sonne à merveille. Mieux encore : je peux enchaîner avec un autre accord que je ne savais pas jouer hier. Pour Spinoza,…"
    },
    "caption_lengths": {
-    "long": 518,
+    "long": 571,
     "x_weighted": 280,
     "bluesky": 299
    },
@@ -267,22 +291,25 @@
   },
   {
    "n": 9,
-   "title": "The Winces in Row Four",
+   "lang": "it",
+   "voice": "female",
+   "title": "Le smorfie in quarta fila",
+   "title_en": "The Winces in Row Four",
    "author": "Spinoza",
-   "source": "Ethics, Part III, proposition 27.",
+   "source": "Etica, parte III, proposizione 27.",
    "film_v1": "films/009.mp4",
-   "narration_script": "A skater catches a toe and sits down hard. Four people beside me draw in their breath at once. Our knees are fine. Yet for an instant we wince together. Imagining someone like ourselves in pain can stir a related feeling in us, before we have time to decide how sympathetic we are.",
-   "narration_sha256": "bd2794580311b261b3e0a2587068dfc8b5a4c93000c5deb03acafdf495db45e8",
-   "youtube_title": "The Winces in Row Four · Passage Studies 009",
+   "narration_script": "Un pattinatore inciampa con la punta e cade seduto di botto. Quattro persone accanto a me inspirano di colpo, tutte insieme. Le ginocchia stanno bene. Eppure, per un attimo, facciamo tutti una smorfia. Immaginare qualcuno simile a noi che soffre può suscitare in noi un sentimento affine, prima ancora di avere il tempo di decidere quanto siamo compassionevoli.",
+   "narration_sha256": "351b470da8a59bf6a22e73d6de8cccf50074409531e36ba6d5195f1376a6490a",
+   "youtube_title": "Le smorfie in quarta fila · Passage Studies 009",
    "captions": {
-    "long": "Passage Studies 009/069 · The Winces in Row Four\n\nA skater catches a toe and sits down hard. Four people beside me draw in their breath at once.\n\nOur knees are fine. Yet for an instant we wince together.\n\nImagining someone like ourselves in pain can stir a related feeling in us, before we have time to decide how sympathetic we are.\n\nReading: Ethics, Part III, proposition 27.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Spinoza",
-    "x": "Passage Studies 009/069 · The Winces in Row Four\n\nA skater catches a toe and sits down hard. Four people beside me draw in their breath at once. Our knees are fine. Yet for an instant we wince together. Imagining someone like ourselves in pain can stir a related feeling in us,…",
-    "bluesky": "Passage Studies 009/069 · The Winces in Row Four\n\nA skater catches a toe and sits down hard. Four people beside me draw in their breath at once. Our knees are fine. Yet for an instant we wince together. Imagining someone like ourselves in pain can stir a related feeling in us, before we have time…"
+    "long": "Passage Studies 009/069 · Le smorfie in quarta fila\n\nUn pattinatore inciampa con la punta e cade seduto di botto. Quattro persone accanto a me inspirano di colpo, tutte insieme.\n\nLe ginocchia stanno bene. Eppure, per un attimo, facciamo tutti una smorfia.\n\nImmaginare qualcuno simile a noi che soffre può suscitare in noi un sentimento affine, prima ancora di avere il tempo di decidere quanto siamo compassionevoli.\n\nLettura: Etica, parte III, proposizione 27.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Spinoza",
+    "x": "Passage Studies 009/069 · Le smorfie in quarta fila\n\nUn pattinatore inciampa con la punta e cade seduto di botto. Quattro persone accanto a me inspirano di colpo, tutte insieme. Le ginocchia stanno bene. Eppure, per un attimo, facciamo tutti una smorfia. Immaginare qualcuno…",
+    "bluesky": "Passage Studies 009/069 · Le smorfie in quarta fila\n\nUn pattinatore inciampa con la punta e cade seduto di botto. Quattro persone accanto a me inspirano di colpo, tutte insieme. Le ginocchia stanno bene. Eppure, per un attimo, facciamo tutti una smorfia. Immaginare qualcuno simile a noi che soffre…"
    },
    "caption_lengths": {
-    "long": 471,
-    "x_weighted": 279,
-    "bluesky": 298
+    "long": 565,
+    "x_weighted": 276,
+    "bluesky": 299
    },
    "caption_trimmed": {
     "long": false,
@@ -292,7 +319,10 @@
   },
   {
    "n": 10,
+   "lang": "en",
+   "voice": "male",
    "title": "Two Feelings, One Suitcase",
+   "title_en": "Two Feelings, One Suitcase",
    "author": "Spinoza",
    "source": "Ethics, Part III, proposition 17 and scholium.",
    "film_v1": "films/010.mp4",
@@ -317,22 +347,25 @@
   },
   {
    "n": 11,
-   "title": "The Unopened Envelope",
+   "lang": "fr",
+   "voice": "female",
+   "title": "L’enveloppe encore fermée",
+   "title_en": "The Unopened Envelope",
    "author": "Spinoza",
-   "source": "Ethics, Part III, Definitions of the Affects, XII–XIII and explanation.",
+   "source": "Éthique, partie III, Définitions des affects, XII–XIII et explication.",
    "film_v1": "films/011.mp4",
-   "narration_script": "My application result arrives in a cream envelope. For one flight of stairs I'm already celebrating; on the next I've lost. The contents stay exactly as they were downstairs. Spinoza pairs hope with fear because both live on uncertainty. Open the envelope and their particular work is over, whatever feeling comes next.",
-   "narration_sha256": "64e6750f1e4b345b23fa5cb759cdcc32bf8e49c1e685c574d85f1d5f85ede432",
-   "youtube_title": "The Unopened Envelope · Passage Studies 011",
+   "narration_script": "La réponse à ma candidature arrive dans une enveloppe crème. Le temps d’un étage, je fais déjà la fête ; à l’étage suivant, j’ai perdu. Le contenu reste exactement le même qu’en bas. Spinoza associe l’espoir à la crainte parce que tous deux vivent de l’incertitude. Ouvrez l’enveloppe : leur travail à eux s’arrête là, quel que soit le sentiment qui suit.",
+   "narration_sha256": "351bbd4db5ff905728a6b65968eeafc3bd67efbbd58f60e2ef302f0d94c2dae7",
+   "youtube_title": "L’enveloppe encore fermée · Passage Studies 011",
    "captions": {
-    "long": "Passage Studies 011/069 · The Unopened Envelope\n\nMy application result arrives in a cream envelope. For one flight of stairs I'm already celebrating; on the next I've lost.\n\nThe contents stay exactly as they were downstairs.\n\nSpinoza pairs hope with fear because both live on uncertainty. Open the envelope and their particular work is over, whatever feeling comes next.\n\nReading: Ethics, Part III, Definitions of the Affects, XII–XIII and explanation.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Spinoza",
-    "x": "Passage Studies 011/069 · The Unopened Envelope\n\nMy application result arrives in a cream envelope. For one flight of stairs I'm already celebrating; on the next I've lost. The contents stay exactly as they were downstairs. Spinoza pairs hope with fear because both live on…",
-    "bluesky": "Passage Studies 011/069 · The Unopened Envelope\n\nMy application result arrives in a cream envelope. For one flight of stairs I'm already celebrating; on the next I've lost. The contents stay exactly as they were downstairs. Spinoza pairs hope with fear because both live on uncertainty. Open the…"
+    "long": "Passage Studies 011/069 · L’enveloppe encore fermée\n\nLa réponse à ma candidature arrive dans une enveloppe crème. Le temps d’un étage, je fais déjà la fête ; à l’étage suivant, j’ai perdu.\n\nLe contenu reste exactement le même qu’en bas.\n\nSpinoza associe l’espoir à la crainte parce que tous deux vivent de l’incertitude. Ouvrez l’enveloppe : leur travail à eux s’arrête là, quel que soit le sentiment qui suit.\n\nLecture: Éthique, partie III, Définitions des affects, XII–XIII et explication.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Spinoza",
+    "x": "Passage Studies 011/069 · L’enveloppe encore fermée\n\nLa réponse à ma candidature arrive dans une enveloppe crème. Le temps d’un étage, je fais déjà la fête ; à l’étage suivant, j’ai perdu. Le contenu reste exactement le même qu’en bas. Spinoza associe l’espoir à la crainte…",
+    "bluesky": "Passage Studies 011/069 · L’enveloppe encore fermée\n\nLa réponse à ma candidature arrive dans une enveloppe crème. Le temps d’un étage, je fais déjà la fête ; à l’étage suivant, j’ai perdu. Le contenu reste exactement le même qu’en bas. Spinoza associe l’espoir à la crainte parce que tous deux…"
    },
    "caption_lengths": {
-    "long": 546,
+    "long": 591,
     "x_weighted": 275,
-    "bluesky": 296
+    "bluesky": 294
    },
    "caption_trimmed": {
     "long": false,
@@ -342,21 +375,24 @@
   },
   {
    "n": 12,
-   "title": "The Forked Carrot",
+   "lang": "it",
+   "voice": "male",
+   "title": "La carota biforcuta",
+   "title_en": "The Forked Carrot",
    "author": "Spinoza",
-   "source": "Ethics, Part IV, Preface.",
+   "source": "Etica, parte IV, prefazione.",
    "film_v1": "films/012.mp4",
-   "narration_script": "The carrot has two legs. It won't fit the slicer, so my uncle drops it into the soup pot whole. Did nature make a mistake, or did the slicer come with a particular idea of a carrot? Calling something imperfect often reveals the model we're holding it up against.",
-   "narration_sha256": "aedf6215d2328298b5cbef426a5593d26af60cc651112dd38f71751ab9befae0",
-   "youtube_title": "The Forked Carrot · Passage Studies 012",
+   "narration_script": "La carota ha due gambe. Non entra nell’affettaverdure, quindi mio zio la butta intera nella pentola della minestra. Ha sbagliato la natura, o l’affettaverdure aveva già in mente una certa idea di carota? Dire che una cosa è imperfetta spesso rivela il modello con cui la stiamo confrontando.",
+   "narration_sha256": "7b33a5af933a147a3970c4036d2e4cf04b31e02876b66b5e83e869977dab97dc",
+   "youtube_title": "La carota biforcuta · Passage Studies 012",
    "captions": {
-    "long": "Passage Studies 012/069 · The Forked Carrot\n\nThe carrot has two legs. It won't fit the slicer, so my uncle drops it into the soup pot whole.\n\nDid nature make a mistake, or did the slicer come with a particular idea of a carrot?\n\nCalling something imperfect often reveals the model we're holding it up against.\n\nReading: Ethics, Part IV, Preface.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Spinoza",
-    "x": "Passage Studies 012/069 · The Forked Carrot\n\nThe carrot has two legs. It won't fit the slicer, so my uncle drops it into the soup pot whole. Did nature make a mistake, or did the slicer come with a particular idea of a carrot? Calling something imperfect often reveals the model…",
-    "bluesky": "Passage Studies 012/069 · The Forked Carrot\n\nThe carrot has two legs. It won't fit the slicer, so my uncle drops it into the soup pot whole. Did nature make a mistake, or did the slicer come with a particular idea of a carrot? Calling something imperfect often reveals the model we're holding it up…"
+    "long": "Passage Studies 012/069 · La carota biforcuta\n\nLa carota ha due gambe. Non entra nell’affettaverdure, quindi mio zio la butta intera nella pentola della minestra.\n\nHa sbagliato la natura, o l’affettaverdure aveva già in mente una certa idea di carota?\n\nDire che una cosa è imperfetta spesso rivela il modello con cui la stiamo confrontando.\n\nLettura: Etica, parte IV, prefazione.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Spinoza",
+    "x": "Passage Studies 012/069 · La carota biforcuta\n\nLa carota ha due gambe. Non entra nell’affettaverdure, quindi mio zio la butta intera nella pentola della minestra. Ha sbagliato la natura, o l’affettaverdure aveva già in mente una certa idea di carota? Dire che una cosa è…",
+    "bluesky": "Passage Studies 012/069 · La carota biforcuta\n\nLa carota ha due gambe. Non entra nell’affettaverdure, quindi mio zio la butta intera nella pentola della minestra. Ha sbagliato la natura, o l’affettaverdure aveva già in mente una certa idea di carota? Dire che una cosa è imperfetta spesso rivela il…"
    },
    "caption_lengths": {
-    "long": 439,
-    "x_weighted": 280,
+    "long": 483,
+    "x_weighted": 272,
     "bluesky": 299
    },
    "caption_trimmed": {
@@ -367,7 +403,10 @@
   },
   {
    "n": 13,
+   "lang": "en",
+   "voice": "female",
    "title": "The Reply Left Unsent",
+   "title_en": "The Reply Left Unsent",
    "author": "Spinoza",
    "source": "Ethics, Part IV, propositions 7 and 14.",
    "film_v1": "films/013.mp4",
@@ -392,22 +431,25 @@
   },
   {
    "n": 14,
-   "title": "Enough Proof to Go Around",
+   "lang": "fr",
+   "voice": "male",
+   "title": "Assez de preuves pour tout le monde",
+   "title_en": "Enough Proof to Go Around",
    "author": "Spinoza",
-   "source": "Ethics, Part IV, propositions 36–37.",
+   "source": "Éthique, partie IV, propositions 36–37.",
    "film_v1": "films/014.mp4",
-   "narration_script": "At our table there's one last plum and one puzzle neither of us has solved. The plum goes to my sister. Then she shows me why the puzzle works. She hasn't lost the answer by giving it to me. Understanding is a curious good to want: someone else having it needn't leave less for you.",
-   "narration_sha256": "d9f21ef3226a8d9dd0e21baefd8a6dac8ec895cf818e45ecf4ac63d703ce5754",
-   "youtube_title": "Enough Proof to Go Around · Passage Studies 014",
+   "narration_script": "À notre table, il reste une dernière prune et un casse-tête qu’aucun de nous deux n’a résolu. La prune, c’est pour ma sœur. Puis elle me montre pourquoi le casse-tête fonctionne. Elle n’a pas perdu la réponse en me la donnant. Comprendre, c’est un drôle de bien à désirer : si quelqu’un d’autre l’a, il ne vous en reste pas forcément moins.",
+   "narration_sha256": "464de7ae55c861e3d87434d33a0edd873182667b156b75a23abddb90deb1d399",
+   "youtube_title": "Assez de preuves pour tout le monde · Passage Studies 014",
    "captions": {
-    "long": "Passage Studies 014/069 · Enough Proof to Go Around\n\nAt our table there's one last plum and one puzzle neither of us has solved. The plum goes to my sister.\n\nThen she shows me why the puzzle works. She hasn't lost the answer by giving it to me.\n\nUnderstanding is a curious good to want: someone else having it needn't leave less for you.\n\nReading: Ethics, Part IV, propositions 36–37.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Spinoza",
-    "x": "Passage Studies 014/069 · Enough Proof to Go Around\n\nAt our table there's one last plum and one puzzle neither of us has solved. The plum goes to my sister. Then she shows me why the puzzle works. She hasn't lost the answer by giving it to me. Understanding is a curious good to…",
-    "bluesky": "Passage Studies 014/069 · Enough Proof to Go Around\n\nAt our table there's one last plum and one puzzle neither of us has solved. The plum goes to my sister. Then she shows me why the puzzle works. She hasn't lost the answer by giving it to me. Understanding is a curious good to want: someone else…"
+    "long": "Passage Studies 014/069 · Assez de preuves pour tout le monde\n\nÀ notre table, il reste une dernière prune et un casse-tête qu’aucun de nous deux n’a résolu. La prune, c’est pour ma sœur.\n\nPuis elle me montre pourquoi le casse-tête fonctionne. Elle n’a pas perdu la réponse en me la donnant.\n\nComprendre, c’est un drôle de bien à désirer : si quelqu’un d’autre l’a, il ne vous en reste pas forcément moins.\n\nLecture: Éthique, partie IV, propositions 36–37.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Spinoza",
+    "x": "Passage Studies 014/069 · Assez de preuves pour tout le monde\n\nÀ notre table, il reste une dernière prune et un casse-tête qu’aucun de nous deux n’a résolu. La prune, c’est pour ma sœur. Puis elle me montre pourquoi le casse-tête fonctionne. Elle n’a pas perdu la réponse en me…",
+    "bluesky": "Passage Studies 014/069 · Assez de preuves pour tout le monde\n\nÀ notre table, il reste une dernière prune et un casse-tête qu’aucun de nous deux n’a résolu. La prune, c’est pour ma sœur. Puis elle me montre pourquoi le casse-tête fonctionne. Elle n’a pas perdu la réponse en me la donnant.…"
    },
    "caption_lengths": {
-    "long": 478,
-    "x_weighted": 280,
-    "bluesky": 298
+    "long": 555,
+    "x_weighted": 279,
+    "bluesky": 290
    },
    "caption_trimmed": {
     "long": false,
@@ -417,22 +459,25 @@
   },
   {
    "n": 15,
-   "title": "Returning the Ladder",
+   "lang": "it",
+   "voice": "female",
+   "title": "Ricambiare con una scala",
+   "title_en": "Returning the Ladder",
    "author": "Spinoza",
-   "source": "Ethics, Part III, proposition 43; Part IV, proposition 46.",
+   "source": "Etica, parte III, proposizione 43; parte IV, proposizione 46.",
    "film_v1": "films/015.mp4",
-   "narration_script": "My neighbor and I have spent a month trading complaints through the fence. Then his gutter breaks. I pass the ladder over. We haven't settled the complaint, but for ten minutes our hands are busy with the same repair. Returning hostility keeps its rhythm going. An act of generosity gives it a chance to stop.",
-   "narration_sha256": "ad2e937580db5e6bdcf19621c559023bcfe4b34eb13683ee3a584635bd11db4b",
-   "youtube_title": "Returning the Ladder · Passage Studies 015",
+   "narration_script": "È da un mese che io e il mio vicino ci scambiamo lamentele attraverso la recinzione. Poi gli si rompe la grondaia. Gli passo la scala dall’altra parte. Non abbiamo risolto la questione, ma per dieci minuti le nostre mani lavorano alla stessa riparazione. Ricambiare l’ostilità ne mantiene il ritmo. Un gesto di generosità le dà la possibilità di fermarsi.",
+   "narration_sha256": "c26c5b4171c4b22c5745dbedf9b7d8832c282bdf57306e8fd68ed3da621faf3d",
+   "youtube_title": "Ricambiare con una scala · Passage Studies 015",
    "captions": {
-    "long": "Passage Studies 015/069 · Returning the Ladder\n\nMy neighbor and I have spent a month trading complaints through the fence. Then his gutter breaks.\n\nI pass the ladder over. We haven't settled the complaint, but for ten minutes our hands are busy with the same repair.\n\nReturning hostility keeps its rhythm going. An act of generosity gives it a chance to stop.\n\nReading: Ethics, Part III, proposition 43; Part IV, proposition 46.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Spinoza",
-    "x": "Passage Studies 015/069 · Returning the Ladder\n\nMy neighbor and I have spent a month trading complaints through the fence. Then his gutter breaks. I pass the ladder over. We haven't settled the complaint, but for ten minutes our hands are busy with the same repair. Returning…",
-    "bluesky": "Passage Studies 015/069 · Returning the Ladder\n\nMy neighbor and I have spent a month trading complaints through the fence. Then his gutter breaks. I pass the ladder over. We haven't settled the complaint, but for ten minutes our hands are busy with the same repair. Returning hostility keeps its…"
+    "long": "Passage Studies 015/069 · Ricambiare con una scala\n\nÈ da un mese che io e il mio vicino ci scambiamo lamentele attraverso la recinzione. Poi gli si rompe la grondaia.\n\nGli passo la scala dall’altra parte. Non abbiamo risolto la questione, ma per dieci minuti le nostre mani lavorano alla stessa riparazione.\n\nRicambiare l’ostilità ne mantiene il ritmo. Un gesto di generosità le dà la possibilità di fermarsi.\n\nLettura: Etica, parte III, proposizione 43; parte IV, proposizione 46.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Spinoza",
+    "x": "Passage Studies 015/069 · Ricambiare con una scala\n\nÈ da un mese che io e il mio vicino ci scambiamo lamentele attraverso la recinzione. Poi gli si rompe la grondaia. Gli passo la scala dall’altra parte. Non abbiamo risolto la questione, ma per dieci minuti le nostre mani…",
+    "bluesky": "Passage Studies 015/069 · Ricambiare con una scala\n\nÈ da un mese che io e il mio vicino ci scambiamo lamentele attraverso la recinzione. Poi gli si rompe la grondaia. Gli passo la scala dall’altra parte. Non abbiamo risolto la questione, ma per dieci minuti le nostre mani lavorano alla stessa…"
    },
    "caption_lengths": {
-    "long": 522,
-    "x_weighted": 277,
-    "bluesky": 296
+    "long": 585,
+    "x_weighted": 274,
+    "bluesky": 294
    },
    "caption_trimmed": {
     "long": false,
@@ -442,7 +487,10 @@
   },
   {
    "n": 16,
+   "lang": "en",
+   "voice": "male",
    "title": "Practice Before the Spill",
+   "title_en": "Practice Before the Spill",
    "author": "Spinoza",
    "source": "Ethics, Part V, proposition 10, scholium.",
    "film_v1": "films/016.mp4",
@@ -467,22 +515,25 @@
   },
   {
    "n": 17,
-   "title": "A Place Setting for Sunday",
+   "lang": "fr",
+   "voice": "female",
+   "title": "Un couvert pour dimanche",
+   "title_en": "A Place Setting for Sunday",
    "author": "Spinoza",
-   "source": "Ethics, Part IV, proposition 67.",
+   "source": "Éthique, partie IV, proposition 67.",
    "film_v1": "films/017.mp4",
-   "narration_script": "Repairing the table, my aunt planes a ridge off the edge. I ask how long she expects it to last. She runs her palm across it and tells me where the children will sit on Sunday. Spinoza locates freedom in an attention turned toward living. There's room for three elbows on that edge now.",
-   "narration_sha256": "566bf5718bf2bb5618326b5137635e2e688c2f18334bfe2ba625e60534188264",
-   "youtube_title": "A Place Setting for Sunday · Passage Studies 017",
+   "narration_script": "En réparant la table, ma tante rabote une bosse le long du bord. Je lui demande combien de temps elle pense que ça va tenir. Elle passe la paume dessus et me dit où les enfants vont s’asseoir dimanche. Spinoza situe la liberté dans une attention tournée vers la vie. Sur ce bord, il y a maintenant de la place pour trois coudes.",
+   "narration_sha256": "6df204ba768d56fa0fd93475285e15bdc1b10994dedd7c8f09cf73c32368f4f5",
+   "youtube_title": "Un couvert pour dimanche · Passage Studies 017",
    "captions": {
-    "long": "Passage Studies 017/069 · A Place Setting for Sunday\n\nRepairing the table, my aunt planes a ridge off the edge. I ask how long she expects it to last.\n\nShe runs her palm across it and tells me where the children will sit on Sunday.\n\nSpinoza locates freedom in an attention turned toward living. There's room for three elbows on that edge now.\n\nReading: Ethics, Part IV, proposition 67.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Spinoza",
-    "x": "Passage Studies 017/069 · A Place Setting for Sunday\n\nRepairing the table, my aunt planes a ridge off the edge. I ask how long she expects it to last. She runs her palm across it and tells me where the children will sit on Sunday. Spinoza locates freedom in an attention turned…",
-    "bluesky": "Passage Studies 017/069 · A Place Setting for Sunday\n\nRepairing the table, my aunt planes a ridge off the edge. I ask how long she expects it to last. She runs her palm across it and tells me where the children will sit on Sunday. Spinoza locates freedom in an attention turned toward living.…"
+    "long": "Passage Studies 017/069 · Un couvert pour dimanche\n\nEn réparant la table, ma tante rabote une bosse le long du bord. Je lui demande combien de temps elle pense que ça va tenir.\n\nElle passe la paume dessus et me dit où les enfants vont s’asseoir dimanche.\n\nSpinoza situe la liberté dans une attention tournée vers la vie. Sur ce bord, il y a maintenant de la place pour trois coudes.\n\nLecture: Éthique, partie IV, proposition 67.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Spinoza",
+    "x": "Passage Studies 017/069 · Un couvert pour dimanche\n\nEn réparant la table, ma tante rabote une bosse le long du bord. Je lui demande combien de temps elle pense que ça va tenir. Elle passe la paume dessus et me dit où les enfants vont s’asseoir dimanche. Spinoza situe la liberté…",
+    "bluesky": "Passage Studies 017/069 · Un couvert pour dimanche\n\nEn réparant la table, ma tante rabote une bosse le long du bord. Je lui demande combien de temps elle pense que ça va tenir. Elle passe la paume dessus et me dit où les enfants vont s’asseoir dimanche. Spinoza situe la liberté dans une attention…"
    },
    "caption_lengths": {
-    "long": 479,
-    "x_weighted": 279,
-    "bluesky": 293
+    "long": 528,
+    "x_weighted": 280,
+    "bluesky": 298
    },
    "caption_trimmed": {
     "long": false,
@@ -492,20 +543,23 @@
   },
   {
    "n": 18,
-   "title": "My Name Has a Double",
+   "lang": "it",
+   "voice": "male",
+   "title": "Il mio nome ha un sosia",
+   "title_en": "My Name Has a Double",
    "author": "Derrida",
-   "source": "Signature Event Context, section on signatures.",
+   "source": "Firma evento contesto, sezione sulle firme.",
    "film_v1": "films/018.mp4",
-   "narration_script": "I sign for a parcel on a lumpy screen. The loops are crooked, but I recognize my own hand. A signature that never repeated a feature would make a poor signature. There's the catch: the resemblance that lets someone recognize my mark is also what gives somebody else a chance to imitate it.",
-   "narration_sha256": "79307fc2e2e3636438fdb721940426f3bc36e6de5cbf1ebc877a733463bfd560",
-   "youtube_title": "My Name Has a Double · Passage Studies 018",
+   "narration_script": "Firmo per un pacco su uno schermo bitorzoluto. I riccioli vengono storti, ma riconosco la mia grafia. Una firma che non ripetesse mai nessun tratto sarebbe una pessima firma. Ed ecco l’inghippo: la somiglianza che permette a qualcuno di riconoscere il mio segno è anche ciò che dà a qualcun altro la possibilità di imitarlo.",
+   "narration_sha256": "d5b107fba4443583aa1f4634168ee6d3d19f7014f5a481e3105873549738cd8f",
+   "youtube_title": "Il mio nome ha un sosia · Passage Studies 018",
    "captions": {
-    "long": "Passage Studies 018/069 · My Name Has a Double\n\nI sign for a parcel on a lumpy screen. The loops are crooked, but I recognize my own hand.\n\nA signature that never repeated a feature would make a poor signature.\n\nThere's the catch: the resemblance that lets someone recognize my mark is also what gives somebody else a chance to imitate it.\n\nReading: Signature Event Context, section on signatures.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Derrida",
-    "x": "Passage Studies 018/069 · My Name Has a Double\n\nI sign for a parcel on a lumpy screen. The loops are crooked, but I recognize my own hand. A signature that never repeated a feature would make a poor signature. There's the catch: the resemblance that lets someone recognize my…",
-    "bluesky": "Passage Studies 018/069 · My Name Has a Double\n\nI sign for a parcel on a lumpy screen. The loops are crooked, but I recognize my own hand. A signature that never repeated a feature would make a poor signature. There's the catch: the resemblance that lets someone recognize my mark is also what gives…"
+    "long": "Passage Studies 018/069 · Il mio nome ha un sosia\n\nFirmo per un pacco su uno schermo bitorzoluto. I riccioli vengono storti, ma riconosco la mia grafia.\n\nUna firma che non ripetesse mai nessun tratto sarebbe una pessima firma.\n\nEd ecco l’inghippo: la somiglianza che permette a qualcuno di riconoscere il mio segno è anche ciò che dà a qualcun altro la possibilità di imitarlo.\n\nLettura: Firma evento contesto, sezione sulle firme.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Derrida",
+    "x": "Passage Studies 018/069 · Il mio nome ha un sosia\n\nFirmo per un pacco su uno schermo bitorzoluto. I riccioli vengono storti, ma riconosco la mia grafia. Una firma che non ripetesse mai nessun tratto sarebbe una pessima firma. Ed ecco l’inghippo: la somiglianza che permette a…",
+    "bluesky": "Passage Studies 018/069 · Il mio nome ha un sosia\n\nFirmo per un pacco su uno schermo bitorzoluto. I riccioli vengono storti, ma riconosco la mia grafia. Una firma che non ripetesse mai nessun tratto sarebbe una pessima firma. Ed ecco l’inghippo: la somiglianza che permette a qualcuno di riconoscere…"
    },
    "caption_lengths": {
-    "long": 491,
+    "long": 535,
     "x_weighted": 277,
     "bluesky": 300
    },
@@ -517,7 +571,10 @@
   },
   {
    "n": 19,
+   "lang": "en",
+   "voice": "female",
    "title": "Instructions After Moving Day",
+   "title_en": "Instructions After Moving Day",
    "author": "Derrida",
    "source": "Signature Event Context, section on writing and telecommunication.",
    "film_v1": "films/019.mp4",
@@ -542,22 +599,25 @@
   },
   {
    "n": 20,
-   "title": "A Notice Changes Jobs",
+   "lang": "fr",
+   "voice": "male",
+   "title": "Une pancarte change de métier",
+   "title_en": "A Notice Changes Jobs",
    "author": "Derrida",
-   "source": "Signature Event Context, discussion of citation and context.",
+   "source": "Signature événement contexte, discussion sur la citation et le contexte.",
    "film_v1": "films/020.mp4",
-   "narration_script": "The laundromat closes and somebody takes its back-in-ten-minutes notice to a memorial for the owner. People see the familiar lettering and laugh. Then one of them starts to cry. The notice can do this new work because it can travel intact. Repeating the very same words doesn't guarantee repeating the same act.",
-   "narration_sha256": "7e60a9aa0344808ecaad7c278505c47098f896a69eee0988b16910af8dd501cb",
-   "youtube_title": "A Notice Changes Jobs · Passage Studies 020",
+   "narration_script": "La laverie ferme, et quelqu’un apporte sa pancarte « De retour dans dix minutes » à l’hommage rendu au patron. Les gens reconnaissent les lettres familières et rient. Puis l’un d’eux se met à pleurer. La pancarte peut faire ce nouveau travail parce qu’elle peut voyager intacte. Répéter exactement les mêmes mots ne garantit pas de répéter le même acte.",
+   "narration_sha256": "5b8313f6e476b01b74f6462cec085437c592faba62e70fc45e92f0f7ad967b89",
+   "youtube_title": "Une pancarte change de métier · Passage Studies 020",
    "captions": {
-    "long": "Passage Studies 020/069 · A Notice Changes Jobs\n\nThe laundromat closes and somebody takes its back-in-ten-minutes notice to a memorial for the owner.\n\nPeople see the familiar lettering and laugh. Then one of them starts to cry.\n\nThe notice can do this new work because it can travel intact. Repeating the very same words doesn't guarantee repeating the same act.\n\nReading: Signature Event Context, discussion of citation and context.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Derrida",
-    "x": "Passage Studies 020/069 · A Notice Changes Jobs\n\nThe laundromat closes and somebody takes its back-in-ten-minutes notice to a memorial for the owner. People see the familiar lettering and laugh. Then one of them starts to cry. The notice can do this new work because it can…",
-    "bluesky": "Passage Studies 020/069 · A Notice Changes Jobs\n\nThe laundromat closes and somebody takes its back-in-ten-minutes notice to a memorial for the owner. People see the familiar lettering and laugh. Then one of them starts to cry. The notice can do this new work because it can travel intact. Repeating…"
+    "long": "Passage Studies 020/069 · Une pancarte change de métier\n\nLa laverie ferme, et quelqu’un apporte sa pancarte « De retour dans dix minutes » à l’hommage rendu au patron.\n\nLes gens reconnaissent les lettres familières et rient. Puis l’un d’eux se met à pleurer.\n\nLa pancarte peut faire ce nouveau travail parce qu’elle peut voyager intacte. Répéter exactement les mêmes mots ne garantit pas de répéter le même acte.\n\nLecture: Signature événement contexte, discussion sur la citation et le contexte.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Derrida",
+    "x": "Passage Studies 020/069 · Une pancarte change de métier\n\nLa laverie ferme, et quelqu’un apporte sa pancarte « De retour dans dix minutes » à l’hommage rendu au patron. Les gens reconnaissent les lettres familières et rient. Puis l’un d’eux se met à pleurer. La pancarte peut…",
+    "bluesky": "Passage Studies 020/069 · Une pancarte change de métier\n\nLa laverie ferme, et quelqu’un apporte sa pancarte « De retour dans dix minutes » à l’hommage rendu au patron. Les gens reconnaissent les lettres familières et rient. Puis l’un d’eux se met à pleurer. La pancarte peut faire ce nouveau travail…"
    },
    "caption_lengths": {
-    "long": 527,
-    "x_weighted": 275,
-    "bluesky": 299
+    "long": 595,
+    "x_weighted": 276,
+    "bluesky": 300
    },
    "caption_trimmed": {
     "long": false,
@@ -567,22 +627,25 @@
   },
   {
    "n": 21,
-   "title": "Yesterday at the Rehearsal",
+   "lang": "it",
+   "voice": "female",
+   "title": "Ieri, alle prove",
+   "title_en": "Yesterday at the Rehearsal",
    "author": "Derrida",
-   "source": "Signature Event Context, discussion of Austin and performative utterances.",
+   "source": "Firma evento contesto, discussione su Austin e gli enunciati performativi.",
    "film_v1": "films/021.mp4",
-   "narration_script": "Yesterday the couple rehearsed their wedding vows. This morning the same mouths make the same sounds and everybody gets up to clap. Knowing a formula by heart doesn't make a promise false. It's partly how the promise can be recognized. Nothing in those syllables alone marks which morning we're listening to.",
-   "narration_sha256": "0e2405eab5f8509f9e510adae0066faae3d86b6c33dcc459f3362c9cb90d2038",
-   "youtube_title": "Yesterday at the Rehearsal · Passage Studies 021",
+   "narration_script": "Ieri la coppia ha provato le promesse di matrimonio. Stamattina le stesse bocche fanno gli stessi suoni e tutti si alzano ad applaudire. Sapere una formula a memoria non rende falsa una promessa. In parte, è proprio così che la promessa si riconosce. Niente, in quelle sillabe prese da sole, indica quale mattina stiamo ascoltando.",
+   "narration_sha256": "5932beca7035420b25923a8c2ca0bfacb29b1726893b224113a38120d5c8794a",
+   "youtube_title": "Ieri, alle prove · Passage Studies 021",
    "captions": {
-    "long": "Passage Studies 021/069 · Yesterday at the Rehearsal\n\nYesterday the couple rehearsed their wedding vows. This morning the same mouths make the same sounds and everybody gets up to clap.\n\nKnowing a formula by heart doesn't make a promise false. It's partly how the promise can be recognized.\n\nNothing in those syllables alone marks which morning we're listening to.\n\nReading: Signature Event Context, discussion of Austin and performative utterances.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Derrida",
-    "x": "Passage Studies 021/069 · Yesterday at the Rehearsal\n\nYesterday the couple rehearsed their wedding vows. This morning the same mouths make the same sounds and everybody gets up to clap. Knowing a formula by heart doesn't make a promise false. It's partly how the promise can be…",
-    "bluesky": "Passage Studies 021/069 · Yesterday at the Rehearsal\n\nYesterday the couple rehearsed their wedding vows. This morning the same mouths make the same sounds and everybody gets up to clap. Knowing a formula by heart doesn't make a promise false. It's partly how the promise can be recognized. Nothing…"
+    "long": "Passage Studies 021/069 · Ieri, alle prove\n\nIeri la coppia ha provato le promesse di matrimonio. Stamattina le stesse bocche fanno gli stessi suoni e tutti si alzano ad applaudire.\n\nSapere una formula a memoria non rende falsa una promessa. In parte, è proprio così che la promessa si riconosce.\n\nNiente, in quelle sillabe prese da sole, indica quale mattina stiamo ascoltando.\n\nLettura: Firma evento contesto, discussione su Austin e gli enunciati performativi.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Derrida",
+    "x": "Passage Studies 021/069 · Ieri, alle prove\n\nIeri la coppia ha provato le promesse di matrimonio. Stamattina le stesse bocche fanno gli stessi suoni e tutti si alzano ad applaudire. Sapere una formula a memoria non rende falsa una promessa. In parte, è proprio così che la…",
+    "bluesky": "Passage Studies 021/069 · Ieri, alle prove\n\nIeri la coppia ha provato le promesse di matrimonio. Stamattina le stesse bocche fanno gli stessi suoni e tutti si alzano ad applaudire. Sapere una formula a memoria non rende falsa una promessa. In parte, è proprio così che la promessa si riconosce.…"
    },
    "caption_lengths": {
-    "long": 543,
-    "x_weighted": 279,
-    "bluesky": 298
+    "long": 566,
+    "x_weighted": 273,
+    "bluesky": 295
    },
    "caption_trimmed": {
     "long": false,
@@ -592,7 +655,10 @@
   },
   {
    "n": 22,
+   "lang": "en",
+   "voice": "male",
    "title": "The Letter the Ear Misses",
+   "title_en": "The Letter the Ear Misses",
    "author": "Derrida",
    "source": "Différance, opening discussion of the letter a.",
    "film_v1": "films/022.mp4",
@@ -617,22 +683,25 @@
   },
   {
    "n": 23,
-   "title": "Blue, Until the Next Swatch",
+   "lang": "fr",
+   "voice": "female",
+   "title": "Bleu, jusqu’à l’échantillon suivant",
+   "title_en": "Blue, Until the Next Swatch",
    "author": "Derrida",
-   "source": "Différance, discussion of differences and the trace.",
+   "source": "La différance, discussion sur les différences et la trace.",
    "film_v1": "films/023.mp4",
-   "narration_script": "In the paint shop a card looks blue beside the green. Place it beside the navy and suddenly it looks green. The card hasn't changed. The differences that let me place it have. Words, too, take their bearings from other words, including ones we haven't spoken. No little sample contains its meaning all by itself.",
-   "narration_sha256": "e5d9c62c869e0cc4df0f5e97a5db1a8d38897c7862f606154760bccb62210dac",
-   "youtube_title": "Blue, Until the Next Swatch · Passage Studies 023",
+   "narration_script": "Au magasin de peinture, un échantillon paraît bleu à côté du vert. Mettez-le à côté du bleu marine : d’un coup, il paraît vert. L’échantillon n’a pas changé. Les différences qui me permettent de le situer, si. Les mots aussi prennent leurs repères sur d’autres mots, y compris ceux qu’on n’a pas prononcés. Aucun petit échantillon ne contient son sens à lui tout seul.",
+   "narration_sha256": "2827e03420cf767ddab21eb267ec016172621aee27319a81c0aea9a540f77ff0",
+   "youtube_title": "Bleu, jusqu’à l’échantillon suivant · Passage Studies 023",
    "captions": {
-    "long": "Passage Studies 023/069 · Blue, Until the Next Swatch\n\nIn the paint shop a card looks blue beside the green. Place it beside the navy and suddenly it looks green.\n\nThe card hasn't changed. The differences that let me place it have.\n\nWords, too, take their bearings from other words, including ones we haven't spoken. No little sample contains its meaning all by itself.\n\nReading: Différance, discussion of differences and the trace.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Derrida",
-    "x": "Passage Studies 023/069 · Blue, Until the Next Swatch\n\nIn the paint shop a card looks blue beside the green. Place it beside the navy and suddenly it looks green. The card hasn't changed. The differences that let me place it have. Words, too, take their bearings from other…",
-    "bluesky": "Passage Studies 023/069 · Blue, Until the Next Swatch\n\nIn the paint shop a card looks blue beside the green. Place it beside the navy and suddenly it looks green. The card hasn't changed. The differences that let me place it have. Words, too, take their bearings from other words, including ones we…"
+    "long": "Passage Studies 023/069 · Bleu, jusqu’à l’échantillon suivant\n\nAu magasin de peinture, un échantillon paraît bleu à côté du vert. Mettez-le à côté du bleu marine : d’un coup, il paraît vert.\n\nL’échantillon n’a pas changé. Les différences qui me permettent de le situer, si.\n\nLes mots aussi prennent leurs repères sur d’autres mots, y compris ceux qu’on n’a pas prononcés. Aucun petit échantillon ne contient son sens à lui tout seul.\n\nLecture: La différance, discussion sur les différences et la trace.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Derrida",
+    "x": "Passage Studies 023/069 · Bleu, jusqu’à l’échantillon suivant\n\nAu magasin de peinture, un échantillon paraît bleu à côté du vert. Mettez-le à côté du bleu marine : d’un coup, il paraît vert. L’échantillon n’a pas changé. Les différences qui me permettent de le situer, si. Les…",
+    "bluesky": "Passage Studies 023/069 · Bleu, jusqu’à l’échantillon suivant\n\nAu magasin de peinture, un échantillon paraît bleu à côté du vert. Mettez-le à côté du bleu marine : d’un coup, il paraît vert. L’échantillon n’a pas changé. Les différences qui me permettent de le situer, si. Les mots aussi prennent…"
    },
    "caption_lengths": {
-    "long": 526,
-    "x_weighted": 275,
-    "bluesky": 299
+    "long": 602,
+    "x_weighted": 278,
+    "bluesky": 297
    },
    "caption_trimmed": {
     "long": false,
@@ -642,22 +711,25 @@
   },
   {
    "n": 24,
-   "title": "A Camera That Keeps Minutes",
+   "lang": "it",
+   "voice": "male",
+   "title": "Una videocamera che fa il verbale",
+   "title_en": "A Camera That Keeps Minutes",
    "author": "Derrida",
-   "source": "Archive Fever: A Freudian Impression, Exergue.",
+   "source": "Mal d’archivio. Un’impressione freudiana, Esergo.",
    "film_v1": "films/024.mp4",
-   "narration_script": "For the family record, one cousin writes down the speeches. Another sets a camera beside the cake. The notebook misses a raised eyebrow. At the sight of the camera, the speaker straightens his collar. Choosing how to keep an event changes more than what survives. Sometimes it changes what happens in the first place.",
-   "narration_sha256": "b5d7d04dce6a348f3f9435ac7a269c75161f9d5ef8c01ff1297432702e4234c0",
-   "youtube_title": "A Camera That Keeps Minutes · Passage Studies 024",
+   "narration_script": "Per l’archivio di famiglia, un cugino trascrive i discorsi. Un altro piazza una videocamera accanto alla torta. Il quaderno si perde un sopracciglio alzato. Alla vista della videocamera, l’oratore si aggiusta il colletto. Scegliere come conservare un evento cambia più di ciò che sopravvive. A volte cambia già quello che succede.",
+   "narration_sha256": "f7a19afbdf981e9a01ae2c6364e682c7a46c9f0bfafae5802274ef1ff2fc4190",
+   "youtube_title": "Una videocamera che fa il verbale · Passage Studies 024",
    "captions": {
-    "long": "Passage Studies 024/069 · A Camera That Keeps Minutes\n\nFor the family record, one cousin writes down the speeches. Another sets a camera beside the cake.\n\nThe notebook misses a raised eyebrow. At the sight of the camera, the speaker straightens his collar.\n\nChoosing how to keep an event changes more than what survives. Sometimes it changes what happens in the first place.\n\nReading: Archive Fever: A Freudian Impression, Exergue.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Derrida",
-    "x": "Passage Studies 024/069 · A Camera That Keeps Minutes\n\nFor the family record, one cousin writes down the speeches. Another sets a camera beside the cake. The notebook misses a raised eyebrow. At the sight of the camera, the speaker straightens his collar. Choosing how to keep…",
-    "bluesky": "Passage Studies 024/069 · A Camera That Keeps Minutes\n\nFor the family record, one cousin writes down the speeches. Another sets a camera beside the cake. The notebook misses a raised eyebrow. At the sight of the camera, the speaker straightens his collar. Choosing how to keep an event changes more…"
+    "long": "Passage Studies 024/069 · Una videocamera che fa il verbale\n\nPer l’archivio di famiglia, un cugino trascrive i discorsi. Un altro piazza una videocamera accanto alla torta.\n\nIl quaderno si perde un sopracciglio alzato. Alla vista della videocamera, l’oratore si aggiusta il colletto.\n\nScegliere come conservare un evento cambia più di ciò che sopravvive. A volte cambia già quello che succede.\n\nLettura: Mal d’archivio. Un’impressione freudiana, Esergo.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Derrida",
+    "x": "Passage Studies 024/069 · Una videocamera che fa il verbale\n\nPer l’archivio di famiglia, un cugino trascrive i discorsi. Un altro piazza una videocamera accanto alla torta. Il quaderno si perde un sopracciglio alzato. Alla vista della videocamera, l’oratore si aggiusta il…",
+    "bluesky": "Passage Studies 024/069 · Una videocamera che fa il verbale\n\nPer l’archivio di famiglia, un cugino trascrive i discorsi. Un altro piazza una videocamera accanto alla torta. Il quaderno si perde un sopracciglio alzato. Alla vista della videocamera, l’oratore si aggiusta il colletto. Scegliere come…"
    },
    "caption_lengths": {
-    "long": 525,
-    "x_weighted": 278,
-    "bluesky": 299
+    "long": 557,
+    "x_weighted": 274,
+    "bluesky": 298
    },
    "caption_trimmed": {
     "long": false,
@@ -667,7 +739,10 @@
   },
   {
    "n": 25,
+   "lang": "en",
+   "voice": "female",
    "title": "The Cabinet Has Office Hours",
+   "title_en": "The Cabinet Has Office Hours",
    "author": "Derrida",
    "source": "Archive Fever: A Freudian Impression, opening discussion of archons and access.",
    "film_v1": "films/025.mp4",
@@ -692,22 +767,25 @@
   },
   {
    "n": 26,
-   "title": "A Name Before a Towel",
+   "lang": "fr",
+   "voice": "male",
+   "title": "Un nom avant une serviette",
+   "title_en": "A Name Before a Towel",
    "author": "Derrida",
-   "source": "Of Hospitality, first seminar, on the foreigner's name and unconditional hospitality.",
+   "source": "De l’hospitalité, premier séminaire, sur le nom de l’étranger et l’hospitalité inconditionnelle.",
    "film_v1": "films/026.mp4",
-   "narration_script": "Someone dripping wet steps into the lobby. The receptionist reaches for the guest book; the cleaner reaches for a towel. The book helps a house look after its guests. Yet the towel answers a need before the visitor has identified herself. Derrida asks what a welcome loses when a name must always come first.",
-   "narration_sha256": "b0b222cc49fbe6ee9404539851b570749ee666f9028e09ce54263fb6136f8e50",
-   "youtube_title": "A Name Before a Towel · Passage Studies 026",
+   "narration_script": "Une silhouette trempée entre dans le hall. Le réceptionniste attrape le registre ; l’agent d’entretien, une serviette. Le registre aide une maison à prendre soin de ses hôtes. Mais la serviette répond à un besoin avant même que la visiteuse ait dit qui elle est. Derrida demande ce que perd un accueil quand le nom doit toujours passer en premier.",
+   "narration_sha256": "b4ce3bf26ee855396f4522a9297df01d4bd8e11b90f8d3bcac01a82fdd3780f5",
+   "youtube_title": "Un nom avant une serviette · Passage Studies 026",
    "captions": {
-    "long": "Passage Studies 026/069 · A Name Before a Towel\n\nSomeone dripping wet steps into the lobby. The receptionist reaches for the guest book; the cleaner reaches for a towel.\n\nThe book helps a house look after its guests. Yet the towel answers a need before the visitor has identified herself.\n\nDerrida asks what a welcome loses when a name must always come first.\n\nReading: Of Hospitality, first seminar, on the foreigner's name and unconditional hospitality.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Derrida",
-    "x": "Passage Studies 026/069 · A Name Before a Towel\n\nSomeone dripping wet steps into the lobby. The receptionist reaches for the guest book; the cleaner reaches for a towel. The book helps a house look after its guests. Yet the towel answers a need before the visitor has identified…",
-    "bluesky": "Passage Studies 026/069 · A Name Before a Towel\n\nSomeone dripping wet steps into the lobby. The receptionist reaches for the guest book; the cleaner reaches for a towel. The book helps a house look after its guests. Yet the towel answers a need before the visitor has identified herself. Derrida…"
+    "long": "Passage Studies 026/069 · Un nom avant une serviette\n\nUne silhouette trempée entre dans le hall. Le réceptionniste attrape le registre ; l’agent d’entretien, une serviette.\n\nLe registre aide une maison à prendre soin de ses hôtes. Mais la serviette répond à un besoin avant même que la visiteuse ait dit qui elle est.\n\nDerrida demande ce que perd un accueil quand le nom doit toujours passer en premier.\n\nLecture: De l’hospitalité, premier séminaire, sur le nom de l’étranger et l’hospitalité inconditionnelle.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Derrida",
+    "x": "Passage Studies 026/069 · Un nom avant une serviette\n\nUne silhouette trempée entre dans le hall. Le réceptionniste attrape le registre ; l’agent d’entretien, une serviette. Le registre aide une maison à prendre soin de ses hôtes. Mais la serviette répond à un besoin avant même…",
+    "bluesky": "Passage Studies 026/069 · Un nom avant une serviette\n\nUne silhouette trempée entre dans le hall. Le réceptionniste attrape le registre ; l’agent d’entretien, une serviette. Le registre aide une maison à prendre soin de ses hôtes. Mais la serviette répond à un besoin avant même que la visiteuse ait…"
    },
    "caption_lengths": {
-    "long": 549,
-    "x_weighted": 280,
-    "bluesky": 296
+    "long": 610,
+    "x_weighted": 279,
+    "bluesky": 299
    },
    "caption_trimmed": {
     "long": false,
@@ -717,22 +795,25 @@
   },
   {
    "n": 27,
-   "title": "Who Gets a Cupboard?",
+   "lang": "it",
+   "voice": "female",
+   "title": "A chi spetta un pensile?",
+   "title_en": "Who Gets a Cupboard?",
    "author": "Derrida",
-   "source": "Of Hospitality, seminars on mastery of the home and the laws of hospitality.",
+   "source": "Sull’ospitalità, seminari sulla padronanza della casa e sulle leggi dell’ospitalità.",
    "film_v1": "films/027.mp4",
-   "narration_script": "I tell a guest to make herself at home. Next morning the mugs are in another cupboard. I move them back. My invitation meant something, but so did that tiny act of ownership. Can I offer my home without remaining the one who decides, even about a mug, what counts as being at home?",
-   "narration_sha256": "3bd136d7982efbb938f34c99d46a4f5030df3936610f06fffd1369c71ea8008f",
-   "youtube_title": "Who Gets a Cupboard? · Passage Studies 027",
+   "narration_script": "Dico a un’ospite di fare come se fosse a casa sua. La mattina dopo le tazze sono in un altro pensile. Le rimetto a posto. Il mio invito voleva dire qualcosa, ma anche quel minuscolo gesto da padrona di casa. Posso offrire casa mia senza restare quella che decide, perfino su una tazza, cosa vuol dire sentirsi a casa?",
+   "narration_sha256": "0268776c40a3bd1bb0c78c98a3d055cc329f13d0d7c1d417526615029bba8719",
+   "youtube_title": "A chi spetta un pensile? · Passage Studies 027",
    "captions": {
-    "long": "Passage Studies 027/069 · Who Gets a Cupboard?\n\nI tell a guest to make herself at home. Next morning the mugs are in another cupboard. I move them back.\n\nMy invitation meant something, but so did that tiny act of ownership.\n\nCan I offer my home without remaining the one who decides, even about a mug, what counts as being at home?\n\nReading: Of Hospitality, seminars on mastery of the home and the laws of hospitality.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Derrida",
-    "x": "Passage Studies 027/069 · Who Gets a Cupboard?\n\nI tell a guest to make herself at home. Next morning the mugs are in another cupboard. I move them back. My invitation meant something, but so did that tiny act of ownership. Can I offer my home without remaining the one who…",
-    "bluesky": "Passage Studies 027/069 · Who Gets a Cupboard?\n\nI tell a guest to make herself at home. Next morning the mugs are in another cupboard. I move them back. My invitation meant something, but so did that tiny act of ownership. Can I offer my home without remaining the one who decides, even about a mug,…"
+    "long": "Passage Studies 027/069 · A chi spetta un pensile?\n\nDico a un’ospite di fare come se fosse a casa sua. La mattina dopo le tazze sono in un altro pensile. Le rimetto a posto.\n\nIl mio invito voleva dire qualcosa, ma anche quel minuscolo gesto da padrona di casa.\n\nPosso offrire casa mia senza restare quella che decide, perfino su una tazza, cosa vuol dire sentirsi a casa?\n\nLettura: Sull’ospitalità, seminari sulla padronanza della casa e sulle leggi dell’ospitalità.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Derrida",
+    "x": "Passage Studies 027/069 · A chi spetta un pensile?\n\nDico a un’ospite di fare come se fosse a casa sua. La mattina dopo le tazze sono in un altro pensile. Le rimetto a posto. Il mio invito voleva dire qualcosa, ma anche quel minuscolo gesto da padrona di casa. Posso offrire casa…",
+    "bluesky": "Passage Studies 027/069 · A chi spetta un pensile?\n\nDico a un’ospite di fare come se fosse a casa sua. La mattina dopo le tazze sono in un altro pensile. Le rimetto a posto. Il mio invito voleva dire qualcosa, ma anche quel minuscolo gesto da padrona di casa. Posso offrire casa mia senza restare…"
    },
    "caption_lengths": {
-    "long": 512,
-    "x_weighted": 274,
-    "bluesky": 300
+    "long": 570,
+    "x_weighted": 280,
+    "bluesky": 297
    },
    "caption_trimmed": {
     "long": false,
@@ -742,7 +823,10 @@
   },
   {
    "n": 28,
+   "lang": "en",
+   "voice": "male",
    "title": "The Welcome Button",
+   "title_en": "The Welcome Button",
    "author": "Derrida",
    "source": "Of Hospitality, first seminar, on the foreigner and the language of the host.",
    "film_v1": "films/028.mp4",
@@ -767,22 +851,25 @@
   },
   {
    "n": 29,
-   "title": "Anonymous, Except to Me",
+   "lang": "fr",
+   "voice": "female",
+   "title": "Anonyme, sauf pour moi",
+   "title_en": "Anonymous, Except to Me",
    "author": "Derrida",
-   "source": "Given Time I: Counterfeit Money, chapter 1.",
+   "source": "Donner le temps. 1. La fausse monnaie, chapitre 1.",
    "film_v1": "films/029.mp4",
-   "narration_script": "I leave a grocery voucher in a neighbor's mailbox without my name. Nobody needs to thank me. Walking home I catch myself admiring the kind of person who'd do that. A return can be small enough to fit inside the giver. That makes a gift without any return surprisingly hard to pin down.",
-   "narration_sha256": "eece10303ddd828e8b576017dbade608e2776e9333fe0659ffffc0c40183c404",
-   "youtube_title": "Anonymous, Except to Me · Passage Studies 029",
+   "narration_script": "Je glisse un bon pour les courses dans la boîte aux lettres d’un voisin, sans signer. Personne n’a besoin de me remercier. En rentrant, je me surprends à admirer le genre de personne qui ferait ça. Un retour peut être assez petit pour tenir à l’intérieur de la personne qui donne. Du coup, un don sans aucun retour devient étonnamment difficile à cerner.",
+   "narration_sha256": "ecf4a6877f7f1848f319b7e41172cf1cf3604b8fadf9c21bb80993b7bc54bd2c",
+   "youtube_title": "Anonyme, sauf pour moi · Passage Studies 029",
    "captions": {
-    "long": "Passage Studies 029/069 · Anonymous, Except to Me\n\nI leave a grocery voucher in a neighbor's mailbox without my name. Nobody needs to thank me.\n\nWalking home I catch myself admiring the kind of person who'd do that.\n\nA return can be small enough to fit inside the giver. That makes a gift without any return surprisingly hard to pin down.\n\nReading: Given Time I: Counterfeit Money, chapter 1.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Derrida",
-    "x": "Passage Studies 029/069 · Anonymous, Except to Me\n\nI leave a grocery voucher in a neighbor's mailbox without my name. Nobody needs to thank me. Walking home I catch myself admiring the kind of person who'd do that. A return can be small enough to fit inside the giver. That…",
-    "bluesky": "Passage Studies 029/069 · Anonymous, Except to Me\n\nI leave a grocery voucher in a neighbor's mailbox without my name. Nobody needs to thank me. Walking home I catch myself admiring the kind of person who'd do that. A return can be small enough to fit inside the giver. That makes a gift without any…"
+    "long": "Passage Studies 029/069 · Anonyme, sauf pour moi\n\nJe glisse un bon pour les courses dans la boîte aux lettres d’un voisin, sans signer. Personne n’a besoin de me remercier.\n\nEn rentrant, je me surprends à admirer le genre de personne qui ferait ça.\n\nUn retour peut être assez petit pour tenir à l’intérieur de la personne qui donne. Du coup, un don sans aucun retour devient étonnamment difficile à cerner.\n\nLecture: Donner le temps. 1. La fausse monnaie, chapitre 1.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Derrida",
+    "x": "Passage Studies 029/069 · Anonyme, sauf pour moi\n\nJe glisse un bon pour les courses dans la boîte aux lettres d’un voisin, sans signer. Personne n’a besoin de me remercier. En rentrant, je me surprends à admirer le genre de personne qui ferait ça. Un retour peut être assez…",
+    "bluesky": "Passage Studies 029/069 · Anonyme, sauf pour moi\n\nJe glisse un bon pour les courses dans la boîte aux lettres d’un voisin, sans signer. Personne n’a besoin de me remercier. En rentrant, je me surprends à admirer le genre de personne qui ferait ça. Un retour peut être assez petit pour tenir à…"
    },
    "caption_lengths": {
-    "long": 486,
+    "long": 567,
     "x_weighted": 275,
-    "bluesky": 299
+    "bluesky": 293
    },
    "caption_trimmed": {
     "long": false,
@@ -792,22 +879,25 @@
   },
   {
    "n": 30,
-   "title": "One Minute After Closing",
+   "lang": "it",
+   "voice": "male",
+   "title": "Un minuto dopo la chiusura",
+   "title_en": "One Minute After Closing",
    "author": "Derrida",
-   "source": "Force of Law: The Mystical Foundation of Authority, first aporia.",
+   "source": "Forza di legge. Il «fondamento mistico dell’autorità», prima aporia.",
    "film_v1": "films/030.mp4",
-   "narration_script": "The grant desk shuts at five. At five past, a courier brings the application that wouldn't fit through the letter slot. Ignore the deadline and earlier applicants have a complaint. Apply it blindly and the shape of a slot decides someone's case. Fairness needs a rule. It also needs somebody answerable for reading it here.",
-   "narration_sha256": "d5db19950f0eab58b8e66a8fa1726746ce96844167b4a750045f698a3f22463d",
-   "youtube_title": "One Minute After Closing · Passage Studies 030",
+   "narration_script": "Lo sportello dei contributi chiude alle cinque. Alle cinque e cinque, un corriere porta la domanda che non passava dalla buca delle lettere. Ignora la scadenza, e chi ha fatto domanda prima ha di che lamentarsi. Applicala alla cieca, e la forma di una fessura decide il caso di qualcuno. L’equità ha bisogno di una regola. E anche di qualcuno che si assuma la responsabilità di leggerla, qui.",
+   "narration_sha256": "5628d227d4480bfef871294da12bf610da8f85533bae34444cd50212b229273c",
+   "youtube_title": "Un minuto dopo la chiusura · Passage Studies 030",
    "captions": {
-    "long": "Passage Studies 030/069 · One Minute After Closing\n\nThe grant desk shuts at five. At five past, a courier brings the application that wouldn't fit through the letter slot.\n\nIgnore the deadline and earlier applicants have a complaint. Apply it blindly and the shape of a slot decides someone's case.\n\nFairness needs a rule. It also needs somebody answerable for reading it here.\n\nReading: Force of Law: The Mystical Foundation of Authority, first aporia.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Derrida",
-    "x": "Passage Studies 030/069 · One Minute After Closing\n\nThe grant desk shuts at five. At five past, a courier brings the application that wouldn't fit through the letter slot. Ignore the deadline and earlier applicants have a complaint. Apply it blindly and the shape of a slot…",
-    "bluesky": "Passage Studies 030/069 · One Minute After Closing\n\nThe grant desk shuts at five. At five past, a courier brings the application that wouldn't fit through the letter slot. Ignore the deadline and earlier applicants have a complaint. Apply it blindly and the shape of a slot decides someone's case.…"
+    "long": "Passage Studies 030/069 · Un minuto dopo la chiusura\n\nLo sportello dei contributi chiude alle cinque. Alle cinque e cinque, un corriere porta la domanda che non passava dalla buca delle lettere.\n\nIgnora la scadenza, e chi ha fatto domanda prima ha di che lamentarsi. Applicala alla cieca, e la forma di una fessura decide il caso di qualcuno.\n\nL’equità ha bisogno di una regola. E anche di qualcuno che si assuma la responsabilità di leggerla, qui.\n\nLettura: Forza di legge. Il «fondamento mistico dell’autorità», prima aporia.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Derrida",
+    "x": "Passage Studies 030/069 · Un minuto dopo la chiusura\n\nLo sportello dei contributi chiude alle cinque. Alle cinque e cinque, un corriere porta la domanda che non passava dalla buca delle lettere. Ignora la scadenza, e chi ha fatto domanda prima ha di che lamentarsi. Applicala…",
+    "bluesky": "Passage Studies 030/069 · Un minuto dopo la chiusura\n\nLo sportello dei contributi chiude alle cinque. Alle cinque e cinque, un corriere porta la domanda che non passava dalla buca delle lettere. Ignora la scadenza, e chi ha fatto domanda prima ha di che lamentarsi. Applicala alla cieca, e la forma…"
    },
    "caption_lengths": {
-    "long": 547,
-    "x_weighted": 275,
-    "bluesky": 298
+    "long": 631,
+    "x_weighted": 277,
+    "bluesky": 299
    },
    "caption_trimmed": {
     "long": false,
@@ -817,7 +907,10 @@
   },
   {
    "n": 31,
+   "lang": "en",
+   "voice": "female",
    "title": "The Bus That Cannot Wait",
+   "title_en": "The Bus That Cannot Wait",
    "author": "Derrida",
    "source": "Force of Law: The Mystical Foundation of Authority, third aporia.",
    "film_v1": "films/031.mp4",
@@ -842,22 +935,25 @@
   },
   {
    "n": 32,
-   "title": "The Recipe in the Margin",
+   "lang": "fr",
+   "voice": "male",
+   "title": "La recette dans la marge",
+   "title_en": "The Recipe in the Margin",
    "author": "Derrida",
-   "source": "Of Grammatology, Part II, chapter 2, That Dangerous Supplement.",
+   "source": "De la grammatologie, deuxième partie, chapitre 2, « Ce dangereux supplément… ».",
    "film_v1": "films/032.mp4",
-   "narration_script": "The cookbook calls the handwritten note an optional extra. Without it, nobody knows what Grandma meant by a glass of flour. The note fills a gap in the supposedly complete recipe. Now it's doing some of the recipe's work. Watch what an extra has to supply before you decide it was merely added on.",
-   "narration_sha256": "30a83a98dff1ac0fff56f3957b783e09524e87af47ec36017391d7ac729a2a9d",
-   "youtube_title": "The Recipe in the Margin · Passage Studies 032",
+   "narration_script": "Le livre de cuisine qualifie la note manuscrite de supplément facultatif. Sans elle, personne ne sait ce que Mamie entendait par « un verre de farine ». La note comble un manque dans une recette soi-disant complète. Désormais, elle fait une partie du travail de la recette. Regardez ce qu’un supplément doit suppléer avant de décider qu’il était simplement en plus.",
+   "narration_sha256": "9cbcb6fe2029c13cbf7e99f469b596e2bb818133a6158aebfc320ae0e0707a91",
+   "youtube_title": "La recette dans la marge · Passage Studies 032",
    "captions": {
-    "long": "Passage Studies 032/069 · The Recipe in the Margin\n\nThe cookbook calls the handwritten note an optional extra. Without it, nobody knows what Grandma meant by a glass of flour.\n\nThe note fills a gap in the supposedly complete recipe. Now it's doing some of the recipe's work.\n\nWatch what an extra has to supply before you decide it was merely added on.\n\nReading: Of Grammatology, Part II, chapter 2, That Dangerous Supplement.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Derrida",
-    "x": "Passage Studies 032/069 · The Recipe in the Margin\n\nThe cookbook calls the handwritten note an optional extra. Without it, nobody knows what Grandma meant by a glass of flour. The note fills a gap in the supposedly complete recipe. Now it's doing some of the recipe's work.…",
-    "bluesky": "Passage Studies 032/069 · The Recipe in the Margin\n\nThe cookbook calls the handwritten note an optional extra. Without it, nobody knows what Grandma meant by a glass of flour. The note fills a gap in the supposedly complete recipe. Now it's doing some of the recipe's work. Watch what an extra has…"
+    "long": "Passage Studies 032/069 · La recette dans la marge\n\nLe livre de cuisine qualifie la note manuscrite de supplément facultatif. Sans elle, personne ne sait ce que Mamie entendait par « un verre de farine ».\n\nLa note comble un manque dans une recette soi-disant complète. Désormais, elle fait une partie du travail de la recette.\n\nRegardez ce qu’un supplément doit suppléer avant de décider qu’il était simplement en plus.\n\nLecture: De la grammatologie, deuxième partie, chapitre 2, « Ce dangereux supplément… ».\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Derrida",
+    "x": "Passage Studies 032/069 · La recette dans la marge\n\nLe livre de cuisine qualifie la note manuscrite de supplément facultatif. Sans elle, personne ne sait ce que Mamie entendait par « un verre de farine ». La note comble un manque dans une recette soi-disant complète. Désormais,…",
+    "bluesky": "Passage Studies 032/069 · La recette dans la marge\n\nLe livre de cuisine qualifie la note manuscrite de supplément facultatif. Sans elle, personne ne sait ce que Mamie entendait par « un verre de farine ». La note comble un manque dans une recette soi-disant complète. Désormais, elle fait une partie…"
    },
    "caption_lengths": {
-    "long": 519,
-    "x_weighted": 275,
-    "bluesky": 298
+    "long": 609,
+    "x_weighted": 280,
+    "bluesky": 300
    },
    "caption_trimmed": {
     "long": false,
@@ -867,22 +963,25 @@
   },
   {
    "n": 33,
-   "title": "One Word, Two Tickets",
+   "lang": "it",
+   "voice": "female",
+   "title": "Una parola, due biglietti",
+   "title_en": "One Word, Two Tickets",
    "author": "Derrida",
-   "source": "Letter to a Japanese Friend, on translation and the absence of a single original meaning for deconstruction.",
+   "source": "Lettera a un amico giapponese, sulla traduzione e sull’assenza di un unico significato originario di «decostruzione».",
    "film_v1": "films/033.mp4",
-   "narration_script": "A translator sees the word fare on two tickets. On one it means the price of the journey. On a dinner ticket it means the food. Which meaning is the original she was supposed to carry over? Sometimes translation exposes a choice that readers of the first language were making all along.",
-   "narration_sha256": "456fb7f89941111e04a416416553645c549535d32b3cfe059d7599ba1577641b",
-   "youtube_title": "One Word, Two Tickets · Passage Studies 033",
+   "narration_script": "Una traduttrice trova la parola inglese «fare» su due biglietti. Su uno indica il prezzo del viaggio. Su un biglietto per una cena indica il cibo. Quale significato è l’originale che avrebbe dovuto traghettare? A volte la traduzione porta alla luce una scelta che i lettori della lingua di partenza facevano da sempre.",
+   "narration_sha256": "7cbace6d144cf6a2f2837620d20e5af031d1b93d14c99bc2197c9687b1b627c2",
+   "youtube_title": "Una parola, due biglietti · Passage Studies 033",
    "captions": {
-    "long": "Passage Studies 033/069 · One Word, Two Tickets\n\nA translator sees the word fare on two tickets. On one it means the price of the journey. On a dinner ticket it means the food.\n\nWhich meaning is the original she was supposed to carry over?\n\nSometimes translation exposes a choice that readers of the first language were making all along.\n\nReading: Letter to a Japanese Friend, on translation and the absence of a single original meaning for deconstruction.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Derrida",
-    "x": "Passage Studies 033/069 · One Word, Two Tickets\n\nA translator sees the word fare on two tickets. On one it means the price of the journey. On a dinner ticket it means the food. Which meaning is the original she was supposed to carry over? Sometimes translation exposes a choice…",
-    "bluesky": "Passage Studies 033/069 · One Word, Two Tickets\n\nA translator sees the word fare on two tickets. On one it means the price of the journey. On a dinner ticket it means the food. Which meaning is the original she was supposed to carry over? Sometimes translation exposes a choice that readers of the…"
+    "long": "Passage Studies 033/069 · Una parola, due biglietti\n\nUna traduttrice trova la parola inglese «fare» su due biglietti. Su uno indica il prezzo del viaggio. Su un biglietto per una cena indica il cibo.\n\nQuale significato è l’originale che avrebbe dovuto traghettare?\n\nA volte la traduzione porta alla luce una scelta che i lettori della lingua di partenza facevano da sempre.\n\nLettura: Lettera a un amico giapponese, sulla traduzione e sull’assenza di un unico significato originario di «decostruzione».\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Derrida",
+    "x": "Passage Studies 033/069 · Una parola, due biglietti\n\nUna traduttrice trova la parola inglese «fare» su due biglietti. Su uno indica il prezzo del viaggio. Su un biglietto per una cena indica il cibo. Quale significato è l’originale che avrebbe dovuto traghettare? A volte la…",
+    "bluesky": "Passage Studies 033/069 · Una parola, due biglietti\n\nUna traduttrice trova la parola inglese «fare» su due biglietti. Su uno indica il prezzo del viaggio. Su un biglietto per una cena indica il cibo. Quale significato è l’originale che avrebbe dovuto traghettare? A volte la traduzione porta alla…"
    },
    "caption_lengths": {
-    "long": 550,
-    "x_weighted": 279,
-    "bluesky": 298
+    "long": 605,
+    "x_weighted": 276,
+    "bluesky": 297
    },
    "caption_trimmed": {
     "long": false,
@@ -892,7 +991,10 @@
   },
   {
    "n": 34,
+   "lang": "en",
+   "voice": "male",
    "title": "The Lecture Needs Its Notes",
+   "title_en": "The Lecture Needs Its Notes",
    "author": "Derrida",
    "source": "Signature Event Context, concluding remarks on overturning and displacing oppositions.",
    "film_v1": "films/034.mp4",
@@ -917,22 +1019,25 @@
   },
   {
    "n": 35,
-   "title": "A Chair Faces the Wall",
+   "lang": "fr",
+   "voice": "female",
+   "title": "Une chaise face au mur",
+   "title_en": "A Chair Faces the Wall",
    "author": "Antonin Artaud",
-   "source": "Artaud, The Theatre and Its Double, ch. II, on staging and metaphysics.",
+   "source": "Artaud, Le Théâtre et son double, chap. II, sur la mise en scène et la métaphysique.",
    "film_v1": "films/035.mp4",
-   "narration_script": "A chair faces the wall. An actor enters carrying a second chair and sits facing the first. She could explain that she misses somebody. Instead she waits for the empty chair to turn around. Artaud asks what a stage can say that a script cannot say for it.",
-   "narration_sha256": "ac759285e9a64120e1aac65318e49db902ac5eff212da7e88aa28cb92ef43fd9",
-   "youtube_title": "A Chair Faces the Wall · Passage Studies 035",
+   "narration_script": "Une chaise fait face au mur. Une actrice entre avec une deuxième chaise et s’assied face à la première. Elle pourrait expliquer que quelqu’un lui manque. À la place, elle attend que la chaise vide se retourne. Artaud demande ce qu’une scène peut dire qu’un texte ne peut pas dire à sa place.",
+   "narration_sha256": "3cdb4ba5194882940a1a207ced28e33c7fbf0a632d85c07ddadf625cab2aaed5",
+   "youtube_title": "Une chaise face au mur · Passage Studies 035",
    "captions": {
-    "long": "Passage Studies 035/069 · A Chair Faces the Wall\n\nA chair faces the wall. An actor enters carrying a second chair and sits facing the first.\n\nShe could explain that she misses somebody. Instead she waits for the empty chair to turn around.\n\nArtaud asks what a stage can say that a script cannot say for it.\n\nReading: Artaud, The Theatre and Its Double, ch. II, on staging and metaphysics.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Artaud",
-    "x": "Passage Studies 035/069 · A Chair Faces the Wall\n\nA chair faces the wall. An actor enters carrying a second chair and sits facing the first. She could explain that she misses somebody. Instead she waits for the empty chair to turn around. Artaud asks what a stage can say that a…",
-    "bluesky": "Passage Studies 035/069 · A Chair Faces the Wall\n\nA chair faces the wall. An actor enters carrying a second chair and sits facing the first. She could explain that she misses somebody. Instead she waits for the empty chair to turn around. Artaud asks what a stage can say that a script cannot say…"
+    "long": "Passage Studies 035/069 · Une chaise face au mur\n\nUne chaise fait face au mur. Une actrice entre avec une deuxième chaise et s’assied face à la première.\n\nElle pourrait expliquer que quelqu’un lui manque. À la place, elle attend que la chaise vide se retourne.\n\nArtaud demande ce qu’une scène peut dire qu’un texte ne peut pas dire à sa place.\n\nLecture: Artaud, Le Théâtre et son double, chap. II, sur la mise en scène et la métaphysique.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Artaud",
+    "x": "Passage Studies 035/069 · Une chaise face au mur\n\nUne chaise fait face au mur. Une actrice entre avec une deuxième chaise et s’assied face à la première. Elle pourrait expliquer que quelqu’un lui manque. À la place, elle attend que la chaise vide se retourne. Artaud demande ce…",
+    "bluesky": "Passage Studies 035/069 · Une chaise face au mur\n\nUne chaise fait face au mur. Une actrice entre avec une deuxième chaise et s’assied face à la première. Elle pourrait expliquer que quelqu’un lui manque. À la place, elle attend que la chaise vide se retourne. Artaud demande ce qu’une scène peut…"
    },
    "caption_lengths": {
-    "long": 481,
-    "x_weighted": 280,
-    "bluesky": 297
+    "long": 537,
+    "x_weighted": 279,
+    "bluesky": 296
    },
    "caption_trimmed": {
     "long": false,
@@ -942,22 +1047,25 @@
   },
   {
    "n": 36,
-   "title": "One Beat Too Late",
+   "lang": "it",
+   "voice": "male",
+   "title": "In ritardo di un battito",
+   "title_en": "One Beat Too Late",
    "author": "Antonin Artaud",
-   "source": "Artaud, The Theatre and Its Double, ch. IX, first letter on cruelty.",
+   "source": "Artaud, Il teatro e il suo doppio, cap. IX, prima lettera sulla crudeltà.",
    "film_v1": "films/036.mp4",
-   "narration_script": "A metronome clicks while a performer stacks saucers. Each saucer lands precisely on a beat. Then one lands late. Nothing breaks, but three rows of shoulders climb toward their ears. Artaud’s theatrical cruelty can look like that: an exacting demand on attention, without a drop of blood.",
-   "narration_sha256": "8dd1fc2b359a669822f8f922053b49084b09cadee914afc3d4e3dc9a66f2d9fc",
-   "youtube_title": "One Beat Too Late · Passage Studies 036",
+   "narration_script": "Un metronomo ticchetta mentre un interprete impila dei piattini. Ogni piattino si posa esattamente sul battito. Poi uno arriva in ritardo. Non si rompe niente, ma tre file di spalle salgono verso le orecchie. La crudeltà teatrale di Artaud può essere così: una richiesta rigorosissima di attenzione, senza una goccia di sangue.",
+   "narration_sha256": "7a77315252240bd9c95d3baa66b89014b215bbdd311988ccbcae44086832e758",
+   "youtube_title": "In ritardo di un battito · Passage Studies 036",
    "captions": {
-    "long": "Passage Studies 036/069 · One Beat Too Late\n\nA metronome clicks while a performer stacks saucers. Each saucer lands precisely on a beat.\n\nThen one lands late. Nothing breaks, but three rows of shoulders climb toward their ears.\n\nArtaud’s theatrical cruelty can look like that: an exacting demand on attention, without a drop of blood.\n\nReading: Artaud, The Theatre and Its Double, ch. IX, first letter on cruelty.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Artaud",
-    "x": "Passage Studies 036/069 · One Beat Too Late\n\nA metronome clicks while a performer stacks saucers. Each saucer lands precisely on a beat. Then one lands late. Nothing breaks, but three rows of shoulders climb toward their ears. Artaud’s theatrical cruelty can look like that: an…",
-    "bluesky": "Passage Studies 036/069 · One Beat Too Late\n\nA metronome clicks while a performer stacks saucers. Each saucer lands precisely on a beat. Then one lands late. Nothing breaks, but three rows of shoulders climb toward their ears. Artaud’s theatrical cruelty can look like that: an exacting demand on…"
+    "long": "Passage Studies 036/069 · In ritardo di un battito\n\nUn metronomo ticchetta mentre un interprete impila dei piattini. Ogni piattino si posa esattamente sul battito.\n\nPoi uno arriva in ritardo. Non si rompe niente, ma tre file di spalle salgono verso le orecchie.\n\nLa crudeltà teatrale di Artaud può essere così: una richiesta rigorosissima di attenzione, senza una goccia di sangue.\n\nLettura: Artaud, Il teatro e il suo doppio, cap. IX, prima lettera sulla crudeltà.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Artaud",
+    "x": "Passage Studies 036/069 · In ritardo di un battito\n\nUn metronomo ticchetta mentre un interprete impila dei piattini. Ogni piattino si posa esattamente sul battito. Poi uno arriva in ritardo. Non si rompe niente, ma tre file di spalle salgono verso le orecchie. La crudeltà…",
+    "bluesky": "Passage Studies 036/069 · In ritardo di un battito\n\nUn metronomo ticchetta mentre un interprete impila dei piattini. Ogni piattino si posa esattamente sul battito. Poi uno arriva in ritardo. Non si rompe niente, ma tre file di spalle salgono verso le orecchie. La crudeltà teatrale di Artaud può…"
    },
    "caption_lengths": {
-    "long": 506,
-    "x_weighted": 279,
-    "bluesky": 297
+    "long": 568,
+    "x_weighted": 274,
+    "bluesky": 296
    },
    "caption_trimmed": {
     "long": false,
@@ -967,7 +1075,10 @@
   },
   {
    "n": 37,
+   "lang": "en",
+   "voice": "female",
    "title": "The Drum Behind You",
+   "title_en": "The Drum Behind You",
    "author": "Antonin Artaud",
    "source": "Artaud, The Theatre and Its Double, ch. VIII, first manifesto, on the performance space.",
    "film_v1": "films/037.mp4",
@@ -992,47 +1103,53 @@
   },
   {
    "n": 38,
-   "title": "A Feather Measures Grief",
+   "lang": "fr",
+   "voice": "male",
+   "title": "Une plume mesure le chagrin",
+   "title_en": "A Feather Measures Grief",
    "author": "Antonin Artaud",
-   "source": "Artaud, The Theatre and Its Double, ch. XII, on affective athleticism.",
+   "source": "Artaud, Le Théâtre et son double, chap. XII, sur l’athlétisme affectif.",
    "film_v1": "films/038.mp4",
-   "narration_script": "A performer holds a feather below her nose. For one breath it barely stirs; on the next it trembles. She has not told us who died. We can already feel how much work it takes to speak. For Artaud, breath gives an actor a physical way into feeling.",
-   "narration_sha256": "6bbf21ba39a81b32fa7796edfe59df0694cd5e5572d5ed165015405b7138dfc1",
-   "youtube_title": "A Feather Measures Grief · Passage Studies 038",
+   "narration_script": "Une interprète tient une plume sous son nez. Le temps d’un souffle, la plume bouge à peine ; au suivant, elle tremble. Elle ne nous a pas dit qui est mort. On sent déjà combien parler lui demande d’effort. Pour Artaud, le souffle offre à l’acteur un accès physique au sentiment.",
+   "narration_sha256": "dcddbb6c3d8819a1fbc12ffc378cde05804d6783366db32e317e58315bb504d1",
+   "youtube_title": "Une plume mesure le chagrin · Passage Studies 038",
    "captions": {
-    "long": "Passage Studies 038/069 · A Feather Measures Grief\n\nA performer holds a feather below her nose. For one breath it barely stirs; on the next it trembles.\n\nShe has not told us who died. We can already feel how much work it takes to speak.\n\nFor Artaud, breath gives an actor a physical way into feeling.\n\nReading: Artaud, The Theatre and Its Double, ch. XII, on affective athleticism.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Artaud",
-    "x": "Passage Studies 038/069 · A Feather Measures Grief\n\nA performer holds a feather below her nose. For one breath it barely stirs; on the next it trembles. She has not told us who died. We can already feel how much work it takes to speak. For Artaud, breath gives an actor a…",
-    "bluesky": "Passage Studies 038/069 · A Feather Measures Grief\n\nA performer holds a feather below her nose. For one breath it barely stirs; on the next it trembles. She has not told us who died. We can already feel how much work it takes to speak. For Artaud, breath gives an actor a physical way into feeling."
+    "long": "Passage Studies 038/069 · Une plume mesure le chagrin\n\nUne interprète tient une plume sous son nez. Le temps d’un souffle, la plume bouge à peine ; au suivant, elle tremble.\n\nElle ne nous a pas dit qui est mort. On sent déjà combien parler lui demande d’effort.\n\nPour Artaud, le souffle offre à l’acteur un accès physique au sentiment.\n\nLecture: Artaud, Le Théâtre et son double, chap. XII, sur l’athlétisme affectif.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Artaud",
+    "x": "Passage Studies 038/069 · Une plume mesure le chagrin\n\nUne interprète tient une plume sous son nez. Le temps d’un souffle, la plume bouge à peine ; au suivant, elle tremble. Elle ne nous a pas dit qui est mort. On sent déjà combien parler lui demande d’effort. Pour Artaud, le…",
+    "bluesky": "Passage Studies 038/069 · Une plume mesure le chagrin\n\nUne interprète tient une plume sous son nez. Le temps d’un souffle, la plume bouge à peine ; au suivant, elle tremble. Elle ne nous a pas dit qui est mort. On sent déjà combien parler lui demande d’effort. Pour Artaud, le souffle offre à…"
    },
    "caption_lengths": {
-    "long": 474,
-    "x_weighted": 273,
-    "bluesky": 298
+    "long": 516,
+    "x_weighted": 278,
+    "bluesky": 293
    },
    "caption_trimmed": {
     "long": false,
     "x": true,
-    "bluesky": false
+    "bluesky": true
    }
   },
   {
    "n": 39,
-   "title": "The Word Please",
+   "lang": "it",
+   "voice": "female",
+   "title": "La parola «per favore»",
+   "title_en": "The Word Please",
    "author": "Antonin Artaud",
-   "source": "Artaud, The Theatre and Its Double, ch. VIII, first manifesto, on articulation and intonation.",
+   "source": "Artaud, Il teatro e il suo doppio, cap. VIII, primo manifesto, sull’articolazione e l’intonazione.",
    "film_v1": "films/039.mp4",
-   "narration_script": "At the stage door a woman says please into a paper funnel. It comes out sharp enough to sound like an order. She turns the funnel around. Now please scarcely reaches the first row. Artaud hears more in speech than a dictionary can keep: this time the difference is who obeys.",
-   "narration_sha256": "e12ab7f6e0db6aa3efdda7b9501e264de188ff6baef9a56f68796b714411a7fd",
-   "youtube_title": "The Word Please · Passage Studies 039",
+   "narration_script": "All’ingresso degli artisti, una donna dice «per favore» dentro un imbuto di carta. Esce così tagliente da sembrare un ordine. Gira l’imbuto al contrario. Ora «per favore» arriva a stento alla prima fila. Artaud sente nella parola più di quanto un dizionario possa trattenere: stavolta la differenza è chi obbedisce.",
+   "narration_sha256": "5da2387cfdcc0a847b9aef14ff849e9c62eb8413a0ac20e31eaa139eb7ddc98d",
+   "youtube_title": "La parola «per favore» · Passage Studies 039",
    "captions": {
-    "long": "Passage Studies 039/069 · The Word Please\n\nAt the stage door a woman says please into a paper funnel. It comes out sharp enough to sound like an order.\n\nShe turns the funnel around. Now please scarcely reaches the first row.\n\nArtaud hears more in speech than a dictionary can keep: this time the difference is who obeys.\n\nReading: Artaud, The Theatre and Its Double, ch. VIII, first manifesto, on articulation and intonation.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Artaud",
-    "x": "Passage Studies 039/069 · The Word Please\n\nAt the stage door a woman says please into a paper funnel. It comes out sharp enough to sound like an order. She turns the funnel around. Now please scarcely reaches the first row. Artaud hears more in speech than a dictionary can…",
-    "bluesky": "Passage Studies 039/069 · The Word Please\n\nAt the stage door a woman says please into a paper funnel. It comes out sharp enough to sound like an order. She turns the funnel around. Now please scarcely reaches the first row. Artaud hears more in speech than a dictionary can keep: this time the…"
+    "long": "Passage Studies 039/069 · La parola «per favore»\n\nAll’ingresso degli artisti, una donna dice «per favore» dentro un imbuto di carta. Esce così tagliente da sembrare un ordine.\n\nGira l’imbuto al contrario. Ora «per favore» arriva a stento alla prima fila.\n\nArtaud sente nella parola più di quanto un dizionario possa trattenere: stavolta la differenza è chi obbedisce.\n\nLettura: Artaud, Il teatro e il suo doppio, cap. VIII, primo manifesto, sull’articolazione e l’intonazione.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Artaud",
+    "x": "Passage Studies 039/069 · La parola «per favore»\n\nAll’ingresso degli artisti, una donna dice «per favore» dentro un imbuto di carta. Esce così tagliente da sembrare un ordine. Gira l’imbuto al contrario. Ora «per favore» arriva a stento alla prima fila. Artaud sente nella…",
+    "bluesky": "Passage Studies 039/069 · La parola «per favore»\n\nAll’ingresso degli artisti, una donna dice «per favore» dentro un imbuto di carta. Esce così tagliente da sembrare un ordine. Gira l’imbuto al contrario. Ora «per favore» arriva a stento alla prima fila. Artaud sente nella parola più di quanto un…"
    },
    "caption_lengths": {
-    "long": 518,
-    "x_weighted": 275,
-    "bluesky": 294
+    "long": 579,
+    "x_weighted": 274,
+    "bluesky": 297
    },
    "caption_trimmed": {
     "long": false,
@@ -1042,7 +1159,10 @@
   },
   {
    "n": 40,
+   "lang": "en",
+   "voice": "male",
    "title": "The Blue Supper",
+   "title_en": "The Blue Supper",
    "author": "Antonin Artaud",
    "source": "Artaud, The Theatre and Its Double, ch. VIII, first manifesto, on lighting.",
    "film_v1": "films/040.mp4",
@@ -1067,22 +1187,25 @@
   },
   {
    "n": 41,
-   "title": "Paper Crown, Wet Sleeves",
+   "lang": "fr",
+   "voice": "female",
+   "title": "Couronne de papier, manches mouillées",
+   "title_en": "Paper Crown, Wet Sleeves",
    "author": "Antonin Artaud",
-   "source": "Artaud, The Theatre and Its Double, ch. I, on theatre and plague.",
+   "source": "Artaud, Le Théâtre et son double, chap. I, sur le théâtre et la peste.",
    "film_v1": "films/041.mp4",
-   "narration_script": "The actor wears a paper crown to announce a flood. An usher slowly wrings out a sleeve in the aisle. You forget the royal speech. What is happening among the seats suddenly matters more than the news from the stage. Artaud’s plague analogy asks what a crisis reveals about the order we obey.",
-   "narration_sha256": "57aa45b3c0c39497b7a21ca8846b9f77b1059a740f00e5017b9347a8cdfbda3b",
-   "youtube_title": "Paper Crown, Wet Sleeves · Passage Studies 041",
+   "narration_script": "L’acteur porte une couronne de papier pour annoncer une inondation. Dans l’allée, une ouvreuse essore lentement une manche. Vous oubliez le discours royal. Ce qui se passe entre les fauteuils compte soudain plus que les nouvelles venues de la scène. Chez Artaud, l’analogie de la peste demande ce qu’une crise révèle de l’ordre auquel on obéit.",
+   "narration_sha256": "7ed7f0167e1c867382ad6d457a39d88a52c5a9721a8e2c5e41f130640f03bb76",
+   "youtube_title": "Couronne de papier, manches mouillées · Passage Studies 041",
    "captions": {
-    "long": "Passage Studies 041/069 · Paper Crown, Wet Sleeves\n\nThe actor wears a paper crown to announce a flood. An usher slowly wrings out a sleeve in the aisle.\n\nYou forget the royal speech. What is happening among the seats suddenly matters more than the news from the stage.\n\nArtaud’s plague analogy asks what a crisis reveals about the order we obey.\n\nReading: Artaud, The Theatre and Its Double, ch. I, on theatre and plague.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Artaud",
-    "x": "Passage Studies 041/069 · Paper Crown, Wet Sleeves\n\nThe actor wears a paper crown to announce a flood. An usher slowly wrings out a sleeve in the aisle. You forget the royal speech. What is happening among the seats suddenly matters more than the news from the stage. Artaud’s…",
-    "bluesky": "Passage Studies 041/069 · Paper Crown, Wet Sleeves\n\nThe actor wears a paper crown to announce a flood. An usher slowly wrings out a sleeve in the aisle. You forget the royal speech. What is happening among the seats suddenly matters more than the news from the stage. Artaud’s plague analogy asks…"
+    "long": "Passage Studies 041/069 · Couronne de papier, manches mouillées\n\nL’acteur porte une couronne de papier pour annoncer une inondation. Dans l’allée, une ouvreuse essore lentement une manche.\n\nVous oubliez le discours royal. Ce qui se passe entre les fauteuils compte soudain plus que les nouvelles venues de la scène.\n\nChez Artaud, l’analogie de la peste demande ce qu’une crise révèle de l’ordre auquel on obéit.\n\nLecture: Artaud, Le Théâtre et son double, chap. I, sur le théâtre et la peste.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Artaud",
+    "x": "Passage Studies 041/069 · Couronne de papier, manches mouillées\n\nL’acteur porte une couronne de papier pour annoncer une inondation. Dans l’allée, une ouvreuse essore lentement une manche. Vous oubliez le discours royal. Ce qui se passe entre les fauteuils compte soudain plus…",
+    "bluesky": "Passage Studies 041/069 · Couronne de papier, manches mouillées\n\nL’acteur porte une couronne de papier pour annoncer une inondation. Dans l’allée, une ouvreuse essore lentement une manche. Vous oubliez le discours royal. Ce qui se passe entre les fauteuils compte soudain plus que les nouvelles…"
    },
    "caption_lengths": {
-    "long": 514,
+    "long": 591,
     "x_weighted": 278,
-    "bluesky": 297
+    "bluesky": 295
    },
    "caption_trimmed": {
     "long": false,
@@ -1092,22 +1215,25 @@
   },
   {
    "n": 42,
-   "title": "An Ocean in a Washbasin",
+   "lang": "it",
+   "voice": "male",
+   "title": "Un oceano in un catino",
+   "title_en": "An Ocean in a Washbasin",
    "author": "Antonin Artaud",
-   "source": "Artaud, The Theatre and Its Double, ch. III, on alchemical theatre.",
+   "source": "Artaud, Il teatro e il suo doppio, cap. III, sul teatro alchemico.",
    "film_v1": "films/042.mp4",
-   "narration_script": "One actor rocks a washbasin. Another drags a wet thumb along its rim. An entire hall seems to pitch. No one believes the basin is an ocean. That is hardly the test: look at the feet bracing against the floor. Artaud’s alchemical theatre aims at a change, not a likeness.",
-   "narration_sha256": "ee38d99cdc6e3eb28aa0d572a1d989ce6d02cb4b9bf9808f054026ac34c77455",
-   "youtube_title": "An Ocean in a Washbasin · Passage Studies 042",
+   "narration_script": "Un attore fa dondolare un catino. Un altro passa un pollice bagnato lungo il bordo. Un’intera sala sembra beccheggiare. Nessuno crede che il catino sia un oceano. Ma la prova non è questa: guarda i piedi che fanno forza sul pavimento. Il teatro alchemico di Artaud punta a una trasformazione, non a una somiglianza.",
+   "narration_sha256": "3c528b9fd17837a51414800711f989187509a7f2a504b9ecfdb734bc5056126f",
+   "youtube_title": "Un oceano in un catino · Passage Studies 042",
    "captions": {
-    "long": "Passage Studies 042/069 · An Ocean in a Washbasin\n\nOne actor rocks a washbasin. Another drags a wet thumb along its rim. An entire hall seems to pitch.\n\nNo one believes the basin is an ocean. That is hardly the test: look at the feet bracing against the floor.\n\nArtaud’s alchemical theatre aims at a change, not a likeness.\n\nReading: Artaud, The Theatre and Its Double, ch. III, on alchemical theatre.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Artaud",
-    "x": "Passage Studies 042/069 · An Ocean in a Washbasin\n\nOne actor rocks a washbasin. Another drags a wet thumb along its rim. An entire hall seems to pitch. No one believes the basin is an ocean. That is hardly the test: look at the feet bracing against the floor. Artaud’s…",
-    "bluesky": "Passage Studies 042/069 · An Ocean in a Washbasin\n\nOne actor rocks a washbasin. Another drags a wet thumb along its rim. An entire hall seems to pitch. No one believes the basin is an ocean. That is hardly the test: look at the feet bracing against the floor. Artaud’s alchemical theatre aims at a…"
+    "long": "Passage Studies 042/069 · Un oceano in un catino\n\nUn attore fa dondolare un catino. Un altro passa un pollice bagnato lungo il bordo. Un’intera sala sembra beccheggiare.\n\nNessuno crede che il catino sia un oceano. Ma la prova non è questa: guarda i piedi che fanno forza sul pavimento.\n\nIl teatro alchemico di Artaud punta a una trasformazione, non a una somiglianza.\n\nLettura: Artaud, Il teatro e il suo doppio, cap. III, sul teatro alchemico.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Artaud",
+    "x": "Passage Studies 042/069 · Un oceano in un catino\n\nUn attore fa dondolare un catino. Un altro passa un pollice bagnato lungo il bordo. Un’intera sala sembra beccheggiare. Nessuno crede che il catino sia un oceano. Ma la prova non è questa: guarda i piedi che fanno forza sul…",
+    "bluesky": "Passage Studies 042/069 · Un oceano in un catino\n\nUn attore fa dondolare un catino. Un altro passa un pollice bagnato lungo il bordo. Un’intera sala sembra beccheggiare. Nessuno crede che il catino sia un oceano. Ma la prova non è questa: guarda i piedi che fanno forza sul pavimento. Il teatro…"
    },
    "caption_lengths": {
-    "long": 494,
-    "x_weighted": 270,
-    "bluesky": 298
+    "long": 547,
+    "x_weighted": 275,
+    "bluesky": 295
    },
    "caption_trimmed": {
     "long": false,
@@ -1117,7 +1243,10 @@
   },
   {
    "n": 43,
+   "lang": "en",
+   "voice": "female",
    "title": "The Borrowed Balcony",
+   "title_en": "The Borrowed Balcony",
    "author": "Antonin Artaud",
    "source": "Artaud, The Theatre and Its Double, ch. VI, on ending the cult of masterpieces.",
    "film_v1": "films/043.mp4",
@@ -1142,22 +1271,25 @@
   },
   {
    "n": 44,
-   "title": "The Glove Is Too Large",
+   "lang": "fr",
+   "voice": "male",
+   "title": "Le gant est trop grand",
+   "title_en": "The Glove Is Too Large",
    "author": "Antonin Artaud",
-   "source": "Artaud, The Theatre and Its Double, ch. VIII, first manifesto, on objects and scale.",
+   "source": "Artaud, Le Théâtre et son double, chap. VIII, Premier manifeste, sur les objets et leurs proportions.",
    "film_v1": "films/044.mp4",
-   "narration_script": "An enormous white glove hangs over two actors signing a contract. Each time a pen moves, one finger bends. The glove never touches either signer. By the final signature it has nearly made a fist. Artaud gives outsized stage objects a job: make a force visible before anyone names it.",
-   "narration_sha256": "f264988f31824949ff8ec6c703fc905292c3a47c96400566fe03ebfe52bbaee7",
-   "youtube_title": "The Glove Is Too Large · Passage Studies 044",
+   "narration_script": "Un énorme gant blanc est suspendu au-dessus de deux acteurs qui signent un contrat. Chaque fois qu’un stylo bouge, un doigt se plie. Le gant ne touche jamais aucun des deux signataires. À la dernière signature, il a presque fermé le poing. Artaud confie une mission aux objets démesurés de la scène : rendre une force visible avant que quiconque ne la nomme.",
+   "narration_sha256": "ca370d75a6f298230aef634c815aa193585f7938c70a9ce5ae9927523459a987",
+   "youtube_title": "Le gant est trop grand · Passage Studies 044",
    "captions": {
-    "long": "Passage Studies 044/069 · The Glove Is Too Large\n\nAn enormous white glove hangs over two actors signing a contract. Each time a pen moves, one finger bends.\n\nThe glove never touches either signer. By the final signature it has nearly made a fist.\n\nArtaud gives outsized stage objects a job: make a force visible before anyone names it.\n\nReading: Artaud, The Theatre and Its Double, ch. VIII, first manifesto, on objects and scale.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Artaud",
-    "x": "Passage Studies 044/069 · The Glove Is Too Large\n\nAn enormous white glove hangs over two actors signing a contract. Each time a pen moves, one finger bends. The glove never touches either signer. By the final signature it has nearly made a fist. Artaud gives outsized stage…",
-    "bluesky": "Passage Studies 044/069 · The Glove Is Too Large\n\nAn enormous white glove hangs over two actors signing a contract. Each time a pen moves, one finger bends. The glove never touches either signer. By the final signature it has nearly made a fist. Artaud gives outsized stage objects a job: make a…"
+    "long": "Passage Studies 044/069 · Le gant est trop grand\n\nUn énorme gant blanc est suspendu au-dessus de deux acteurs qui signent un contrat. Chaque fois qu’un stylo bouge, un doigt se plie.\n\nLe gant ne touche jamais aucun des deux signataires. À la dernière signature, il a presque fermé le poing.\n\nArtaud confie une mission aux objets démesurés de la scène : rendre une force visible avant que quiconque ne la nomme.\n\nLecture: Artaud, Le Théâtre et son double, chap. VIII, Premier manifeste, sur les objets et leurs proportions.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Artaud",
+    "x": "Passage Studies 044/069 · Le gant est trop grand\n\nUn énorme gant blanc est suspendu au-dessus de deux acteurs qui signent un contrat. Chaque fois qu’un stylo bouge, un doigt se plie. Le gant ne touche jamais aucun des deux signataires. À la dernière signature, il a presque…",
+    "bluesky": "Passage Studies 044/069 · Le gant est trop grand\n\nUn énorme gant blanc est suspendu au-dessus de deux acteurs qui signent un contrat. Chaque fois qu’un stylo bouge, un doigt se plie. Le gant ne touche jamais aucun des deux signataires. À la dernière signature, il a presque fermé le poing. Artaud…"
    },
    "caption_lengths": {
-    "long": 523,
+    "long": 621,
     "x_weighted": 275,
-    "bluesky": 296
+    "bluesky": 297
    },
    "caption_trimmed": {
     "long": false,
@@ -1167,22 +1299,25 @@
   },
   {
    "n": 45,
-   "title": "A Hem Gives Orders",
+   "lang": "it",
+   "voice": "female",
+   "title": "Un orlo dà ordini",
+   "title_en": "A Hem Gives Orders",
    "author": "Antonin Artaud",
-   "source": "Artaud, The Theatre and Its Double, ch. VIII, first manifesto, on costume and stage language.",
+   "source": "Artaud, Il teatro e il suo doppio, cap. VIII, primo manifesto, sul costume e il linguaggio scenico.",
    "film_v1": "films/045.mp4",
-   "narration_script": "A stiff silk skirt fills the doorway. To get through, the actor turns sideways; the waiting guests must step back. Tonight a queen needs no line announcing her rank. The cut of the dress has already rearranged the court. For Artaud, costume can organize space as decisively as dialogue.",
-   "narration_sha256": "9c0934309c57ca690ee37aae90d168912872ad93b8d37970e27a40de408f1c13",
-   "youtube_title": "A Hem Gives Orders · Passage Studies 045",
+   "narration_script": "Una gonna di seta rigida riempie il vano della porta. Per passare, l’attrice si gira di lato; gli invitati in attesa devono fare un passo indietro. Stasera una regina non ha bisogno di una battuta che annunci il suo rango. Il taglio dell’abito ha già riorganizzato la corte. Per Artaud, il costume può organizzare lo spazio con la stessa decisione del dialogo.",
+   "narration_sha256": "58e4edda7372ecc8e815556892328e05a1bb4b07a46e4198484165cc64a35750",
+   "youtube_title": "Un orlo dà ordini · Passage Studies 045",
    "captions": {
-    "long": "Passage Studies 045/069 · A Hem Gives Orders\n\nA stiff silk skirt fills the doorway. To get through, the actor turns sideways; the waiting guests must step back.\n\nTonight a queen needs no line announcing her rank. The cut of the dress has already rearranged the court.\n\nFor Artaud, costume can organize space as decisively as dialogue.\n\nReading: Artaud, The Theatre and Its Double, ch. VIII, first manifesto, on costume and stage language.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Artaud",
-    "x": "Passage Studies 045/069 · A Hem Gives Orders\n\nA stiff silk skirt fills the doorway. To get through, the actor turns sideways; the waiting guests must step back. Tonight a queen needs no line announcing her rank. The cut of the dress has already rearranged the court. For Artaud,…",
-    "bluesky": "Passage Studies 045/069 · A Hem Gives Orders\n\nA stiff silk skirt fills the doorway. To get through, the actor turns sideways; the waiting guests must step back. Tonight a queen needs no line announcing her rank. The cut of the dress has already rearranged the court. For Artaud, costume can organize…"
+    "long": "Passage Studies 045/069 · Un orlo dà ordini\n\nUna gonna di seta rigida riempie il vano della porta. Per passare, l’attrice si gira di lato; gli invitati in attesa devono fare un passo indietro.\n\nStasera una regina non ha bisogno di una battuta che annunci il suo rango. Il taglio dell’abito ha già riorganizzato la corte.\n\nPer Artaud, il costume può organizzare lo spazio con la stessa decisione del dialogo.\n\nLettura: Artaud, Il teatro e il suo doppio, cap. VIII, primo manifesto, sul costume e il linguaggio scenico.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Artaud",
+    "x": "Passage Studies 045/069 · Un orlo dà ordini\n\nUna gonna di seta rigida riempie il vano della porta. Per passare, l’attrice si gira di lato; gli invitati in attesa devono fare un passo indietro. Stasera una regina non ha bisogno di una battuta che annunci il suo rango. Il taglio…",
+    "bluesky": "Passage Studies 045/069 · Un orlo dà ordini\n\nUna gonna di seta rigida riempie il vano della porta. Per passare, l’attrice si gira di lato; gli invitati in attesa devono fare un passo indietro. Stasera una regina non ha bisogno di una battuta che annunci il suo rango. Il taglio dell’abito ha già…"
    },
    "caption_lengths": {
-    "long": 531,
-    "x_weighted": 280,
-    "bluesky": 300
+    "long": 620,
+    "x_weighted": 279,
+    "bluesky": 296
    },
    "caption_trimmed": {
     "long": false,
@@ -1192,7 +1327,10 @@
   },
   {
    "n": 46,
+   "lang": "en",
+   "voice": "male",
    "title": "The Table Refuses Dinner",
+   "title_en": "The Table Refuses Dinner",
    "author": "Antonin Artaud",
    "source": "Artaud, The Theatre and Its Double, ch. II, on spatial language.",
    "film_v1": "films/046.mp4",
@@ -1217,22 +1355,25 @@
   },
   {
    "n": 47,
-   "title": "A Shadow Keeps Its Appointment",
+   "lang": "fr",
+   "voice": "female",
+   "title": "Une ombre au rendez-vous",
+   "title_en": "A Shadow Keeps Its Appointment",
    "author": "Antonin Artaud",
-   "source": "Artaud, The Theatre and Its Double, ch. III, on the double and everyday reality.",
+   "source": "Artaud, Le Théâtre et son double, chap. III, sur le double et la réalité quotidienne.",
    "film_v1": "films/047.mp4",
-   "narration_script": "A clerk stamps the last form and leaves. On the back wall the shadow of a hand goes on stamping. We know the clerk went home. We also know, suddenly, what it might mean for the office never to leave him. Artaud’s theatrical double need not behave like a faithful reflection.",
-   "narration_sha256": "e7196e4401f19c40607273296fa54b28fa04c397a522c90f3299d58caa032cfa",
-   "youtube_title": "A Shadow Keeps Its Appointment · Passage Studies 047",
+   "narration_script": "Un employé tamponne le dernier formulaire et s’en va. Sur le mur du fond, l’ombre d’une main continue de tamponner. On sait que l’employé est rentré chez lui. On sait aussi, d’un coup, ce que ça voudrait dire que le bureau ne le quitte jamais. Le double théâtral d’Artaud n’a pas à se comporter comme un reflet fidèle.",
+   "narration_sha256": "ff7c9f224913f54c45979b497fbe5391a4adc0cad4a9865826b11a5b1d2c1af3",
+   "youtube_title": "Une ombre au rendez-vous · Passage Studies 047",
    "captions": {
-    "long": "Passage Studies 047/069 · A Shadow Keeps Its Appointment\n\nA clerk stamps the last form and leaves. On the back wall the shadow of a hand goes on stamping.\n\nWe know the clerk went home. We also know, suddenly, what it might mean for the office never to leave him.\n\nArtaud’s theatrical double need not behave like a faithful reflection.\n\nReading: Artaud, The Theatre and Its Double, ch. III, on the double and everyday reality.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Artaud",
-    "x": "Passage Studies 047/069 · A Shadow Keeps Its Appointment\n\nA clerk stamps the last form and leaves. On the back wall the shadow of a hand goes on stamping. We know the clerk went home. We also know, suddenly, what it might mean for the office never to leave him. Artaud’s…",
-    "bluesky": "Passage Studies 047/069 · A Shadow Keeps Its Appointment\n\nA clerk stamps the last form and leaves. On the back wall the shadow of a hand goes on stamping. We know the clerk went home. We also know, suddenly, what it might mean for the office never to leave him. Artaud’s theatrical double need not…"
+    "long": "Passage Studies 047/069 · Une ombre au rendez-vous\n\nUn employé tamponne le dernier formulaire et s’en va. Sur le mur du fond, l’ombre d’une main continue de tamponner.\n\nOn sait que l’employé est rentré chez lui. On sait aussi, d’un coup, ce que ça voudrait dire que le bureau ne le quitte jamais.\n\nLe double théâtral d’Artaud n’a pas à se comporter comme un reflet fidèle.\n\nLecture: Artaud, Le Théâtre et son double, chap. III, sur le double et la réalité quotidienne.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Artaud",
+    "x": "Passage Studies 047/069 · Une ombre au rendez-vous\n\nUn employé tamponne le dernier formulaire et s’en va. Sur le mur du fond, l’ombre d’une main continue de tamponner. On sait que l’employé est rentré chez lui. On sait aussi, d’un coup, ce que ça voudrait dire que le bureau ne…",
+    "bluesky": "Passage Studies 047/069 · Une ombre au rendez-vous\n\nUn employé tamponne le dernier formulaire et s’en va. Sur le mur du fond, l’ombre d’une main continue de tamponner. On sait que l’employé est rentré chez lui. On sait aussi, d’un coup, ce que ça voudrait dire que le bureau ne le quitte jamais. Le…"
    },
    "caption_lengths": {
-    "long": 518,
-    "x_weighted": 272,
-    "bluesky": 298
+    "long": 567,
+    "x_weighted": 279,
+    "bluesky": 299
    },
    "caption_trimmed": {
     "long": false,
@@ -1242,22 +1383,25 @@
   },
   {
    "n": 48,
-   "title": "A Spoon Learns to Speak",
+   "lang": "it",
+   "voice": "male",
+   "title": "Un cucchiaio impara a parlare",
+   "title_en": "A Spoon Learns to Speak",
    "author": "Antonin Artaud",
-   "source": "Artaud, The Theatre and Its Double, ch. VIII, first manifesto, on instruments and sound.",
+   "source": "Artaud, Il teatro e il suo doppio, cap. VIII, primo manifesto, sugli strumenti e il suono.",
    "film_v1": "films/048.mp4",
-   "narration_script": "A spoon rolls along the lip of a plate during a farewell. It keeps circling after both mouths close. At first the sound seems rude. As it slows, everyone waits for the little click that will let them leave. Artaud makes room for instruments no orchestra would bother to tune.",
-   "narration_sha256": "df0413a8592883e0c2c8bcb03601acc25e1e0074230404c3ccbe9e495f6b74e6",
-   "youtube_title": "A Spoon Learns to Speak · Passage Studies 048",
+   "narration_script": "Durante un addio, un cucchiaio rotola lungo il bordo di un piatto. Continua a girare anche dopo che entrambe le bocche si sono chiuse. All’inizio il suono sembra maleducato. Mentre rallenta, tutti aspettano il piccolo clic che permetterà loro di andarsene. Artaud fa spazio a strumenti che nessuna orchestra si prenderebbe la briga di accordare.",
+   "narration_sha256": "e94ef857d0a69784358906cbb25b545bc752db56a9cb9c415a7d981edfc3c36f",
+   "youtube_title": "Un cucchiaio impara a parlare · Passage Studies 048",
    "captions": {
-    "long": "Passage Studies 048/069 · A Spoon Learns to Speak\n\nA spoon rolls along the lip of a plate during a farewell. It keeps circling after both mouths close.\n\nAt first the sound seems rude. As it slows, everyone waits for the little click that will let them leave.\n\nArtaud makes room for instruments no orchestra would bother to tune.\n\nReading: Artaud, The Theatre and Its Double, ch. VIII, first manifesto, on instruments and sound.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Artaud",
-    "x": "Passage Studies 048/069 · A Spoon Learns to Speak\n\nA spoon rolls along the lip of a plate during a farewell. It keeps circling after both mouths close. At first the sound seems rude. As it slows, everyone waits for the little click that will let them leave. Artaud makes room…",
-    "bluesky": "Passage Studies 048/069 · A Spoon Learns to Speak\n\nA spoon rolls along the lip of a plate during a farewell. It keeps circling after both mouths close. At first the sound seems rude. As it slows, everyone waits for the little click that will let them leave. Artaud makes room for instruments no…"
+    "long": "Passage Studies 048/069 · Un cucchiaio impara a parlare\n\nDurante un addio, un cucchiaio rotola lungo il bordo di un piatto. Continua a girare anche dopo che entrambe le bocche si sono chiuse.\n\nAll’inizio il suono sembra maleducato. Mentre rallenta, tutti aspettano il piccolo clic che permetterà loro di andarsene.\n\nArtaud fa spazio a strumenti che nessuna orchestra si prenderebbe la briga di accordare.\n\nLettura: Artaud, Il teatro e il suo doppio, cap. VIII, primo manifesto, sugli strumenti e il suono.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Artaud",
+    "x": "Passage Studies 048/069 · Un cucchiaio impara a parlare\n\nDurante un addio, un cucchiaio rotola lungo il bordo di un piatto. Continua a girare anche dopo che entrambe le bocche si sono chiuse. All’inizio il suono sembra maleducato. Mentre rallenta, tutti aspettano il piccolo…",
+    "bluesky": "Passage Studies 048/069 · Un cucchiaio impara a parlare\n\nDurante un addio, un cucchiaio rotola lungo il bordo di un piatto. Continua a girare anche dopo che entrambe le bocche si sono chiuse. All’inizio il suono sembra maleducato. Mentre rallenta, tutti aspettano il piccolo clic che permetterà loro…"
    },
    "caption_lengths": {
-    "long": 520,
-    "x_weighted": 277,
-    "bluesky": 295
+    "long": 608,
+    "x_weighted": 276,
+    "bluesky": 300
    },
    "caption_trimmed": {
     "long": false,
@@ -1267,7 +1411,10 @@
   },
   {
    "n": 49,
+   "lang": "en",
+   "voice": "female",
    "title": "Chalk Where the Door Should Be",
+   "title_en": "Chalk Where the Door Should Be",
    "author": "Antonin Artaud",
    "source": "Artaud, The Theatre and Its Double, ch. II, on signs and staging.",
    "film_v1": "films/049.mp4",
@@ -1292,21 +1439,24 @@
   },
   {
    "n": 50,
-   "title": "Three Ways to Carry Water",
+   "lang": "fr",
+   "voice": "male",
+   "title": "Trois façons de porter l’eau",
+   "title_en": "Three Ways to Carry Water",
    "author": "Antonin Artaud",
-   "source": "Artaud, The Theatre and Its Double, ch. XII, on affective athleticism.",
+   "source": "Artaud, Le Théâtre et son double, chap. XII, sur l’athlétisme affectif.",
    "film_v1": "films/050.mp4",
-   "narration_script": "The rehearsal note says fear. Three actors carry a full pitcher: one locks her elbows, one takes tiny steps, one keeps smiling. Water spills from only the steady smile. You can tell which choice cost the most effort. Artaud treats feeling as something an actor can work on with muscles.",
-   "narration_sha256": "e8e09863ed49d574624ea81994a3d081cf6591bd480146c21290c1ac7283025c",
-   "youtube_title": "Three Ways to Carry Water · Passage Studies 050",
+   "narration_script": "La note de répétition dit « peur ». Trois actrices portent un pichet plein : l’une bloque ses coudes, une autre fait de tout petits pas, la dernière garde le sourire. Seul le sourire imperturbable renverse de l’eau. On devine quel choix a demandé le plus d’effort. Artaud traite le sentiment comme quelque chose que l’acteur peut travailler avec ses muscles.",
+   "narration_sha256": "d066710d7f47eb04e86a1815824a140a46070673a019bc6f61c19c26bf36c8dc",
+   "youtube_title": "Trois façons de porter l’eau · Passage Studies 050",
    "captions": {
-    "long": "Passage Studies 050/069 · Three Ways to Carry Water\n\nThe rehearsal note says fear. Three actors carry a full pitcher: one locks her elbows, one takes tiny steps, one keeps smiling.\n\nWater spills from only the steady smile. You can tell which choice cost the most effort.\n\nArtaud treats feeling as something an actor can work on with muscles.\n\nReading: Artaud, The Theatre and Its Double, ch. XII, on affective athleticism.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Artaud",
-    "x": "Passage Studies 050/069 · Three Ways to Carry Water\n\nThe rehearsal note says fear. Three actors carry a full pitcher: one locks her elbows, one takes tiny steps, one keeps smiling. Water spills from only the steady smile. You can tell which choice cost the most effort. Artaud…",
-    "bluesky": "Passage Studies 050/069 · Three Ways to Carry Water\n\nThe rehearsal note says fear. Three actors carry a full pitcher: one locks her elbows, one takes tiny steps, one keeps smiling. Water spills from only the steady smile. You can tell which choice cost the most effort. Artaud treats feeling as…"
+    "long": "Passage Studies 050/069 · Trois façons de porter l’eau\n\nLa note de répétition dit « peur ». Trois actrices portent un pichet plein : l’une bloque ses coudes, une autre fait de tout petits pas, la dernière garde le sourire.\n\nSeul le sourire imperturbable renverse de l’eau. On devine quel choix a demandé le plus d’effort.\n\nArtaud traite le sentiment comme quelque chose que l’acteur peut travailler avec ses muscles.\n\nLecture: Artaud, Le Théâtre et son double, chap. XII, sur l’athlétisme affectif.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #Artaud",
+    "x": "Passage Studies 050/069 · Trois façons de porter l’eau\n\nLa note de répétition dit « peur ». Trois actrices portent un pichet plein : l’une bloque ses coudes, une autre fait de tout petits pas, la dernière garde le sourire. Seul le sourire imperturbable renverse de l’eau. On…",
+    "bluesky": "Passage Studies 050/069 · Trois façons de porter l’eau\n\nLa note de répétition dit « peur ». Trois actrices portent un pichet plein : l’une bloque ses coudes, une autre fait de tout petits pas, la dernière garde le sourire. Seul le sourire imperturbable renverse de l’eau. On devine quel choix a…"
    },
    "caption_lengths": {
-    "long": 515,
-    "x_weighted": 278,
+    "long": 597,
+    "x_weighted": 276,
     "bluesky": 295
    },
    "caption_trimmed": {
@@ -1317,22 +1467,25 @@
   },
   {
    "n": 51,
-   "title": "Applause Has a Rival",
+   "lang": "it",
+   "voice": "female",
+   "title": "L’applauso ha un rivale",
+   "title_en": "Applause Has a Rival",
    "author": "Antonin Artaud",
-   "source": "Artaud, The Theatre and Its Double, preface, on theatre, culture, and life.",
+   "source": "Artaud, Il teatro e il suo doppio, prefazione, sul teatro, la cultura e la vita.",
    "film_v1": "films/051.mp4",
-   "narration_script": "At curtain call a broom begins sweeping under the applause. The performers bow; the broom keeps going. Soon you can hear a loose screw scrape across the boards. Somebody has to pick it up before tomorrow. Artaud’s demand that culture touch life sounds different when you listen past the bow.",
-   "narration_sha256": "68230b5744a0d564f62e7f90022ac0fe0e5fa12edca255ec7c245406cdf0a171",
-   "youtube_title": "Applause Has a Rival · Passage Studies 051",
+   "narration_script": "A fine spettacolo, una scopa comincia a spazzare sotto gli applausi. Gli attori si inchinano; la scopa non si ferma. Presto si sente una vite caduta strisciare sulle assi del palco. Qualcuno deve raccoglierla prima di domani. La pretesa di Artaud che la cultura tocchi la vita suona diversa se ascolti oltre l’inchino.",
+   "narration_sha256": "9e7ff29e4ddabb2e18a9e3cbc8bb841aaf16e349e36ec7b7a67fd0f75e2e11c8",
+   "youtube_title": "L’applauso ha un rivale · Passage Studies 051",
    "captions": {
-    "long": "Passage Studies 051/069 · Applause Has a Rival\n\nAt curtain call a broom begins sweeping under the applause. The performers bow; the broom keeps going.\n\nSoon you can hear a loose screw scrape across the boards. Somebody has to pick it up before tomorrow.\n\nArtaud’s demand that culture touch life sounds different when you listen past the bow.\n\nReading: Artaud, The Theatre and Its Double, preface, on theatre, culture, and life.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Artaud",
-    "x": "Passage Studies 051/069 · Applause Has a Rival\n\nAt curtain call a broom begins sweeping under the applause. The performers bow; the broom keeps going. Soon you can hear a loose screw scrape across the boards. Somebody has to pick it up before tomorrow. Artaud’s demand that…",
-    "bluesky": "Passage Studies 051/069 · Applause Has a Rival\n\nAt curtain call a broom begins sweeping under the applause. The performers bow; the broom keeps going. Soon you can hear a loose screw scrape across the boards. Somebody has to pick it up before tomorrow. Artaud’s demand that culture touch life sounds…"
+    "long": "Passage Studies 051/069 · L’applauso ha un rivale\n\nA fine spettacolo, una scopa comincia a spazzare sotto gli applausi. Gli attori si inchinano; la scopa non si ferma.\n\nPresto si sente una vite caduta strisciare sulle assi del palco. Qualcuno deve raccoglierla prima di domani.\n\nLa pretesa di Artaud che la cultura tocchi la vita suona diversa se ascolti oltre l’inchino.\n\nLettura: Artaud, Il teatro e il suo doppio, prefazione, sul teatro, la cultura e la vita.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Artaud",
+    "x": "Passage Studies 051/069 · L’applauso ha un rivale\n\nA fine spettacolo, una scopa comincia a spazzare sotto gli applausi. Gli attori si inchinano; la scopa non si ferma. Presto si sente una vite caduta strisciare sulle assi del palco. Qualcuno deve raccoglierla prima di domani.…",
+    "bluesky": "Passage Studies 051/069 · L’applauso ha un rivale\n\nA fine spettacolo, una scopa comincia a spazzare sotto gli applausi. Gli attori si inchinano; la scopa non si ferma. Presto si sente una vite caduta strisciare sulle assi del palco. Qualcuno deve raccoglierla prima di domani. La pretesa di Artaud…"
    },
    "caption_lengths": {
-    "long": 520,
-    "x_weighted": 275,
-    "bluesky": 300
+    "long": 565,
+    "x_weighted": 278,
+    "bluesky": 298
    },
    "caption_trimmed": {
     "long": false,
@@ -1342,7 +1495,10 @@
   },
   {
    "n": 52,
+   "lang": "en",
+   "voice": "male",
    "title": "The Dry Side of the Window",
+   "title_en": "The Dry Side of the Window",
    "author": "Walter Benjamin",
    "source": "Benjamin, The Arcades Project, 1939 exposé, section A, on Fourier and the arcades.",
    "film_v1": "films/052.mp4",
@@ -1367,22 +1523,25 @@
   },
   {
    "n": 53,
-   "title": "Next Season’s Old Buckle",
+   "lang": "fr",
+   "voice": "female",
+   "title": "La vieille boucle de la saison prochaine",
+   "title_en": "Next Season’s Old Buckle",
    "author": "Walter Benjamin",
-   "source": "Benjamin, The Arcades Project, convolute B, Fashion.",
+   "source": "Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse B, « La mode ».",
    "film_v1": "films/053.mp4",
-   "narration_script": "A shopkeeper buffs a brass buckle, the kind her grandmother wore. In the window it becomes the shape for next spring. Benjamin noticed how fashion raids the past to give the present a thrill. The buckle survives the journey beautifully. What gets left behind is the embarrassment of having worn it last year.",
-   "narration_sha256": "96c268978f7e3d600a16951e0b9f5ddebe494b271bdf851cbb88a4264f4b5ad3",
-   "youtube_title": "Next Season’s Old Buckle · Passage Studies 053",
+   "narration_script": "Une commerçante astique une boucle en laiton, comme celles que portait sa grand-mère. En vitrine, la boucle devient la ligne du printemps prochain. Benjamin a remarqué comment la mode pille le passé pour donner un frisson au présent. La boucle supporte magnifiquement le voyage. Ce qu’on laisse en route, c’est la gêne de l’avoir portée l’an dernier.",
+   "narration_sha256": "b268cb2ebcaf5ea4175d19a5e8a88812132af65b1f9961eb4244cd7c1b8ce170",
+   "youtube_title": "La vieille boucle de la saison prochaine · Passage Studies 053",
    "captions": {
-    "long": "Passage Studies 053/069 · Next Season’s Old Buckle\n\nA shopkeeper buffs a brass buckle, the kind her grandmother wore. In the window it becomes the shape for next spring.\n\nBenjamin noticed how fashion raids the past to give the present a thrill.\n\nThe buckle survives the journey beautifully. What gets left behind is the embarrassment of having worn it last year.\n\nReading: Benjamin, The Arcades Project, convolute B, Fashion.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
-    "x": "Passage Studies 053/069 · Next Season’s Old Buckle\n\nA shopkeeper buffs a brass buckle, the kind her grandmother wore. In the window it becomes the shape for next spring. Benjamin noticed how fashion raids the past to give the present a thrill. The buckle survives the journey…",
-    "bluesky": "Passage Studies 053/069 · Next Season’s Old Buckle\n\nA shopkeeper buffs a brass buckle, the kind her grandmother wore. In the window it becomes the shape for next spring. Benjamin noticed how fashion raids the past to give the present a thrill. The buckle survives the journey beautifully. What gets…"
+    "long": "Passage Studies 053/069 · La vieille boucle de la saison prochaine\n\nUne commerçante astique une boucle en laiton, comme celles que portait sa grand-mère. En vitrine, la boucle devient la ligne du printemps prochain.\n\nBenjamin a remarqué comment la mode pille le passé pour donner un frisson au présent.\n\nLa boucle supporte magnifiquement le voyage. Ce qu’on laisse en route, c’est la gêne de l’avoir portée l’an dernier.\n\nLecture: Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse B, « La mode ».\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
+    "x": "Passage Studies 053/069 · La vieille boucle de la saison prochaine\n\nUne commerçante astique une boucle en laiton, comme celles que portait sa grand-mère. En vitrine, la boucle devient la ligne du printemps prochain. Benjamin a remarqué comment la mode pille le passé pour donner…",
+    "bluesky": "Passage Studies 053/069 · La vieille boucle de la saison prochaine\n\nUne commerçante astique une boucle en laiton, comme celles que portait sa grand-mère. En vitrine, la boucle devient la ligne du printemps prochain. Benjamin a remarqué comment la mode pille le passé pour donner un frisson au…"
    },
    "caption_lengths": {
-    "long": 542,
-    "x_weighted": 277,
-    "bluesky": 299
+    "long": 642,
+    "x_weighted": 280,
+    "bluesky": 293
    },
    "caption_trimmed": {
     "long": false,
@@ -1392,22 +1551,25 @@
   },
   {
    "n": 54,
-   "title": "The Column Has a Seam",
+   "lang": "it",
+   "voice": "male",
+   "title": "La colonna ha una cucitura",
+   "title_en": "The Column Has a Seam",
    "author": "Walter Benjamin",
-   "source": "Benjamin, The Arcades Project, 1939 exposé, section A; convolute F, Iron Construction.",
+   "source": "Benjamin, I «passages» di Parigi, exposé del 1939, sezione A; fascicolo F, «Costruzioni in ferro».",
    "film_v1": "films/054.mp4",
-   "narration_script": "From the street the column looks fit for a Greek temple. From a ladder you can see the bolts. Benjamin found new iron construction turning up in the clothes of older buildings. A curious debut: the material strong enough to hold up a new world still has to dress for the old one.",
-   "narration_sha256": "b12122126ff94699f20b6d83afa41bb01a65f62327b979205d606e723d560dc0",
-   "youtube_title": "The Column Has a Seam · Passage Studies 054",
+   "narration_script": "Dalla strada, la colonna sembra degna di un tempio greco. Da una scala si vedono i bulloni. Benjamin notava che le nuove costruzioni in ferro si presentavano vestite con gli abiti di edifici più antichi. Un debutto curioso: il materiale abbastanza forte da reggere un mondo nuovo deve ancora vestirsi per quello vecchio.",
+   "narration_sha256": "59eb253e9d68ee643d6e550b54fbab9971559b8a1e7bb6342bea23edbd9b2a32",
+   "youtube_title": "La colonna ha una cucitura · Passage Studies 054",
    "captions": {
-    "long": "Passage Studies 054/069 · The Column Has a Seam\n\nFrom the street the column looks fit for a Greek temple. From a ladder you can see the bolts.\n\nBenjamin found new iron construction turning up in the clothes of older buildings.\n\nA curious debut: the material strong enough to hold up a new world still has to dress for the old one.\n\nReading: Benjamin, The Arcades Project, 1939 exposé, section A; convolute F, Iron Construction.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
-    "x": "Passage Studies 054/069 · The Column Has a Seam\n\nFrom the street the column looks fit for a Greek temple. From a ladder you can see the bolts. Benjamin found new iron construction turning up in the clothes of older buildings. A curious debut: the material strong enough to hold…",
-    "bluesky": "Passage Studies 054/069 · The Column Has a Seam\n\nFrom the street the column looks fit for a Greek temple. From a ladder you can see the bolts. Benjamin found new iron construction turning up in the clothes of older buildings. A curious debut: the material strong enough to hold up a new world still…"
+    "long": "Passage Studies 054/069 · La colonna ha una cucitura\n\nDalla strada, la colonna sembra degna di un tempio greco. Da una scala si vedono i bulloni.\n\nBenjamin notava che le nuove costruzioni in ferro si presentavano vestite con gli abiti di edifici più antichi.\n\nUn debutto curioso: il materiale abbastanza forte da reggere un mondo nuovo deve ancora vestirsi per quello vecchio.\n\nLettura: Benjamin, I «passages» di Parigi, exposé del 1939, sezione A; fascicolo F, «Costruzioni in ferro».\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
+    "x": "Passage Studies 054/069 · La colonna ha una cucitura\n\nDalla strada, la colonna sembra degna di un tempio greco. Da una scala si vedono i bulloni. Benjamin notava che le nuove costruzioni in ferro si presentavano vestite con gli abiti di edifici più antichi. Un debutto curioso:…",
+    "bluesky": "Passage Studies 054/069 · La colonna ha una cucitura\n\nDalla strada, la colonna sembra degna di un tempio greco. Da una scala si vedono i bulloni. Benjamin notava che le nuove costruzioni in ferro si presentavano vestite con gli abiti di edifici più antichi. Un debutto curioso: il materiale…"
    },
    "caption_lengths": {
-    "long": 544,
+    "long": 612,
     "x_weighted": 279,
-    "bluesky": 299
+    "bluesky": 291
    },
    "caption_trimmed": {
     "long": false,
@@ -1417,7 +1579,10 @@
   },
   {
    "n": 55,
+   "lang": "en",
+   "voice": "female",
    "title": "No Wind for the Fan",
+   "title_en": "No Wind for the Fan",
    "author": "Walter Benjamin",
    "source": "Benjamin, The Arcades Project, convolute H, The Collector; 1939 exposé, section C.",
    "film_v1": "films/055.mp4",
@@ -1442,21 +1607,24 @@
   },
   {
    "n": 56,
-   "title": "Velvet Remembers the Compass",
+   "lang": "fr",
+   "voice": "male",
+   "title": "Le velours se souvient de la boussole",
+   "title_en": "Velvet Remembers the Compass",
    "author": "Walter Benjamin",
-   "source": "Benjamin, The Arcades Project, convolute I, The Interior, The Trace; 1939 exposé, section C.",
+   "source": "Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse I, « L’intérieur, la trace » ; exposé de 1939, section C.",
    "film_v1": "films/056.mp4",
-   "narration_script": "Open the empty compass case. A round hollow waits in the velvet, with a smaller one for the brass catch. Benjamin looks for traces of private lives in their padded interiors. Here the instrument has gone, and nobody wrote down the owner's name. A little furniture for the absent thing survives them both.",
-   "narration_sha256": "4da90db226e2d9f106852166bc5cd5949c030ffef502f6d974dca7631d885eb3",
-   "youtube_title": "Velvet Remembers the Compass · Passage Studies 056",
+   "narration_script": "Ouvrez l’étui vide de la boussole. Un creux rond attend dans le velours, avec un plus petit pour le fermoir en laiton. Benjamin cherche les traces des vies privées dans leurs intérieurs capitonnés. Ici, l’instrument a disparu, et personne n’a noté le nom du propriétaire. Un petit mobilier pour l’objet absent leur survit à tous les deux.",
+   "narration_sha256": "9cad3c7ecc1eb1f13ce4f8b3748f559d16fdc67181d02497bdcc6440c811182d",
+   "youtube_title": "Le velours se souvient de la boussole · Passage Studies 056",
    "captions": {
-    "long": "Passage Studies 056/069 · Velvet Remembers the Compass\n\nOpen the empty compass case. A round hollow waits in the velvet, with a smaller one for the brass catch.\n\nBenjamin looks for traces of private lives in their padded interiors.\n\nHere the instrument has gone, and nobody wrote down the owner's name. A little furniture for the absent thing survives them both.\n\nReading: Benjamin, The Arcades Project, convolute I, The Interior, The Trace; 1939 exposé, section C.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
-    "x": "Passage Studies 056/069 · Velvet Remembers the Compass\n\nOpen the empty compass case. A round hollow waits in the velvet, with a smaller one for the brass catch. Benjamin looks for traces of private lives in their padded interiors. Here the instrument has gone, and nobody wrote…",
-    "bluesky": "Passage Studies 056/069 · Velvet Remembers the Compass\n\nOpen the empty compass case. A round hollow waits in the velvet, with a smaller one for the brass catch. Benjamin looks for traces of private lives in their padded interiors. Here the instrument has gone, and nobody wrote down the owner's…"
+    "long": "Passage Studies 056/069 · Le velours se souvient de la boussole\n\nOuvrez l’étui vide de la boussole. Un creux rond attend dans le velours, avec un plus petit pour le fermoir en laiton.\n\nBenjamin cherche les traces des vies privées dans leurs intérieurs capitonnés.\n\nIci, l’instrument a disparu, et personne n’a noté le nom du propriétaire. Un petit mobilier pour l’objet absent leur survit à tous les deux.\n\nLecture: Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse I, « L’intérieur, la trace » ; exposé de 1939, section C.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
+    "x": "Passage Studies 056/069 · Le velours se souvient de la boussole\n\nOuvrez l’étui vide de la boussole. Un creux rond attend dans le velours, avec un plus petit pour le fermoir en laiton. Benjamin cherche les traces des vies privées dans leurs intérieurs capitonnés. Ici,…",
+    "bluesky": "Passage Studies 056/069 · Le velours se souvient de la boussole\n\nOuvrez l’étui vide de la boussole. Un creux rond attend dans le velours, avec un plus petit pour le fermoir en laiton. Benjamin cherche les traces des vies privées dans leurs intérieurs capitonnés. Ici, l’instrument a disparu, et…"
    },
    "caption_lengths": {
-    "long": 582,
-    "x_weighted": 279,
+    "long": 669,
+    "x_weighted": 269,
     "bluesky": 295
    },
    "caption_trimmed": {
@@ -1467,22 +1635,25 @@
   },
   {
    "n": 57,
-   "title": "A Teacup Takes the Prize",
+   "lang": "it",
+   "voice": "female",
+   "title": "Una tazza da tè vince il premio",
+   "title_en": "A Teacup Takes the Prize",
    "author": "Walter Benjamin",
-   "source": "Benjamin, The Arcades Project, 1939 exposé, section B, on Grandville and world exhibitions; convolute G.",
+   "source": "Benjamin, I «passages» di Parigi, exposé del 1939, sezione B, su Grandville e le esposizioni universali; fascicolo G.",
    "film_v1": "films/057.mp4",
-   "narration_script": "Under a pavilion skylight, a prizewinning teacup turns slowly on its stand. The potter's stool does not tour with it. At a world exhibition, Benjamin sees commodities acquire something like a public ceremony. The visitor gets to admire the cup from every angle except the one from which it was made.",
-   "narration_sha256": "e8c7e75068ce8cd8a89a0e6fa2a4093c99a9b8518383eae4bd4c3a096239a85c",
-   "youtube_title": "A Teacup Takes the Prize · Passage Studies 057",
+   "narration_script": "Sotto il lucernario di un padiglione, una tazza da tè premiata gira lentamente sul suo supporto. Lo sgabello del vasaio non va in tournée con lei. In un’esposizione universale, Benjamin vede le merci conquistarsi qualcosa di simile a una cerimonia pubblica. Il visitatore può ammirare la tazza da ogni angolazione, tranne quella da cui è stata fatta.",
+   "narration_sha256": "81f60e3c928100348f9eddfd6d212ad2406355697d5e6b5a6e8bbdfec1d055ee",
+   "youtube_title": "Una tazza da tè vince il premio · Passage Studies 057",
    "captions": {
-    "long": "Passage Studies 057/069 · A Teacup Takes the Prize\n\nUnder a pavilion skylight, a prizewinning teacup turns slowly on its stand. The potter's stool does not tour with it.\n\nAt a world exhibition, Benjamin sees commodities acquire something like a public ceremony.\n\nThe visitor gets to admire the cup from every angle except the one from which it was made.\n\nReading: Benjamin, The Arcades Project, 1939 exposé, section B, on Grandville and world exhibitions; convolute G.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
-    "x": "Passage Studies 057/069 · A Teacup Takes the Prize\n\nUnder a pavilion skylight, a prizewinning teacup turns slowly on its stand. The potter's stool does not tour with it. At a world exhibition, Benjamin sees commodities acquire something like a public ceremony. The visitor gets…",
-    "bluesky": "Passage Studies 057/069 · A Teacup Takes the Prize\n\nUnder a pavilion skylight, a prizewinning teacup turns slowly on its stand. The potter's stool does not tour with it. At a world exhibition, Benjamin sees commodities acquire something like a public ceremony. The visitor gets to admire the cup…"
+    "long": "Passage Studies 057/069 · Una tazza da tè vince il premio\n\nSotto il lucernario di un padiglione, una tazza da tè premiata gira lentamente sul suo supporto. Lo sgabello del vasaio non va in tournée con lei.\n\nIn un’esposizione universale, Benjamin vede le merci conquistarsi qualcosa di simile a una cerimonia pubblica.\n\nIl visitatore può ammirare la tazza da ogni angolazione, tranne quella da cui è stata fatta.\n\nLettura: Benjamin, I «passages» di Parigi, exposé del 1939, sezione B, su Grandville e le esposizioni universali; fascicolo G.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
+    "x": "Passage Studies 057/069 · Una tazza da tè vince il premio\n\nSotto il lucernario di un padiglione, una tazza da tè premiata gira lentamente sul suo supporto. Lo sgabello del vasaio non va in tournée con lei. In un’esposizione universale, Benjamin vede le merci conquistarsi…",
+    "bluesky": "Passage Studies 057/069 · Una tazza da tè vince il premio\n\nSotto il lucernario di un padiglione, una tazza da tè premiata gira lentamente sul suo supporto. Lo sgabello del vasaio non va in tournée con lei. In un’esposizione universale, Benjamin vede le merci conquistarsi qualcosa di simile a una…"
    },
    "caption_lengths": {
-    "long": 585,
-    "x_weighted": 279,
-    "bluesky": 296
+    "long": 666,
+    "x_weighted": 273,
+    "bluesky": 297
    },
    "caption_trimmed": {
     "long": false,
@@ -1492,7 +1663,10 @@
   },
   {
    "n": 58,
+   "lang": "en",
+   "voice": "male",
    "title": "Twelve Hats, One Shelf",
+   "title_en": "Twelve Hats, One Shelf",
    "author": "Walter Benjamin",
    "source": "Benjamin, The Arcades Project, convolute R, Mirrors.",
    "film_v1": "films/058.mp4",
@@ -1517,22 +1691,25 @@
   },
   {
    "n": 59,
-   "title": "A Portrait of a Missing Lane",
+   "lang": "fr",
+   "voice": "female",
+   "title": "Portrait d’une ruelle disparue",
+   "title_en": "A Portrait of a Missing Lane",
    "author": "Walter Benjamin",
-   "source": "Benjamin, The Arcades Project, 1939 exposé, section E, on Haussmann and the barricades; convolute E.",
+   "source": "Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, exposé de 1939, section E, sur Haussmann et les barricades ; liasse E.",
    "film_v1": "films/059.mp4",
-   "narration_script": "A ruler draws a boulevard through a map of small streets. Below the ruler, a lane still has a baker and three flights of tenants. Benjamin reads Haussmann’s Paris from both sides of the line. A straighter route is a genuine achievement. Where should the map record the longer walk home for someone priced out?",
-   "narration_sha256": "1a820497130aa8b251d046fdf3eb722a8bf5667785ce2cecd3d0283c7fd85ead",
-   "youtube_title": "A Portrait of a Missing Lane · Passage Studies 059",
+   "narration_script": "Une règle trace un boulevard à travers un plan de petites rues. Sous la règle, une ruelle a encore un boulanger et trois étages de locataires. Benjamin lit le Paris d’Haussmann des deux côtés du trait. Un trajet plus droit, c’est une vraie réussite. Où le plan devrait-il noter le chemin du retour, plus long, de quelqu’un que les loyers ont chassé ?",
+   "narration_sha256": "e471f5e5f295cea163e2ce77d571b6f399b3c82b10397844e02dc1b4062abefd",
+   "youtube_title": "Portrait d’une ruelle disparue · Passage Studies 059",
    "captions": {
-    "long": "Passage Studies 059/069 · A Portrait of a Missing Lane\n\nA ruler draws a boulevard through a map of small streets. Below the ruler, a lane still has a baker and three flights of tenants.\n\nBenjamin reads Haussmann’s Paris from both sides of the line.\n\nA straighter route is a genuine achievement. Where should the map record the longer walk home for someone priced out?\n\nReading: Benjamin, The Arcades Project, 1939 exposé, section E, on Haussmann and the barricades; convolute E.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
-    "x": "Passage Studies 059/069 · A Portrait of a Missing Lane\n\nA ruler draws a boulevard through a map of small streets. Below the ruler, a lane still has a baker and three flights of tenants. Benjamin reads Haussmann’s Paris from both sides of the line. A straighter route is a…",
-    "bluesky": "Passage Studies 059/069 · A Portrait of a Missing Lane\n\nA ruler draws a boulevard through a map of small streets. Below the ruler, a lane still has a baker and three flights of tenants. Benjamin reads Haussmann’s Paris from both sides of the line. A straighter route is a genuine achievement. Where…"
+    "long": "Passage Studies 059/069 · Portrait d’une ruelle disparue\n\nUne règle trace un boulevard à travers un plan de petites rues. Sous la règle, une ruelle a encore un boulanger et trois étages de locataires.\n\nBenjamin lit le Paris d’Haussmann des deux côtés du trait.\n\nUn trajet plus droit, c’est une vraie réussite. Où le plan devrait-il noter le chemin du retour, plus long, de quelqu’un que les loyers ont chassé ?\n\nLecture: Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, exposé de 1939, section E, sur Haussmann et les barricades ; liasse E.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
+    "x": "Passage Studies 059/069 · Portrait d’une ruelle disparue\n\nUne règle trace un boulevard à travers un plan de petites rues. Sous la règle, une ruelle a encore un boulanger et trois étages de locataires. Benjamin lit le Paris d’Haussmann des deux côtés du trait. Un trajet plus…",
+    "bluesky": "Passage Studies 059/069 · Portrait d’une ruelle disparue\n\nUne règle trace un boulevard à travers un plan de petites rues. Sous la règle, une ruelle a encore un boulanger et trois étages de locataires. Benjamin lit le Paris d’Haussmann des deux côtés du trait. Un trajet plus droit, c’est une vraie…"
    },
    "caption_lengths": {
-    "long": 595,
-    "x_weighted": 273,
-    "bluesky": 299
+    "long": 680,
+    "x_weighted": 276,
+    "bluesky": 298
    },
    "caption_trimmed": {
     "long": false,
@@ -1542,22 +1719,25 @@
   },
   {
    "n": 60,
-   "title": "Who Gets to Stroll?",
+   "lang": "it",
+   "voice": "male",
+   "title": "Chi può andare a zonzo?",
+   "title_en": "Who Gets to Stroll?",
    "author": "Walter Benjamin",
-   "source": "Benjamin, The Arcades Project, convolute M, The Flâneur; 1939 exposé, section D.",
+   "source": "Benjamin, I «passages» di Parigi, fascicolo M, «Il flâneur»; exposé del 1939, sezione D.",
    "film_v1": "films/060.mp4",
-   "narration_script": "A shoe polisher watches a stranger circle the block twice. The stranger admires how much a person notices by walking slowly. Benjamin’s flâneur makes an art of unhurried looking. The polisher knows the pavement just as well. They share a view of the street. Only one can abandon it when the light changes.",
-   "narration_sha256": "cdbca497bc2d91f1efc0390bd441e06c2b3da10bab14c1cfbc52578fd458d8e3",
-   "youtube_title": "Who Gets to Stroll? · Passage Studies 060",
+   "narration_script": "Un lustrascarpe guarda uno sconosciuto fare due volte il giro dell’isolato. Lo sconosciuto ammira quante cose si notano camminando piano. Il flâneur di Benjamin fa del guardare senza fretta un’arte. Il lustrascarpe conosce il marciapiede altrettanto bene. Condividono la stessa vista sulla strada. Solo uno dei due può abbandonarla quando cambia la luce.",
+   "narration_sha256": "647515ee1ce2cd6eb9c6fedaf97c9d2665f45dfcc4f61a3fa87d92788e910e30",
+   "youtube_title": "Chi può andare a zonzo? · Passage Studies 060",
    "captions": {
-    "long": "Passage Studies 060/069 · Who Gets to Stroll?\n\nA shoe polisher watches a stranger circle the block twice. The stranger admires how much a person notices by walking slowly.\n\nBenjamin’s flâneur makes an art of unhurried looking. The polisher knows the pavement just as well.\n\nThey share a view of the street. Only one can abandon it when the light changes.\n\nReading: Benjamin, The Arcades Project, convolute M, The Flâneur; 1939 exposé, section D.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
-    "x": "Passage Studies 060/069 · Who Gets to Stroll?\n\nA shoe polisher watches a stranger circle the block twice. The stranger admires how much a person notices by walking slowly. Benjamin’s flâneur makes an art of unhurried looking. The polisher knows the pavement just as well. They…",
-    "bluesky": "Passage Studies 060/069 · Who Gets to Stroll?\n\nA shoe polisher watches a stranger circle the block twice. The stranger admires how much a person notices by walking slowly. Benjamin’s flâneur makes an art of unhurried looking. The polisher knows the pavement just as well. They share a view of the…"
+    "long": "Passage Studies 060/069 · Chi può andare a zonzo?\n\nUn lustrascarpe guarda uno sconosciuto fare due volte il giro dell’isolato. Lo sconosciuto ammira quante cose si notano camminando piano.\n\nIl flâneur di Benjamin fa del guardare senza fretta un’arte. Il lustrascarpe conosce il marciapiede altrettanto bene.\n\nCondividono la stessa vista sulla strada. Solo uno dei due può abbandonarla quando cambia la luce.\n\nLettura: Benjamin, I «passages» di Parigi, fascicolo M, «Il flâneur»; exposé del 1939, sezione D.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
+    "x": "Passage Studies 060/069 · Chi può andare a zonzo?\n\nUn lustrascarpe guarda uno sconosciuto fare due volte il giro dell’isolato. Lo sconosciuto ammira quante cose si notano camminando piano. Il flâneur di Benjamin fa del guardare senza fretta un’arte. Il lustrascarpe conosce il…",
+    "bluesky": "Passage Studies 060/069 · Chi può andare a zonzo?\n\nUn lustrascarpe guarda uno sconosciuto fare due volte il giro dell’isolato. Lo sconosciuto ammira quante cose si notano camminando piano. Il flâneur di Benjamin fa del guardare senza fretta un’arte. Il lustrascarpe conosce il marciapiede…"
    },
    "caption_lengths": {
-    "long": 562,
+    "long": 633,
     "x_weighted": 278,
-    "bluesky": 297
+    "bluesky": 289
    },
    "caption_trimmed": {
     "long": false,
@@ -1567,7 +1747,10 @@
   },
   {
    "n": 61,
+   "lang": "en",
+   "voice": "female",
    "title": "The Wall Next Door",
+   "title_en": "The Wall Next Door",
    "author": "Walter Benjamin",
    "source": "Benjamin, The Arcades Project, convolute C, on demolition and the decline of Paris.",
    "film_v1": "films/061.mp4",
@@ -1592,22 +1775,25 @@
   },
   {
    "n": 62,
-   "title": "A Horizon With an Exit",
+   "lang": "fr",
+   "voice": "male",
+   "title": "Un horizon avec une sortie",
+   "title_en": "A Horizon With an Exit",
    "author": "Walter Benjamin",
-   "source": "Benjamin, The Arcades Project, convolute Q, Panorama; 1935 exposé, on Daguerre and panoramas.",
+   "source": "Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse Q, « Panorama » ; exposé de 1935, sur Daguerre et les panoramas.",
    "film_v1": "films/062.mp4",
-   "narration_script": "At a painted panorama you can turn all the way around without finding an edge. Then an attendant opens the service door. A square of actual wet pavement interrupts the magnificent distant mountains. Benjamin puts panoramas beside the history of seeing. For one second you catch the horizon doing its job as a wall.",
-   "narration_sha256": "0cd089462b3c3dcb697767923aa7213293b5fa4eea3e8c2b1880d3abe3b1ec0c",
-   "youtube_title": "A Horizon With an Exit · Passage Studies 062",
+   "narration_script": "Dans un panorama peint, on peut faire un tour complet sur soi-même sans trouver de bord. Puis un employé ouvre la porte de service. Un carré de vrai trottoir mouillé interrompt les magnifiques montagnes au loin. Benjamin place les panoramas à côté de l’histoire du regard. L’espace d’une seconde, vous surprenez l’horizon en train de faire son travail de mur.",
+   "narration_sha256": "104c55392299b1aab4b9e016046d812d19226608e4bd9a5e9194ba1b69a78a8b",
+   "youtube_title": "Un horizon avec une sortie · Passage Studies 062",
    "captions": {
-    "long": "Passage Studies 062/069 · A Horizon With an Exit\n\nAt a painted panorama you can turn all the way around without finding an edge. Then an attendant opens the service door.\n\nA square of actual wet pavement interrupts the magnificent distant mountains.\n\nBenjamin puts panoramas beside the history of seeing. For one second you catch the horizon doing its job as a wall.\n\nReading: Benjamin, The Arcades Project, convolute Q, Panorama; 1935 exposé, on Daguerre and panoramas.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
-    "x": "Passage Studies 062/069 · A Horizon With an Exit\n\nAt a painted panorama you can turn all the way around without finding an edge. Then an attendant opens the service door. A square of actual wet pavement interrupts the magnificent distant mountains. Benjamin puts panoramas…",
-    "bluesky": "Passage Studies 062/069 · A Horizon With an Exit\n\nAt a painted panorama you can turn all the way around without finding an edge. Then an attendant opens the service door. A square of actual wet pavement interrupts the magnificent distant mountains. Benjamin puts panoramas beside the history of…"
+    "long": "Passage Studies 062/069 · Un horizon avec une sortie\n\nDans un panorama peint, on peut faire un tour complet sur soi-même sans trouver de bord. Puis un employé ouvre la porte de service.\n\nUn carré de vrai trottoir mouillé interrompt les magnifiques montagnes au loin.\n\nBenjamin place les panoramas à côté de l’histoire du regard. L’espace d’une seconde, vous surprenez l’horizon en train de faire son travail de mur.\n\nLecture: Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse Q, « Panorama » ; exposé de 1935, sur Daguerre et les panoramas.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
+    "x": "Passage Studies 062/069 · Un horizon avec une sortie\n\nDans un panorama peint, on peut faire un tour complet sur soi-même sans trouver de bord. Puis un employé ouvre la porte de service. Un carré de vrai trottoir mouillé interrompt les magnifiques montagnes au loin. Benjamin…",
+    "bluesky": "Passage Studies 062/069 · Un horizon avec une sortie\n\nDans un panorama peint, on peut faire un tour complet sur soi-même sans trouver de bord. Puis un employé ouvre la porte de service. Un carré de vrai trottoir mouillé interrompt les magnifiques montagnes au loin. Benjamin place les panoramas à…"
    },
    "caption_lengths": {
-    "long": 587,
-    "x_weighted": 274,
-    "bluesky": 295
+    "long": 686,
+    "x_weighted": 276,
+    "bluesky": 297
    },
    "caption_trimmed": {
     "long": false,
@@ -1617,22 +1803,25 @@
   },
   {
    "n": 63,
-   "title": "Night for Sale",
+   "lang": "it",
+   "voice": "female",
+   "title": "Notte in vendita",
+   "title_en": "Night for Sale",
    "author": "Walter Benjamin",
-   "source": "Benjamin, The Arcades Project, convolute T, Modes of Lighting; 1939 exposé, section A.",
+   "source": "Benjamin, I «passages» di Parigi, fascicolo T, «Tipi di illuminazione»; exposé del 1939, sezione A.",
    "film_v1": "films/063.mp4",
-   "narration_script": "The gaslight comes on, and a dressmaker moves a yellow scarf closer to the window. Across the street, a tired shopper slows. In Benjamin’s arcades, new lighting belongs to the history of selling as much as to engineering. The scarf has not changed. The day in which it might be bought just got longer.",
-   "narration_sha256": "1426018f130af460a3c38e80fd3890afb901896323c3d7dd3e8cd92f723470b0",
-   "youtube_title": "Night for Sale · Passage Studies 063",
+   "narration_script": "Si accende la luce a gas, e una sarta avvicina una sciarpa gialla alla vetrina. Dall’altra parte della strada, un cliente stanco rallenta. Nei passages di Benjamin, la nuova illuminazione appartiene alla storia della vendita quanto a quella dell’ingegneria. La sciarpa non è cambiata. La giornata in cui potrebbe essere comprata si è appena allungata.",
+   "narration_sha256": "0848c2d58cf473819238fa54cce3b26d843d11c4786dcbcd900ecbb26c87f618",
+   "youtube_title": "Notte in vendita · Passage Studies 063",
    "captions": {
-    "long": "Passage Studies 063/069 · Night for Sale\n\nThe gaslight comes on, and a dressmaker moves a yellow scarf closer to the window. Across the street, a tired shopper slows.\n\nIn Benjamin’s arcades, new lighting belongs to the history of selling as much as to engineering.\n\nThe scarf has not changed. The day in which it might be bought just got longer.\n\nReading: Benjamin, The Arcades Project, convolute T, Modes of Lighting; 1939 exposé, section A.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
-    "x": "Passage Studies 063/069 · Night for Sale\n\nThe gaslight comes on, and a dressmaker moves a yellow scarf closer to the window. Across the street, a tired shopper slows. In Benjamin’s arcades, new lighting belongs to the history of selling as much as to engineering. The scarf has…",
-    "bluesky": "Passage Studies 063/069 · Night for Sale\n\nThe gaslight comes on, and a dressmaker moves a yellow scarf closer to the window. Across the street, a tired shopper slows. In Benjamin’s arcades, new lighting belongs to the history of selling as much as to engineering. The scarf has not changed. The day…"
+    "long": "Passage Studies 063/069 · Notte in vendita\n\nSi accende la luce a gas, e una sarta avvicina una sciarpa gialla alla vetrina. Dall’altra parte della strada, un cliente stanco rallenta.\n\nNei passages di Benjamin, la nuova illuminazione appartiene alla storia della vendita quanto a quella dell’ingegneria.\n\nLa sciarpa non è cambiata. La giornata in cui potrebbe essere comprata si è appena allungata.\n\nLettura: Benjamin, I «passages» di Parigi, fascicolo T, «Tipi di illuminazione»; exposé del 1939, sezione A.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
+    "x": "Passage Studies 063/069 · Notte in vendita\n\nSi accende la luce a gas, e una sarta avvicina una sciarpa gialla alla vetrina. Dall’altra parte della strada, un cliente stanco rallenta. Nei passages di Benjamin, la nuova illuminazione appartiene alla storia della vendita quanto a…",
+    "bluesky": "Passage Studies 063/069 · Notte in vendita\n\nSi accende la luce a gas, e una sarta avvicina una sciarpa gialla alla vetrina. Dall’altra parte della strada, un cliente stanco rallenta. Nei passages di Benjamin, la nuova illuminazione appartiene alla storia della vendita quanto a quella…"
    },
    "caption_lengths": {
-    "long": 559,
+    "long": 634,
     "x_weighted": 279,
-    "bluesky": 299
+    "bluesky": 285
    },
    "caption_trimmed": {
     "long": false,
@@ -1642,7 +1831,10 @@
   },
   {
    "n": 64,
+   "lang": "en",
+   "voice": "male",
    "title": "The Wheel Forgets",
+   "title_en": "The Wheel Forgets",
    "author": "Walter Benjamin",
    "source": "Benjamin, The Arcades Project, convolute O, Prostitution, Gambling.",
    "film_v1": "films/064.mp4",
@@ -1667,22 +1859,25 @@
   },
   {
    "n": 65,
-   "title": "The Clock Above the Queue",
+   "lang": "fr",
+   "voice": "female",
+   "title": "L’horloge au-dessus de la file",
+   "title_en": "The Clock Above the Queue",
    "author": "Walter Benjamin",
-   "source": "Benjamin, The Arcades Project, convolute D, Boredom, Eternal Return.",
+   "source": "Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse D, « L’ennui, éternel retour ».",
    "film_v1": "films/065.mp4",
-   "narration_script": "A clock above the ticket queue advances one minute. The queue does not advance at all. Someone discovers a face in a knot of wood. Benjamin gathered scraps about boredom as carefully as accounts of spectacle. When nothing seems to happen, the grain on a counter can suddenly acquire a pair of eyes.",
-   "narration_sha256": "8eff6daef491e550824df60e3f831a44c3a4d0fda89b18e7f1b6f8b907314070",
-   "youtube_title": "The Clock Above the Queue · Passage Studies 065",
+   "narration_script": "Au-dessus de la file du guichet, une horloge avance d’une minute. La file, elle, n’avance pas du tout. Quelqu’un découvre un visage dans un nœud du bois. Benjamin a rassemblé des bribes sur l’ennui avec autant de soin que des récits de spectacle. Quand rien ne semble se passer, les veines d’un comptoir peuvent soudain se trouver une paire d’yeux.",
+   "narration_sha256": "6f515b1c5e6d17dc968ac2016008b30227e123accabf5f1c7e8c71302133462a",
+   "youtube_title": "L’horloge au-dessus de la file · Passage Studies 065",
    "captions": {
-    "long": "Passage Studies 065/069 · The Clock Above the Queue\n\nA clock above the ticket queue advances one minute. The queue does not advance at all. Someone discovers a face in a knot of wood.\n\nBenjamin gathered scraps about boredom as carefully as accounts of spectacle.\n\nWhen nothing seems to happen, the grain on a counter can suddenly acquire a pair of eyes.\n\nReading: Benjamin, The Arcades Project, convolute D, Boredom, Eternal Return.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
-    "x": "Passage Studies 065/069 · The Clock Above the Queue\n\nA clock above the ticket queue advances one minute. The queue does not advance at all. Someone discovers a face in a knot of wood. Benjamin gathered scraps about boredom as carefully as accounts of spectacle. When nothing…",
-    "bluesky": "Passage Studies 065/069 · The Clock Above the Queue\n\nA clock above the ticket queue advances one minute. The queue does not advance at all. Someone discovers a face in a knot of wood. Benjamin gathered scraps about boredom as carefully as accounts of spectacle. When nothing seems to happen, the…"
+    "long": "Passage Studies 065/069 · L’horloge au-dessus de la file\n\nAu-dessus de la file du guichet, une horloge avance d’une minute. La file, elle, n’avance pas du tout. Quelqu’un découvre un visage dans un nœud du bois.\n\nBenjamin a rassemblé des bribes sur l’ennui avec autant de soin que des récits de spectacle.\n\nQuand rien ne semble se passer, les veines d’un comptoir peuvent soudain se trouver une paire d’yeux.\n\nLecture: Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse D, « L’ennui, éternel retour ».\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
+    "x": "Passage Studies 065/069 · L’horloge au-dessus de la file\n\nAu-dessus de la file du guichet, une horloge avance d’une minute. La file, elle, n’avance pas du tout. Quelqu’un découvre un visage dans un nœud du bois. Benjamin a rassemblé des bribes sur l’ennui avec autant de soin…",
+    "bluesky": "Passage Studies 065/069 · L’horloge au-dessus de la file\n\nAu-dessus de la file du guichet, une horloge avance d’une minute. La file, elle, n’avance pas du tout. Quelqu’un découvre un visage dans un nœud du bois. Benjamin a rassemblé des bribes sur l’ennui avec autant de soin que des récits de…"
    },
    "caption_lengths": {
-    "long": 549,
-    "x_weighted": 276,
-    "bluesky": 296
+    "long": 646,
+    "x_weighted": 277,
+    "bluesky": 294
    },
    "caption_trimmed": {
     "long": false,
@@ -1692,22 +1887,25 @@
   },
   {
    "n": 66,
-   "title": "Two Clippings, No Glue Yet",
+   "lang": "it",
+   "voice": "male",
+   "title": "Due ritagli, ancora niente colla",
+   "title_en": "Two Clippings, No Glue Yet",
    "author": "Walter Benjamin",
-   "source": "Benjamin, The Arcades Project, convolute N, On the Theory of Knowledge, Theory of Progress, N1a,8.",
+   "source": "Benjamin, I «passages» di Parigi, fascicolo N, «Teoria della conoscenza, teoria del progresso», N1a,8.",
    "film_v1": "films/066.mp4",
-   "narration_script": "A newspaper clipping praises the opening of a boulevard. A rent notice, folded to fit a coat pocket, carries the same date. Put them side by side. Neither document has changed a word. Benjamin’s montage gives the reader work: hold the ribbon cutting and the rent increase in view at the same time.",
-   "narration_sha256": "3584b8fbe9c72fa49874ea120fe39516d02d91c75cbdfcb1898c27ac01149d7d",
-   "youtube_title": "Two Clippings, No Glue Yet · Passage Studies 066",
+   "narration_script": "Un ritaglio di giornale celebra l’inaugurazione di un boulevard. Un avviso sull’affitto, piegato per stare nella tasca di un cappotto, porta la stessa data. Mettili uno accanto all’altro. Nessuno dei due documenti ha cambiato una parola. Il montaggio di Benjamin dà un compito al lettore: tenere sotto gli occhi, nello stesso momento, il taglio del nastro e l’aumento dell’affitto.",
+   "narration_sha256": "0fe1c80e47bcd10780613420212065d144ff4c7ccca30c590d87162a152a3f6a",
+   "youtube_title": "Due ritagli, ancora niente colla · Passage Studies 066",
    "captions": {
-    "long": "Passage Studies 066/069 · Two Clippings, No Glue Yet\n\nA newspaper clipping praises the opening of a boulevard. A rent notice, folded to fit a coat pocket, carries the same date.\n\nPut them side by side. Neither document has changed a word.\n\nBenjamin’s montage gives the reader work: hold the ribbon cutting and the rent increase in view at the same time.\n\nReading: Benjamin, The Arcades Project, convolute N, On the Theory of Knowledge, Theory of Progress, N1a,8.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
-    "x": "Passage Studies 066/069 · Two Clippings, No Glue Yet\n\nA newspaper clipping praises the opening of a boulevard. A rent notice, folded to fit a coat pocket, carries the same date. Put them side by side. Neither document has changed a word. Benjamin’s montage gives the reader…",
-    "bluesky": "Passage Studies 066/069 · Two Clippings, No Glue Yet\n\nA newspaper clipping praises the opening of a boulevard. A rent notice, folded to fit a coat pocket, carries the same date. Put them side by side. Neither document has changed a word. Benjamin’s montage gives the reader work: hold the ribbon…"
+    "long": "Passage Studies 066/069 · Due ritagli, ancora niente colla\n\nUn ritaglio di giornale celebra l’inaugurazione di un boulevard. Un avviso sull’affitto, piegato per stare nella tasca di un cappotto, porta la stessa data.\n\nMettili uno accanto all’altro. Nessuno dei due documenti ha cambiato una parola.\n\nIl montaggio di Benjamin dà un compito al lettore: tenere sotto gli occhi, nello stesso momento, il taglio del nastro e l’aumento dell’affitto.\n\nLettura: Benjamin, I «passages» di Parigi, fascicolo N, «Teoria della conoscenza, teoria del progresso», N1a,8.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
+    "x": "Passage Studies 066/069 · Due ritagli, ancora niente colla\n\nUn ritaglio di giornale celebra l’inaugurazione di un boulevard. Un avviso sull’affitto, piegato per stare nella tasca di un cappotto, porta la stessa data. Mettili uno accanto all’altro. Nessuno dei due documenti ha…",
+    "bluesky": "Passage Studies 066/069 · Due ritagli, ancora niente colla\n\nUn ritaglio di giornale celebra l’inaugurazione di un boulevard. Un avviso sull’affitto, piegato per stare nella tasca di un cappotto, porta la stessa data. Mettili uno accanto all’altro. Nessuno dei due documenti ha cambiato una parola.…"
    },
    "caption_lengths": {
-    "long": 579,
-    "x_weighted": 275,
-    "bluesky": 296
+    "long": 683,
+    "x_weighted": 278,
+    "bluesky": 298
    },
    "caption_trimmed": {
     "long": false,
@@ -1717,7 +1915,10 @@
   },
   {
    "n": 67,
+   "lang": "en",
+   "voice": "female",
    "title": "When the Dummy Gets Undressed",
+   "title_en": "When the Dummy Gets Undressed",
    "author": "Walter Benjamin",
    "source": "Benjamin, The Arcades Project, convolute Z, The Doll, The Automaton.",
    "film_v1": "films/067.mp4",
@@ -1742,22 +1943,25 @@
   },
   {
    "n": 68,
-   "title": "The Sign Behind the Sign",
+   "lang": "fr",
+   "voice": "male",
+   "title": "L’enseigne derrière l’enseigne",
+   "title_en": "The Sign Behind the Sign",
    "author": "Walter Benjamin",
-   "source": "Benjamin, The Arcades Project, convolute N, On the Theory of Knowledge, Theory of Progress, N2a,3.",
+   "source": "Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse N, « Théorie de la connaissance, théorie du progrès », N2a,3.",
    "film_v1": "films/068.mp4",
-   "narration_script": "Workers lift a phone shop’s sign. Underneath, pale letters offer typewriter repairs. A passerby takes a picture on her phone. For a moment, neither machine looks like the obvious endpoint of invention. Benjamin’s unfinished Arcades Project asks what the past can show a present that has stopped noticing its own odd habits.",
-   "narration_sha256": "e4224917dac2dcb3f5b90afeca641346574313af9bfd8eb973c8c96904b6e9b3",
-   "youtube_title": "The Sign Behind the Sign · Passage Studies 068",
+   "narration_script": "Des ouvriers décrochent l’enseigne d’un magasin de téléphones. Dessous, des lettres pâles proposent de réparer des machines à écrire. Une passante prend une photo avec son portable. Pendant un instant, aucune des deux machines ne ressemble à l’aboutissement évident de l’invention. Le Livre des passages de Benjamin, resté inachevé, demande ce que le passé peut montrer à un présent qui ne remarque plus ses propres bizarreries.",
+   "narration_sha256": "b28c6e3859c1b581b03b0b8412a9b57cd14b8dc4c285308ab51519c5e8f189cf",
+   "youtube_title": "L’enseigne derrière l’enseigne · Passage Studies 068",
    "captions": {
-    "long": "Passage Studies 068/069 · The Sign Behind the Sign\n\nWorkers lift a phone shop’s sign. Underneath, pale letters offer typewriter repairs. A passerby takes a picture on her phone.\n\nFor a moment, neither machine looks like the obvious endpoint of invention.\n\nBenjamin’s unfinished Arcades Project asks what the past can show a present that has stopped noticing its own odd habits.\n\nReading: Benjamin, The Arcades Project, convolute N, On the Theory of Knowledge, Theory of Progress, N2a,3.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
-    "x": "Passage Studies 068/069 · The Sign Behind the Sign\n\nWorkers lift a phone shop’s sign. Underneath, pale letters offer typewriter repairs. A passerby takes a picture on her phone. For a moment, neither machine looks like the obvious endpoint of invention. Benjamin’s unfinished…",
-    "bluesky": "Passage Studies 068/069 · The Sign Behind the Sign\n\nWorkers lift a phone shop’s sign. Underneath, pale letters offer typewriter repairs. A passerby takes a picture on her phone. For a moment, neither machine looks like the obvious endpoint of invention. Benjamin’s unfinished Arcades Project asks…"
+    "long": "Passage Studies 068/069 · L’enseigne derrière l’enseigne\n\nDes ouvriers décrochent l’enseigne d’un magasin de téléphones. Dessous, des lettres pâles proposent de réparer des machines à écrire. Une passante prend une photo avec son portable.\n\nPendant un instant, aucune des deux machines ne ressemble à l’aboutissement évident de l’invention.\n\nLe Livre des passages de Benjamin, resté inachevé, demande ce que le passé peut montrer à un présent qui ne remarque plus ses propres bizarreries.\n\nLecture: Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse N, « Théorie de la connaissance, théorie du progrès », N2a,3.\nEssai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).\n#PassageStudies #WalterBenjamin #ArcadesProject",
+    "x": "Passage Studies 068/069 · L’enseigne derrière l’enseigne\n\nDes ouvriers décrochent l’enseigne d’un magasin de téléphones. Dessous, des lettres pâles proposent de réparer des machines à écrire. Une passante prend une photo avec son portable. Pendant un instant, aucune des deux…",
+    "bluesky": "Passage Studies 068/069 · L’enseigne derrière l’enseigne\n\nDes ouvriers décrochent l’enseigne d’un magasin de téléphones. Dessous, des lettres pâles proposent de réparer des machines à écrire. Une passante prend une photo avec son portable. Pendant un instant, aucune des deux machines ne ressemble à…"
    },
    "caption_lengths": {
-    "long": 603,
+    "long": 756,
     "x_weighted": 277,
-    "bluesky": 297
+    "bluesky": 300
    },
    "caption_trimmed": {
     "long": false,
@@ -1767,22 +1971,25 @@
   },
   {
    "n": 69,
-   "title": "Four Readers at a Stuck Door",
+   "lang": "it",
+   "voice": "female",
+   "title": "Quattro lettori davanti a una porta bloccata",
+   "title_en": "Four Readers at a Stuck Door",
    "author": "Spinoza · Derrida · Artaud · Benjamin",
-   "source": "Original synthesis: Spinoza, Ethics III, prop. 2, scholium; Derrida, Signature Event Context; Artaud, The Theatre and Its Double, ch. VIII; Benjamin, The Arcades Project, convolutes A and N.",
+   "source": "Sintesi originale: Spinoza, Etica III, prop. 2, scolio; Derrida, Firma evento contesto; Artaud, Il teatro e il suo doppio, cap. VIII; Benjamin, I «passages» di Parigi, fascicoli A e N.",
    "film_v1": "films/069.mp4",
-   "narration_script": "A door sticks; two shoulders together can shift it. Spinoza asks what bodies can do together. The faded PUSH outlasts its painter: Derrida’s question. The hinge screams through the lobby; Artaud gets everyone turning. Benjamin notices a bricked-up sales window beside the frame. We came to open a door. Which entrance did we inherit?",
-   "narration_sha256": "7efe04a4eb8f4a11650cac31fefb2f922ccc24a595371c3122314ec5fdf0046d",
-   "youtube_title": "Four Readers at a Stuck Door · Passage Studies 069",
+   "narration_script": "Una porta si incastra; due spalle insieme riescono a smuoverla. Spinoza si chiede che cosa possono fare i corpi insieme. La scritta SPINGERE, sbiadita, sopravvive a chi l’ha dipinta: la domanda di Derrida. Il cardine urla in tutto l’atrio; Artaud fa voltare tutti. Benjamin nota, accanto allo stipite, uno sportello di vendita murato. Siamo venuti ad aprire una porta. Quale ingresso abbiamo ereditato?",
+   "narration_sha256": "8eb9620c4f2e5ac62a5508dc53de89b7e211aab3c926e212b8af618c82e380f9",
+   "youtube_title": "Quattro lettori davanti a una porta bloccata · Passage Studies 069",
    "captions": {
-    "long": "Passage Studies 069/069 · Four Readers at a Stuck Door\n\nA door sticks; two shoulders together can shift it. Spinoza asks what bodies can do together.\n\nThe faded PUSH outlasts its painter: Derrida’s question. The hinge screams through the lobby; Artaud gets everyone turning.\n\nBenjamin notices a bricked-up sales window beside the frame. We came to open a door. Which entrance did we inherit?\n\nReading: Original synthesis: Spinoza, Ethics III, prop. 2, scholium; Derrida, Signature Event Context; Artaud, The Theatre and Its Double, ch. VIII; Benjamin, The Arcades Project, convolutes A and N.\nOriginal AI-assisted visual essay. Narration: AI voice (ElevenLabs).\n#PassageStudies #Philosophy",
-    "x": "Passage Studies 069/069 · Four Readers at a Stuck Door\n\nA door sticks; two shoulders together can shift it. Spinoza asks what bodies can do together. The faded PUSH outlasts its painter: Derrida’s question. The hinge screams through the lobby; Artaud gets everyone turning.…",
-    "bluesky": "Passage Studies 069/069 · Four Readers at a Stuck Door\n\nA door sticks; two shoulders together can shift it. Spinoza asks what bodies can do together. The faded PUSH outlasts its painter: Derrida’s question. The hinge screams through the lobby; Artaud gets everyone turning. Benjamin notices a…"
+    "long": "Passage Studies 069/069 · Quattro lettori davanti a una porta bloccata\n\nUna porta si incastra; due spalle insieme riescono a smuoverla. Spinoza si chiede che cosa possono fare i corpi insieme.\n\nLa scritta SPINGERE, sbiadita, sopravvive a chi l’ha dipinta: la domanda di Derrida. Il cardine urla in tutto l’atrio; Artaud fa voltare tutti.\n\nBenjamin nota, accanto allo stipite, uno sportello di vendita murato. Siamo venuti ad aprire una porta. Quale ingresso abbiamo ereditato?\n\nLettura: Sintesi originale: Spinoza, Etica III, prop. 2, scolio; Derrida, Firma evento contesto; Artaud, Il teatro e il suo doppio, cap. VIII; Benjamin, I «passages» di Parigi, fascicoli A e N.\nSaggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs).\n#PassageStudies #Philosophy",
+    "x": "Passage Studies 069/069 · Quattro lettori davanti a una porta bloccata\n\nUna porta si incastra; due spalle insieme riescono a smuoverla. Spinoza si chiede che cosa possono fare i corpi insieme. La scritta SPINGERE, sbiadita, sopravvive a chi l’ha dipinta: la domanda di Derrida.…",
+    "bluesky": "Passage Studies 069/069 · Quattro lettori davanti a una porta bloccata\n\nUna porta si incastra; due spalle insieme riescono a smuoverla. Spinoza si chiede che cosa possono fare i corpi insieme. La scritta SPINGERE, sbiadita, sopravvive a chi l’ha dipinta: la domanda di Derrida. Il cardine urla in…"
    },
    "caption_lengths": {
-    "long": 689,
-    "x_weighted": 275,
-    "bluesky": 293
+    "long": 778,
+    "x_weighted": 279,
+    "bluesky": 297
    },
    "caption_trimmed": {
     "long": false,
