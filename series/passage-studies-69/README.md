@@ -71,7 +71,33 @@ Render: `scripts/passage_render_v2.py` (runs on the Air in `~/passage-render` wi
 venv and Homebrew FFmpeg). Photo screen: `scripts/passage_ocr_flag.swift` (macOS Vision OCR flags
 digit runs, `@`, and text-heavy images), then a visual review before a photo is approved.
 
-## Status (2026-12-06 09:30 ET)
+## WRITE_FORWARD: narration provider switched to ChatGPT (2026-12-06)
+
+Episode 001 was voiced with ElevenLabs (voice Yuria). ElevenLabs downloads were then blocked in Chrome
+and no API key was set, so Edgar switched the rest to ChatGPT: "just use ChatGPT ... read it out loud,
+screen record that, use it as an audio". Episodes 002–069 are ChatGPT Read Aloud takes, keeping the
+same language and gender rotation.
+
+| Language · gender | ChatGPT voice | Episodes |
+|---|---|---|
+| English · female | Juniper | 7, 13, …, 67 (001 is ElevenLabs Yuria) |
+| English · male | Breeze | 4, 10, …, 64 |
+| French · male | Rivage | 2, 8, …, 68 |
+| French · female | Aube | 5, 11, …, 65 |
+| Italian · female | Tonada | 3, 9, …, 69 |
+| Italian · male | Faro | 6, 12, …, 66 |
+
+ChatGPT has no Italian voice; the Spanish (Argentina) pair Tonada and Faro read the Italian text.
+
+How a take is made (on the Air, in a temporary chat): ChatGPT is asked to repeat the episode text
+unchanged; the reply is checked against the source text; Read Aloud plays it, and the page records the
+player's own audio stream (MediaRecorder, Opus). Every take's median pitch is checked against the
+episode's gender. `~/passage-render/voice/ingest_chatgpt.py` converts the takes to MP3 (-16 LUFS) and
+writes one `narration-production/v1` record per episode: voice, pitch check, source-script, spoken-text,
+capture and output SHA-256, and the provider switch. The captions' disclosure line names the provider
+per episode (`narration_provider`, `narration_voice` in `episodes.json`).
+
+## Status (2026-12-06 09:30 ET, superseded by the section above for narration)
 
 Kit built. Not started: the v2 render (needs the voice gender, a host with FFmpeg, Pillow and
 NumPy, the Collage album, and the ElevenLabs session) and posting (the only connected Chrome is the

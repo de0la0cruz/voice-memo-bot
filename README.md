@@ -75,3 +75,4 @@ Everything still to post on this host's records: the Rhizome originals, Passage 
 
 ## WRITE_FORWARD: Passage Studies 69 narrated release kit (2026-12-06)
 Edgar's request to post Passage Studies 69 to nine destinations with ElevenLabs narration, Collage-album animation and transcript captions: kit, spec and queue in `series/passage-studies-69/` (built by `scripts/passage_studies_kit.py`). Not yet rendered or posted; see that README's Status.
+Later the same day Edgar switched narration for 002–069 from ElevenLabs to ChatGPT Read Aloud (001 stays ElevenLabs); voices and method are in the series README.

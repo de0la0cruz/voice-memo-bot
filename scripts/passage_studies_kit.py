@@ -71,9 +71,22 @@ for l in open(os.path.join(SRC, "PUBLICATION.jsonl"), encoding="utf-8"):
 # Narration language and voice per episode (translations.json: lang=[en,fr,it][(n-1)%3], voice=[female,male][(n-1)%2])
 TR_PATH = os.path.join(OUT, "translations.json")
 TR = {t["n"]: t for t in json.load(open(TR_PATH, encoding="utf-8"))["episodes"]} if os.path.exists(TR_PATH) else {}
-DISCLOSE = {"en": "Original AI-assisted visual essay. Narration: AI voice (ElevenLabs).",
-            "fr": "Essai visuel original réalisé avec l’aide de l’IA. Voix : IA (ElevenLabs).",
-            "it": "Saggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA (ElevenLabs)."}
+DISCLOSE = {"en": "Original AI-assisted visual essay. Narration: AI voice ({p}).",
+            "fr": "Essai visuel original réalisé avec l’aide de l’IA. Voix : IA ({p}).",
+            "it": "Saggio visivo originale realizzato con l’aiuto dell’IA. Voce: IA ({p})."}
+# Narration provider per episode (2026-12-06): 001 was voiced with ElevenLabs; Edgar then switched the rest
+# to ChatGPT Read Aloud (ElevenLabs downloads were blocked in Chrome and no API key was set).
+NARRATION = {1: ("ElevenLabs", "Yuria")}
+CHATGPT_VOICES = {("fr", "male"): "Rivage", ("fr", "female"): "Aube",
+                  ("en", "female"): "Juniper", ("en", "male"): "Breeze",
+                  # ChatGPT has no Italian voice; the Spanish (Argentina) pair reads the Italian text
+                  ("it", "female"): "Tonada", ("it", "male"): "Faro"}
+
+
+def narration(n, lang, gender):
+    if n in NARRATION:
+        return NARRATION[n]
+    return ("ChatGPT", CHATGPT_VOICES.get((lang, gender)))
 
 episodes, queue = [], []
 for e in sorted(release, key=lambda r: r["n"]):
@@ -85,7 +98,9 @@ for e in sorted(release, key=lambda r: r["n"]):
     panels = tr.get("panels") or transcript(os.path.join(SRC, "subtitles", f"{n:03d}.srt"))
     body = "\n\n".join(panels)
     header = f"Passage Studies {n:03d}/069 · {title}"
-    tail_long = (f"\n\n{tr.get('reading_label', 'Reading')}: {tr.get('source', e['source'])}\n{DISCLOSE[lang]}\n{tags}")
+    provider, voice_name = narration(n, lang, voice)
+    tail_long = (f"\n\n{tr.get('reading_label', 'Reading')}: {tr.get('source', e['source'])}\n"
+                 f"{DISCLOSE[lang].format(p=provider)}\n{tags}")
     caps = {
         "long": fit(header, body, tail_long, LIMITS["long"]),
         "x": fit(header, " ".join(panels), "\n\n#PassageStudies", LIMITS["x"], x_len),
@@ -93,7 +108,7 @@ for e in sorted(release, key=lambda r: r["n"]):
     }
     yt_title = f"{title} · Passage Studies {n:03d}"
     episodes.append({
-        "n": n, "lang": lang, "voice": voice, "title": title, "title_en": e["title"], "author": e["author"], "source": tr.get("source", e["source"]),
+        "n": n, "lang": lang, "voice": voice, "narration_provider": provider, "narration_voice": voice_name, "title": title, "title_en": e["title"], "author": e["author"], "source": tr.get("source", e["source"]),
         "film_v1": f"films/{n:03d}.mp4", "narration_script": " ".join(panels),
         "narration_sha256": hashlib.sha256(" ".join(panels).encode()).hexdigest(),
         "youtube_title": yt_title[:LIMITS["youtube_title"]],
