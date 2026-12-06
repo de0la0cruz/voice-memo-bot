@@ -116,11 +116,13 @@ for e in sorted(release, key=lambda r: r["n"]):
         "caption_lengths": {"long": len(caps["long"]), "x_weighted": x_len(caps["x"]), "bluesky": len(caps["bluesky"])},
         "caption_trimmed": {k: v.endswith("…") for k, v in caps.items()},
     })
+    film_v2 = os.path.exists(os.path.join(SRC, "films-v2", f"{n:03d}.mp4"))
+    episodes[-1]["film_v2"] = f"films-v2/{n:03d}.mp4" if film_v2 else None
     for did, label, kind, field in DESTS:
         url = published.get((n, did))
         queue.append({
             "n": n, "dest": did, "caption": field,
-            "status": "posted_v1_music_only" if url else "needs_render_v2",
+            "status": "posted_v1_music_only" if url else ("ready" if film_v2 else "needs_render_v2"),
             "url": url, "note": "posted before the narrated v2; do not repost" if url else "",
         })
 
