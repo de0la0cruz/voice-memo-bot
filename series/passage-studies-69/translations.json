@@ -1,0 +1,903 @@
+{
+  "schema": "voice-memo-bot.passage-studies-69.translations/v1",
+  "rule": "lang=[en,fr,it][(n-1)%3]; voice=[female,male][(n-1)%2]",
+  "episodes": [
+    {
+      "n": 1,
+      "lang": "en",
+      "voice": "female",
+      "title": "Who Ordered the Rain?",
+      "panels": [
+        "Rain fills the barrel just as the beans begin to wilt. From the garden, the timing looks almost personal.",
+        "Walk downhill. The same shower is running straight through somebody's picnic.",
+        "Both stories tell us what the water means to somebody. Neither tells us what made it rain."
+      ],
+      "reading_label": "Reading",
+      "source": "Ethics, Part I, Appendix."
+    },
+    {
+      "n": 2,
+      "lang": "fr",
+      "voice": "male",
+      "title": "L’autre côté du froid",
+      "panels": [
+        "Après avoir pétri une pâte tiède, je touche le plan de travail en inox et je retire ma main. Mon frère, lui, remarque à peine le froid.",
+        "On touche le même plan de travail. On n’a pas apporté les mêmes mains.",
+        "Une sensation raconte une histoire sur ce que je touche, mais aussi sur le corps qui touche."
+      ],
+      "reading_label": "Lecture",
+      "source": "Éthique, partie II, proposition 16 et ses corollaires."
+    },
+    {
+      "n": 3,
+      "lang": "it",
+      "voice": "female",
+      "title": "Una scala nella buccia",
+      "panels": [
+        "Rompo la buccia di un mandarino e vedo, nitidissima, una scala demolita anni fa.",
+        "Mi sedevo a metà rampa, a mangiare quegli spicchi dopo la scuola.",
+        "L’odore non ha mai contenuto una scala. Il mio corpo ha imparato le due cose insieme e fa ancora la vecchia strada."
+      ],
+      "reading_label": "Lettura",
+      "source": "Etica, parte II, proposizione 18 e scolio."
+    },
+    {
+      "n": 4,
+      "lang": "en",
+      "voice": "male",
+      "title": "The Spoon Is Still Bent",
+      "panels": [
+        "I know the spoon is straight. I can take it out of the glass and run my finger along it.",
+        "Put it back in the water: there's the bend again.",
+        "Understanding an appearance doesn't have to make it disappear. The mistake would be taking that bend for damage to the spoon."
+      ],
+      "reading_label": "Reading",
+      "source": "Ethics, Part II, proposition 35, scholium; Part IV, proposition 1, scholium."
+    },
+    {
+      "n": 5,
+      "lang": "fr",
+      "voice": "female",
+      "title": "Quelle roue est rentrée ?",
+      "panels": [
+        "Pendant plusieurs hivers, la mécanicienne remplace mes rayons un par un. Au fur et à mesure, elle recentre la roue.",
+        "Elle me ramène toujours chez moi sous la pluie.",
+        "Ce qui persiste n’est pas forcément une boîte de pièces d’origine. Ça peut être la manière singulière dont des pièces qui changent tiennent et bougent ensemble."
+      ],
+      "reading_label": "Lecture",
+      "source": "Éthique, partie II, « petite physique » après la proposition 13, définition de l’individu et lemme 4."
+    },
+    {
+      "n": 6,
+      "lang": "it",
+      "voice": "male",
+      "title": "Un fagiolo non ha un progetto",
+      "panels": [
+        "Un fagiolo germoglia nella piega di una spugnetta umida. La radice si arriccia in basso; lo stelo trova la via verso l’alto.",
+        "Nessuno ha bisogno di immaginarci dentro un minuscolo giardiniere che fa progetti.",
+        "Spinoza chiama «sforzo» questa tensione a continuare a essere ciò che si è. Viene prima di qualsiasi desiderio consapevole di sopravvivere."
+      ],
+      "reading_label": "Lettura",
+      "source": "Etica, parte III, proposizioni 6–9."
+    },
+    {
+      "n": 7,
+      "lang": "en",
+      "voice": "female",
+      "title": "The Last Apricot",
+      "panels": [
+        "All afternoon one apricot sits in the bowl. I come in from a long ride and suddenly it's the best thing in the house.",
+        "The fruit hasn't changed in the last minute. My appetite has.",
+        "Perhaps I didn't reach for it because I judged it good. Perhaps my reaching helps explain that judgment."
+      ],
+      "reading_label": "Reading",
+      "source": "Ethics, Part III, proposition 9, scholium."
+    },
+    {
+      "n": 8,
+      "lang": "fr",
+      "voice": "male",
+      "title": "Un accord à ma portée",
+      "panels": [
+        "Depuis des semaines, mon petit doigt dérape sur la dernière note. Ce soir, il tombe juste, et la pièce semble s’élargir.",
+        "L’accord sonne à merveille. Mieux encore : je peux enchaîner avec un autre accord que je ne savais pas jouer hier.",
+        "Pour Spinoza, la joie est un changement de capacité. Écoutez ce qui devient possible après la note."
+      ],
+      "reading_label": "Lecture",
+      "source": "Éthique, partie III, proposition 11, scolie ; Définitions des affects, II."
+    },
+    {
+      "n": 9,
+      "lang": "it",
+      "voice": "female",
+      "title": "Le smorfie in quarta fila",
+      "panels": [
+        "Un pattinatore inciampa con la punta e cade seduto di botto. Quattro persone accanto a me inspirano di colpo, tutte insieme.",
+        "Le ginocchia stanno bene. Eppure, per un attimo, facciamo tutti una smorfia.",
+        "Immaginare qualcuno simile a noi che soffre può suscitare in noi un sentimento affine, prima ancora di avere il tempo di decidere quanto siamo compassionevoli."
+      ],
+      "reading_label": "Lettura",
+      "source": "Etica, parte III, proposizione 27."
+    },
+    {
+      "n": 10,
+      "lang": "en",
+      "voice": "male",
+      "title": "Two Feelings, One Suitcase",
+      "panels": [
+        "My daughter's suitcase stands by the door. Every time I look at it, I'm glad she got the job.",
+        "I look again and feel the house emptying out.",
+        "Nothing requires one of those feelings to be fake. A single object can bring to mind different things and pull us both ways at once."
+      ],
+      "reading_label": "Reading",
+      "source": "Ethics, Part III, proposition 17 and scholium."
+    },
+    {
+      "n": 11,
+      "lang": "fr",
+      "voice": "female",
+      "title": "L’enveloppe encore fermée",
+      "panels": [
+        "La réponse à ma candidature arrive dans une enveloppe crème. Le temps d’un étage, je fais déjà la fête ; à l’étage suivant, j’ai perdu.",
+        "Le contenu reste exactement le même qu’en bas.",
+        "Spinoza associe l’espoir à la crainte parce que tous deux vivent de l’incertitude. Ouvrez l’enveloppe : leur travail à eux s’arrête là, quel que soit le sentiment qui suit."
+      ],
+      "reading_label": "Lecture",
+      "source": "Éthique, partie III, Définitions des affects, XII–XIII et explication."
+    },
+    {
+      "n": 12,
+      "lang": "it",
+      "voice": "male",
+      "title": "La carota biforcuta",
+      "panels": [
+        "La carota ha due gambe. Non entra nell’affettaverdure, quindi mio zio la butta intera nella pentola della minestra.",
+        "Ha sbagliato la natura, o l’affettaverdure aveva già in mente una certa idea di carota?",
+        "Dire che una cosa è imperfetta spesso rivela il modello con cui la stiamo confrontando."
+      ],
+      "reading_label": "Lettura",
+      "source": "Etica, parte IV, prefazione."
+    },
+    {
+      "n": 13,
+      "lang": "en",
+      "voice": "female",
+      "title": "The Reply Left Unsent",
+      "panels": [
+        "The reply is typed. I know it'll make things worse, and my thumb is still heading for send.",
+        "Then comes a voice message with my friend's old, ridiculous laugh. I put the phone down.",
+        "The argument in my head was right. What actually loosened my anger was a stronger feeling pulling another way."
+      ],
+      "reading_label": "Reading",
+      "source": "Ethics, Part IV, propositions 7 and 14."
+    },
+    {
+      "n": 14,
+      "lang": "fr",
+      "voice": "male",
+      "title": "Assez de preuves pour tout le monde",
+      "panels": [
+        "À notre table, il reste une dernière prune et un casse-tête qu’aucun de nous deux n’a résolu. La prune, c’est pour ma sœur.",
+        "Puis elle me montre pourquoi le casse-tête fonctionne. Elle n’a pas perdu la réponse en me la donnant.",
+        "Comprendre, c’est un drôle de bien à désirer : si quelqu’un d’autre l’a, il ne vous en reste pas forcément moins."
+      ],
+      "reading_label": "Lecture",
+      "source": "Éthique, partie IV, propositions 36–37."
+    },
+    {
+      "n": 15,
+      "lang": "it",
+      "voice": "female",
+      "title": "Ricambiare con una scala",
+      "panels": [
+        "È da un mese che io e il mio vicino ci scambiamo lamentele attraverso la recinzione. Poi gli si rompe la grondaia.",
+        "Gli passo la scala dall’altra parte. Non abbiamo risolto la questione, ma per dieci minuti le nostre mani lavorano alla stessa riparazione.",
+        "Ricambiare l’ostilità ne mantiene il ritmo. Un gesto di generosità le dà la possibilità di fermarsi."
+      ],
+      "reading_label": "Lettura",
+      "source": "Etica, parte III, proposizione 43; parte IV, proposizione 46."
+    },
+    {
+      "n": 16,
+      "lang": "en",
+      "voice": "male",
+      "title": "Practice Before the Spill",
+      "panels": [
+        "At closing time I picture tomorrow's rush: the tipped tray, the sting of embarrassment, the first person I might blame.",
+        "I rehearse asking for a cloth instead. Tonight there's no spill and no one waiting.",
+        "For Spinoza, the quiet interval matters. A response we practice there may be easier to find inside the noise."
+      ],
+      "reading_label": "Reading",
+      "source": "Ethics, Part V, proposition 10, scholium."
+    },
+    {
+      "n": 17,
+      "lang": "fr",
+      "voice": "female",
+      "title": "Un couvert pour dimanche",
+      "panels": [
+        "En réparant la table, ma tante rabote une bosse le long du bord. Je lui demande combien de temps elle pense que ça va tenir.",
+        "Elle passe la paume dessus et me dit où les enfants vont s’asseoir dimanche.",
+        "Spinoza situe la liberté dans une attention tournée vers la vie. Sur ce bord, il y a maintenant de la place pour trois coudes."
+      ],
+      "reading_label": "Lecture",
+      "source": "Éthique, partie IV, proposition 67."
+    },
+    {
+      "n": 18,
+      "lang": "it",
+      "voice": "male",
+      "title": "Il mio nome ha un sosia",
+      "panels": [
+        "Firmo per un pacco su uno schermo bitorzoluto. I riccioli vengono storti, ma riconosco la mia grafia.",
+        "Una firma che non ripetesse mai nessun tratto sarebbe una pessima firma.",
+        "Ed ecco l’inghippo: la somiglianza che permette a qualcuno di riconoscere il mio segno è anche ciò che dà a qualcun altro la possibilità di imitarlo."
+      ],
+      "reading_label": "Lettura",
+      "source": "Firma evento contesto, sezione sulle firme."
+    },
+    {
+      "n": 19,
+      "lang": "en",
+      "voice": "female",
+      "title": "Instructions After Moving Day",
+      "panels": [
+        "Behind the boiler, a card tells me which tap sticks. The previous tenant wrote it before I rented the place.",
+        "My hand finds the right tap. We need never meet.",
+        "Writing isn't just a conversation postponed until the writer comes back. It can work for a reader the writer never knew would exist."
+      ],
+      "reading_label": "Reading",
+      "source": "Signature Event Context, section on writing and telecommunication."
+    },
+    {
+      "n": 20,
+      "lang": "fr",
+      "voice": "male",
+      "title": "Une pancarte change de métier",
+      "panels": [
+        "La laverie ferme, et quelqu’un apporte sa pancarte « De retour dans dix minutes » à l’hommage rendu au patron.",
+        "Les gens reconnaissent les lettres familières et rient. Puis l’un d’eux se met à pleurer.",
+        "La pancarte peut faire ce nouveau travail parce qu’elle peut voyager intacte. Répéter exactement les mêmes mots ne garantit pas de répéter le même acte."
+      ],
+      "reading_label": "Lecture",
+      "source": "Signature événement contexte, discussion sur la citation et le contexte."
+    },
+    {
+      "n": 21,
+      "lang": "it",
+      "voice": "female",
+      "title": "Ieri, alle prove",
+      "panels": [
+        "Ieri la coppia ha provato le promesse di matrimonio. Stamattina le stesse bocche fanno gli stessi suoni e tutti si alzano ad applaudire.",
+        "Sapere una formula a memoria non rende falsa una promessa. In parte, è proprio così che la promessa si riconosce.",
+        "Niente, in quelle sillabe prese da sole, indica quale mattina stiamo ascoltando."
+      ],
+      "reading_label": "Lettura",
+      "source": "Firma evento contesto, discussione su Austin e gli enunciati performativi."
+    },
+    {
+      "n": 22,
+      "lang": "en",
+      "voice": "male",
+      "title": "The Letter the Ear Misses",
+      "panels": [
+        "On the chalkboard, the French words différence and différance have different vowels in the middle. Spoken aloud, they sound the same.",
+        "You could hear the entire lecture and still need someone to spell the distinction.",
+        "Derrida puts philosophy in that awkward spot deliberately: sometimes the voice needs a hand from writing."
+      ],
+      "reading_label": "Reading",
+      "source": "Différance, opening discussion of the letter a."
+    },
+    {
+      "n": 23,
+      "lang": "fr",
+      "voice": "female",
+      "title": "Bleu, jusqu’à l’échantillon suivant",
+      "panels": [
+        "Au magasin de peinture, un échantillon paraît bleu à côté du vert. Mettez-le à côté du bleu marine : d’un coup, il paraît vert.",
+        "L’échantillon n’a pas changé. Les différences qui me permettent de le situer, si.",
+        "Les mots aussi prennent leurs repères sur d’autres mots, y compris ceux qu’on n’a pas prononcés. Aucun petit échantillon ne contient son sens à lui tout seul."
+      ],
+      "reading_label": "Lecture",
+      "source": "La différance, discussion sur les différences et la trace."
+    },
+    {
+      "n": 24,
+      "lang": "it",
+      "voice": "male",
+      "title": "Una videocamera che fa il verbale",
+      "panels": [
+        "Per l’archivio di famiglia, un cugino trascrive i discorsi. Un altro piazza una videocamera accanto alla torta.",
+        "Il quaderno si perde un sopracciglio alzato. Alla vista della videocamera, l’oratore si aggiusta il colletto.",
+        "Scegliere come conservare un evento cambia più di ciò che sopravvive. A volte cambia già quello che succede."
+      ],
+      "reading_label": "Lettura",
+      "source": "Mal d’archivio. Un’impressione freudiana, Esergo."
+    },
+    {
+      "n": 25,
+      "lang": "en",
+      "voice": "female",
+      "title": "The Cabinet Has Office Hours",
+      "panels": [
+        "The factory papers survive in a cabinet upstairs. The only key is at a desk that closes before the night shift ends.",
+        "Every page can be intact and the workers' access can still be missing.",
+        "To ask who controls an archive, ask who can open it, add to it, and argue over what it means."
+      ],
+      "reading_label": "Reading",
+      "source": "Archive Fever: A Freudian Impression, opening discussion of archons and access."
+    },
+    {
+      "n": 26,
+      "lang": "fr",
+      "voice": "male",
+      "title": "Un nom avant une serviette",
+      "panels": [
+        "Une silhouette trempée entre dans le hall. Le réceptionniste attrape le registre ; l’agent d’entretien, une serviette.",
+        "Le registre aide une maison à prendre soin de ses hôtes. Mais la serviette répond à un besoin avant même que la visiteuse ait dit qui elle est.",
+        "Derrida demande ce que perd un accueil quand le nom doit toujours passer en premier."
+      ],
+      "reading_label": "Lecture",
+      "source": "De l’hospitalité, premier séminaire, sur le nom de l’étranger et l’hospitalité inconditionnelle."
+    },
+    {
+      "n": 27,
+      "lang": "it",
+      "voice": "female",
+      "title": "A chi spetta un pensile?",
+      "panels": [
+        "Dico a un’ospite di fare come se fosse a casa sua. La mattina dopo le tazze sono in un altro pensile. Le rimetto a posto.",
+        "Il mio invito voleva dire qualcosa, ma anche quel minuscolo gesto da padrona di casa.",
+        "Posso offrire casa mia senza restare quella che decide, perfino su una tazza, cosa vuol dire sentirsi a casa?"
+      ],
+      "reading_label": "Lettura",
+      "source": "Sull’ospitalità, seminari sulla padronanza della casa e sulle leggi dell’ospitalità."
+    },
+    {
+      "n": 28,
+      "lang": "en",
+      "voice": "male",
+      "title": "The Welcome Button",
+      "panels": [
+        "The reception kiosk can summon an interpreter. To reach that choice, a visitor must first read two screens in a language she doesn't know.",
+        "A translation exists, just on the wrong side of the barrier.",
+        "Asking a stranger to speak like the host before asking for welcome already places a condition on the welcome."
+      ],
+      "reading_label": "Reading",
+      "source": "Of Hospitality, first seminar, on the foreigner and the language of the host."
+    },
+    {
+      "n": 29,
+      "lang": "fr",
+      "voice": "female",
+      "title": "Anonyme, sauf pour moi",
+      "panels": [
+        "Je glisse un bon pour les courses dans la boîte aux lettres d’un voisin, sans signer. Personne n’a besoin de me remercier.",
+        "En rentrant, je me surprends à admirer le genre de personne qui ferait ça.",
+        "Un retour peut être assez petit pour tenir à l’intérieur de la personne qui donne. Du coup, un don sans aucun retour devient étonnamment difficile à cerner."
+      ],
+      "reading_label": "Lecture",
+      "source": "Donner le temps. 1. La fausse monnaie, chapitre 1."
+    },
+    {
+      "n": 30,
+      "lang": "it",
+      "voice": "male",
+      "title": "Un minuto dopo la chiusura",
+      "panels": [
+        "Lo sportello dei contributi chiude alle cinque. Alle cinque e cinque, un corriere porta la domanda che non passava dalla buca delle lettere.",
+        "Ignora la scadenza, e chi ha fatto domanda prima ha di che lamentarsi. Applicala alla cieca, e la forma di una fessura decide il caso di qualcuno.",
+        "L’equità ha bisogno di una regola. E anche di qualcuno che si assuma la responsabilità di leggerla, qui."
+      ],
+      "reading_label": "Lettura",
+      "source": "Forza di legge. Il «fondamento mistico dell’autorità», prima aporia."
+    },
+    {
+      "n": 31,
+      "lang": "en",
+      "voice": "female",
+      "title": "The Bus That Cannot Wait",
+      "panels": [
+        "One seat is left on the last bus. The dispatcher asks each waiting passenger where they're going and who is expecting them.",
+        "There's always another question worth asking. The driver has to leave.",
+        "A responsible decision needs knowledge, but delay is a decision too. No completed file will take that burden off the dispatcher's hands."
+      ],
+      "reading_label": "Reading",
+      "source": "Force of Law: The Mystical Foundation of Authority, third aporia."
+    },
+    {
+      "n": 32,
+      "lang": "fr",
+      "voice": "male",
+      "title": "La recette dans la marge",
+      "panels": [
+        "Le livre de cuisine qualifie la note manuscrite de supplément facultatif. Sans elle, personne ne sait ce que Mamie entendait par « un verre de farine ».",
+        "La note comble un manque dans une recette soi-disant complète. Désormais, elle fait une partie du travail de la recette.",
+        "Regardez ce qu’un supplément doit suppléer avant de décider qu’il était simplement en plus."
+      ],
+      "reading_label": "Lecture",
+      "source": "De la grammatologie, deuxième partie, chapitre 2, « Ce dangereux supplément… »."
+    },
+    {
+      "n": 33,
+      "lang": "it",
+      "voice": "female",
+      "title": "Una parola, due biglietti",
+      "panels": [
+        "Una traduttrice trova la parola inglese «fare» su due biglietti. Su uno indica il prezzo del viaggio. Su un biglietto per una cena indica il cibo.",
+        "Quale significato è l’originale che avrebbe dovuto traghettare?",
+        "A volte la traduzione porta alla luce una scelta che i lettori della lingua di partenza facevano da sempre."
+      ],
+      "reading_label": "Lettura",
+      "source": "Lettera a un amico giapponese, sulla traduzione e sull’assenza di un unico significato originario di «decostruzione»."
+    },
+    {
+      "n": 34,
+      "lang": "en",
+      "voice": "male",
+      "title": "The Lecture Needs Its Notes",
+      "panels": [
+        "The speaker calls the handout a poor substitute for hearing her in person. Halfway through she points to its diagram.",
+        "A listener in the back finally understands the point. The speaker looks down at it too.",
+        "Turning the ranking upside down would miss the surprise: the supposedly independent original needed its substitute."
+      ],
+      "reading_label": "Reading",
+      "source": "Signature Event Context, concluding remarks on overturning and displacing oppositions."
+    },
+    {
+      "n": 35,
+      "lang": "fr",
+      "voice": "female",
+      "title": "Une chaise face au mur",
+      "panels": [
+        "Une chaise fait face au mur. Une actrice entre avec une deuxième chaise et s’assied face à la première.",
+        "Elle pourrait expliquer que quelqu’un lui manque. À la place, elle attend que la chaise vide se retourne.",
+        "Artaud demande ce qu’une scène peut dire qu’un texte ne peut pas dire à sa place."
+      ],
+      "reading_label": "Lecture",
+      "source": "Artaud, Le Théâtre et son double, chap. II, sur la mise en scène et la métaphysique."
+    },
+    {
+      "n": 36,
+      "lang": "it",
+      "voice": "male",
+      "title": "In ritardo di un battito",
+      "panels": [
+        "Un metronomo ticchetta mentre un interprete impila dei piattini. Ogni piattino si posa esattamente sul battito.",
+        "Poi uno arriva in ritardo. Non si rompe niente, ma tre file di spalle salgono verso le orecchie.",
+        "La crudeltà teatrale di Artaud può essere così: una richiesta rigorosissima di attenzione, senza una goccia di sangue."
+      ],
+      "reading_label": "Lettura",
+      "source": "Artaud, Il teatro e il suo doppio, cap. IX, prima lettera sulla crudeltà."
+    },
+    {
+      "n": 37,
+      "lang": "en",
+      "voice": "female",
+      "title": "The Drum Behind You",
+      "panels": [
+        "The drummer plays the first beat onstage. The second comes from behind your left shoulder.",
+        "When the third arrives overhead, you have already stopped facing front. Look around: so has everybody else.",
+        "Artaud wanted the spectator inside the action. A swiveling neck makes a decent start."
+      ],
+      "reading_label": "Reading",
+      "source": "Artaud, The Theatre and Its Double, ch. VIII, first manifesto, on the performance space."
+    },
+    {
+      "n": 38,
+      "lang": "fr",
+      "voice": "male",
+      "title": "Une plume mesure le chagrin",
+      "panels": [
+        "Une interprète tient une plume sous son nez. Le temps d’un souffle, la plume bouge à peine ; au suivant, elle tremble.",
+        "Elle ne nous a pas dit qui est mort. On sent déjà combien parler lui demande d’effort.",
+        "Pour Artaud, le souffle offre à l’acteur un accès physique au sentiment."
+      ],
+      "reading_label": "Lecture",
+      "source": "Artaud, Le Théâtre et son double, chap. XII, sur l’athlétisme affectif."
+    },
+    {
+      "n": 39,
+      "lang": "it",
+      "voice": "female",
+      "title": "La parola «per favore»",
+      "panels": [
+        "All’ingresso degli artisti, una donna dice «per favore» dentro un imbuto di carta. Esce così tagliente da sembrare un ordine.",
+        "Gira l’imbuto al contrario. Ora «per favore» arriva a stento alla prima fila.",
+        "Artaud sente nella parola più di quanto un dizionario possa trattenere: stavolta la differenza è chi obbedisce."
+      ],
+      "reading_label": "Lettura",
+      "source": "Artaud, Il teatro e il suo doppio, cap. VIII, primo manifesto, sull’articolazione e l’intonazione."
+    },
+    {
+      "n": 40,
+      "lang": "en",
+      "voice": "male",
+      "title": "The Blue Supper",
+      "panels": [
+        "Dinner is laid for six. As the guests reach for their bread, a blue lamp turns the feast the color of a bruise.",
+        "Nobody touches the food. We saw the welcome go cold, though the host never withdrew it.",
+        "In Artaud’s theatre, light can perform a verb."
+      ],
+      "reading_label": "Reading",
+      "source": "Artaud, The Theatre and Its Double, ch. VIII, first manifesto, on lighting."
+    },
+    {
+      "n": 41,
+      "lang": "fr",
+      "voice": "female",
+      "title": "Couronne de papier, manches mouillées",
+      "panels": [
+        "L’acteur porte une couronne de papier pour annoncer une inondation. Dans l’allée, une ouvreuse essore lentement une manche.",
+        "Vous oubliez le discours royal. Ce qui se passe entre les fauteuils compte soudain plus que les nouvelles venues de la scène.",
+        "Chez Artaud, l’analogie de la peste demande ce qu’une crise révèle de l’ordre auquel on obéit."
+      ],
+      "reading_label": "Lecture",
+      "source": "Artaud, Le Théâtre et son double, chap. I, sur le théâtre et la peste."
+    },
+    {
+      "n": 42,
+      "lang": "it",
+      "voice": "male",
+      "title": "Un oceano in un catino",
+      "panels": [
+        "Un attore fa dondolare un catino. Un altro passa un pollice bagnato lungo il bordo. Un’intera sala sembra beccheggiare.",
+        "Nessuno crede che il catino sia un oceano. Ma la prova non è questa: guarda i piedi che fanno forza sul pavimento.",
+        "Il teatro alchemico di Artaud punta a una trasformazione, non a una somiglianza."
+      ],
+      "reading_label": "Lettura",
+      "source": "Artaud, Il teatro e il suo doppio, cap. III, sul teatro alchemico."
+    },
+    {
+      "n": 43,
+      "lang": "en",
+      "voice": "female",
+      "title": "The Borrowed Balcony",
+      "panels": [
+        "A company inherits a painted balcony and a love scene famous enough to finish in your sleep.",
+        "Tonight the lovers stand on opposite sides of a bus shelter. A bus pulls up before the answer comes.",
+        "Artaud’s quarrel with masterpieces starts where reverence keeps an old danger from being felt again."
+      ],
+      "reading_label": "Reading",
+      "source": "Artaud, The Theatre and Its Double, ch. VI, on ending the cult of masterpieces."
+    },
+    {
+      "n": 44,
+      "lang": "fr",
+      "voice": "male",
+      "title": "Le gant est trop grand",
+      "panels": [
+        "Un énorme gant blanc est suspendu au-dessus de deux acteurs qui signent un contrat. Chaque fois qu’un stylo bouge, un doigt se plie.",
+        "Le gant ne touche jamais aucun des deux signataires. À la dernière signature, il a presque fermé le poing.",
+        "Artaud confie une mission aux objets démesurés de la scène : rendre une force visible avant que quiconque ne la nomme."
+      ],
+      "reading_label": "Lecture",
+      "source": "Artaud, Le Théâtre et son double, chap. VIII, Premier manifeste, sur les objets et leurs proportions."
+    },
+    {
+      "n": 45,
+      "lang": "it",
+      "voice": "female",
+      "title": "Un orlo dà ordini",
+      "panels": [
+        "Una gonna di seta rigida riempie il vano della porta. Per passare, l’attrice si gira di lato; gli invitati in attesa devono fare un passo indietro.",
+        "Stasera una regina non ha bisogno di una battuta che annunci il suo rango. Il taglio dell’abito ha già riorganizzato la corte.",
+        "Per Artaud, il costume può organizzare lo spazio con la stessa decisione del dialogo."
+      ],
+      "reading_label": "Lettura",
+      "source": "Artaud, Il teatro e il suo doppio, cap. VIII, primo manifesto, sul costume e il linguaggio scenico."
+    },
+    {
+      "n": 46,
+      "lang": "en",
+      "voice": "male",
+      "title": "The Table Refuses Dinner",
+      "panels": [
+        "Two diners set a trestle table upright and stand on opposite sides. One passes the salt beneath it.",
+        "Here is a family wall with supper still attached. Lower the table and the same gesture becomes ordinary courtesy.",
+        "On Artaud’s stage, changing an angle can change the grammar of an act."
+      ],
+      "reading_label": "Reading",
+      "source": "Artaud, The Theatre and Its Double, ch. II, on spatial language."
+    },
+    {
+      "n": 47,
+      "lang": "fr",
+      "voice": "female",
+      "title": "Une ombre au rendez-vous",
+      "panels": [
+        "Un employé tamponne le dernier formulaire et s’en va. Sur le mur du fond, l’ombre d’une main continue de tamponner.",
+        "On sait que l’employé est rentré chez lui. On sait aussi, d’un coup, ce que ça voudrait dire que le bureau ne le quitte jamais.",
+        "Le double théâtral d’Artaud n’a pas à se comporter comme un reflet fidèle."
+      ],
+      "reading_label": "Lecture",
+      "source": "Artaud, Le Théâtre et son double, chap. III, sur le double et la réalité quotidienne."
+    },
+    {
+      "n": 48,
+      "lang": "it",
+      "voice": "male",
+      "title": "Un cucchiaio impara a parlare",
+      "panels": [
+        "Durante un addio, un cucchiaio rotola lungo il bordo di un piatto. Continua a girare anche dopo che entrambe le bocche si sono chiuse.",
+        "All’inizio il suono sembra maleducato. Mentre rallenta, tutti aspettano il piccolo clic che permetterà loro di andarsene.",
+        "Artaud fa spazio a strumenti che nessuna orchestra si prenderebbe la briga di accordare."
+      ],
+      "reading_label": "Lettura",
+      "source": "Artaud, Il teatro e il suo doppio, cap. VIII, primo manifesto, sugli strumenti e il suono."
+    },
+    {
+      "n": 49,
+      "lang": "en",
+      "voice": "female",
+      "title": "Chalk Where the Door Should Be",
+      "panels": [
+        "A chalk rectangle marks a door on the floor. One actor steps across it. Another knocks on empty air.",
+        "When nobody answers, the first actor steps back inside the outline. Now it looks remarkably like a cell.",
+        "For Artaud, a physical sign need not keep the meaning it had at its entrance."
+      ],
+      "reading_label": "Reading",
+      "source": "Artaud, The Theatre and Its Double, ch. II, on signs and staging."
+    },
+    {
+      "n": 50,
+      "lang": "fr",
+      "voice": "male",
+      "title": "Trois façons de porter l’eau",
+      "panels": [
+        "La note de répétition dit « peur ». Trois actrices portent un pichet plein : l’une bloque ses coudes, une autre fait de tout petits pas, la dernière garde le sourire.",
+        "Seul le sourire imperturbable renverse de l’eau. On devine quel choix a demandé le plus d’effort.",
+        "Artaud traite le sentiment comme quelque chose que l’acteur peut travailler avec ses muscles."
+      ],
+      "reading_label": "Lecture",
+      "source": "Artaud, Le Théâtre et son double, chap. XII, sur l’athlétisme affectif."
+    },
+    {
+      "n": 51,
+      "lang": "it",
+      "voice": "female",
+      "title": "L’applauso ha un rivale",
+      "panels": [
+        "A fine spettacolo, una scopa comincia a spazzare sotto gli applausi. Gli attori si inchinano; la scopa non si ferma.",
+        "Presto si sente una vite caduta strisciare sulle assi del palco. Qualcuno deve raccoglierla prima di domani.",
+        "La pretesa di Artaud che la cultura tocchi la vita suona diversa se ascolti oltre l’inchino."
+      ],
+      "reading_label": "Lettura",
+      "source": "Artaud, Il teatro e il suo doppio, prefazione, sul teatro, la cultura e la vita."
+    },
+    {
+      "n": 52,
+      "lang": "en",
+      "voice": "male",
+      "title": "The Dry Side of the Window",
+      "panels": [
+        "An umbrella snaps shut under a glass roof. Someone who only meant to dodge the rain stops to price a pair of boots.",
+        "In Benjamin’s Paris arcade, shelter and shopping share an address.",
+        "The roof has done its work before a salesperson speaks. It has turned a change in weather into time to browse."
+      ],
+      "reading_label": "Reading",
+      "source": "Benjamin, The Arcades Project, 1939 exposé, section A, on Fourier and the arcades."
+    },
+    {
+      "n": 53,
+      "lang": "fr",
+      "voice": "female",
+      "title": "La vieille boucle de la saison prochaine",
+      "panels": [
+        "Une commerçante astique une boucle en laiton, comme celles que portait sa grand-mère. En vitrine, la boucle devient la ligne du printemps prochain.",
+        "Benjamin a remarqué comment la mode pille le passé pour donner un frisson au présent.",
+        "La boucle supporte magnifiquement le voyage. Ce qu’on laisse en route, c’est la gêne de l’avoir portée l’an dernier."
+      ],
+      "reading_label": "Lecture",
+      "source": "Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse B, « La mode »."
+    },
+    {
+      "n": 54,
+      "lang": "it",
+      "voice": "male",
+      "title": "La colonna ha una cucitura",
+      "panels": [
+        "Dalla strada, la colonna sembra degna di un tempio greco. Da una scala si vedono i bulloni.",
+        "Benjamin notava che le nuove costruzioni in ferro si presentavano vestite con gli abiti di edifici più antichi.",
+        "Un debutto curioso: il materiale abbastanza forte da reggere un mondo nuovo deve ancora vestirsi per quello vecchio."
+      ],
+      "reading_label": "Lettura",
+      "source": "Benjamin, I «passages» di Parigi, exposé del 1939, sezione A; fascicolo F, «Costruzioni in ferro»."
+    },
+    {
+      "n": 55,
+      "lang": "en",
+      "voice": "female",
+      "title": "No Wind for the Fan",
+      "panels": [
+        "A collector buys a folding fan whose hinge no longer opens. She slips it between two other fans from the same printer.",
+        "At last the broken one fits perfectly somewhere.",
+        "Benjamin sees the collector release objects from having to be useful. A new obligation takes over: every piece must find its place."
+      ],
+      "reading_label": "Reading",
+      "source": "Benjamin, The Arcades Project, convolute H, The Collector; 1939 exposé, section C."
+    },
+    {
+      "n": 56,
+      "lang": "fr",
+      "voice": "male",
+      "title": "Le velours se souvient de la boussole",
+      "panels": [
+        "Ouvrez l’étui vide de la boussole. Un creux rond attend dans le velours, avec un plus petit pour le fermoir en laiton.",
+        "Benjamin cherche les traces des vies privées dans leurs intérieurs capitonnés.",
+        "Ici, l’instrument a disparu, et personne n’a noté le nom du propriétaire. Un petit mobilier pour l’objet absent leur survit à tous les deux."
+      ],
+      "reading_label": "Lecture",
+      "source": "Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse I, « L’intérieur, la trace » ; exposé de 1939, section C."
+    },
+    {
+      "n": 57,
+      "lang": "it",
+      "voice": "female",
+      "title": "Una tazza da tè vince il premio",
+      "panels": [
+        "Sotto il lucernario di un padiglione, una tazza da tè premiata gira lentamente sul suo supporto. Lo sgabello del vasaio non va in tournée con lei.",
+        "In un’esposizione universale, Benjamin vede le merci conquistarsi qualcosa di simile a una cerimonia pubblica.",
+        "Il visitatore può ammirare la tazza da ogni angolazione, tranne quella da cui è stata fatta."
+      ],
+      "reading_label": "Lettura",
+      "source": "Benjamin, I «passages» di Parigi, exposé del 1939, sezione B, su Grandville e le esposizioni universali; fascicolo G."
+    },
+    {
+      "n": 58,
+      "lang": "en",
+      "voice": "male",
+      "title": "Twelve Hats, One Shelf",
+      "panels": [
+        "A narrow hat shop has mirrors at both ends. Stand in the right spot and a single green hat becomes a procession.",
+        "The mirrors in Benjamin’s arcades make an ordinary question surprisingly difficult: how much space is there?",
+        "Take one step sideways. A whole inventory disappears without making a sale."
+      ],
+      "reading_label": "Reading",
+      "source": "Benjamin, The Arcades Project, convolute R, Mirrors."
+    },
+    {
+      "n": 59,
+      "lang": "fr",
+      "voice": "female",
+      "title": "Portrait d’une ruelle disparue",
+      "panels": [
+        "Une règle trace un boulevard à travers un plan de petites rues. Sous la règle, une ruelle a encore un boulanger et trois étages de locataires.",
+        "Benjamin lit le Paris d’Haussmann des deux côtés du trait.",
+        "Un trajet plus droit, c’est une vraie réussite. Où le plan devrait-il noter le chemin du retour, plus long, de quelqu’un que les loyers ont chassé ?"
+      ],
+      "reading_label": "Lecture",
+      "source": "Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, exposé de 1939, section E, sur Haussmann et les barricades ; liasse E."
+    },
+    {
+      "n": 60,
+      "lang": "it",
+      "voice": "male",
+      "title": "Chi può andare a zonzo?",
+      "panels": [
+        "Un lustrascarpe guarda uno sconosciuto fare due volte il giro dell’isolato. Lo sconosciuto ammira quante cose si notano camminando piano.",
+        "Il flâneur di Benjamin fa del guardare senza fretta un’arte. Il lustrascarpe conosce il marciapiede altrettanto bene.",
+        "Condividono la stessa vista sulla strada. Solo uno dei due può abbandonarla quando cambia la luce."
+      ],
+      "reading_label": "Lettura",
+      "source": "Benjamin, I «passages» di Parigi, fascicolo M, «Il flâneur»; exposé del 1939, sezione D."
+    },
+    {
+      "n": 61,
+      "lang": "en",
+      "voice": "female",
+      "title": "The Wall Next Door",
+      "panels": [
+        "After a demolition, a rose pattern climbs the exposed wall next door. Three floors up it stops around a vanished mantel.",
+        "The wrecking crew has accidentally hung a private room outdoors.",
+        "Benjamin’s notes on demolition teach a peculiar way of looking: sometimes the wallpaper survives just long enough to make an absence visible."
+      ],
+      "reading_label": "Reading",
+      "source": "Benjamin, The Arcades Project, convolute C, on demolition and the decline of Paris."
+    },
+    {
+      "n": 62,
+      "lang": "fr",
+      "voice": "male",
+      "title": "Un horizon avec une sortie",
+      "panels": [
+        "Dans un panorama peint, on peut faire un tour complet sur soi-même sans trouver de bord. Puis un employé ouvre la porte de service.",
+        "Un carré de vrai trottoir mouillé interrompt les magnifiques montagnes au loin.",
+        "Benjamin place les panoramas à côté de l’histoire du regard. L’espace d’une seconde, vous surprenez l’horizon en train de faire son travail de mur."
+      ],
+      "reading_label": "Lecture",
+      "source": "Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse Q, « Panorama » ; exposé de 1935, sur Daguerre et les panoramas."
+    },
+    {
+      "n": 63,
+      "lang": "it",
+      "voice": "female",
+      "title": "Notte in vendita",
+      "panels": [
+        "Si accende la luce a gas, e una sarta avvicina una sciarpa gialla alla vetrina. Dall’altra parte della strada, un cliente stanco rallenta.",
+        "Nei passages di Benjamin, la nuova illuminazione appartiene alla storia della vendita quanto a quella dell’ingegneria.",
+        "La sciarpa non è cambiata. La giornata in cui potrebbe essere comprata si è appena allungata."
+      ],
+      "reading_label": "Lettura",
+      "source": "Benjamin, I «passages» di Parigi, fascicolo T, «Tipi di illuminazione»; exposé del 1939, sezione A."
+    },
+    {
+      "n": 64,
+      "lang": "en",
+      "voice": "male",
+      "title": "The Wheel Forgets",
+      "panels": [
+        "A gambler pencils the last six numbers on a cuff. The roulette wheel gives no sign of having read them.",
+        "Benjamin places gambling among the city’s ways of experiencing time.",
+        "To the wheel, the next turn stands alone. On the cuff, six little marks are trying very hard to make it a sequel."
+      ],
+      "reading_label": "Reading",
+      "source": "Benjamin, The Arcades Project, convolute O, Prostitution, Gambling."
+    },
+    {
+      "n": 65,
+      "lang": "fr",
+      "voice": "female",
+      "title": "L’horloge au-dessus de la file",
+      "panels": [
+        "Au-dessus de la file du guichet, une horloge avance d’une minute. La file, elle, n’avance pas du tout. Quelqu’un découvre un visage dans un nœud du bois.",
+        "Benjamin a rassemblé des bribes sur l’ennui avec autant de soin que des récits de spectacle.",
+        "Quand rien ne semble se passer, les veines d’un comptoir peuvent soudain se trouver une paire d’yeux."
+      ],
+      "reading_label": "Lecture",
+      "source": "Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse D, « L’ennui, éternel retour »."
+    },
+    {
+      "n": 66,
+      "lang": "it",
+      "voice": "male",
+      "title": "Due ritagli, ancora niente colla",
+      "panels": [
+        "Un ritaglio di giornale celebra l’inaugurazione di un boulevard. Un avviso sull’affitto, piegato per stare nella tasca di un cappotto, porta la stessa data.",
+        "Mettili uno accanto all’altro. Nessuno dei due documenti ha cambiato una parola.",
+        "Il montaggio di Benjamin dà un compito al lettore: tenere sotto gli occhi, nello stesso momento, il taglio del nastro e l’aumento dell’affitto."
+      ],
+      "reading_label": "Lettura",
+      "source": "Benjamin, I «passages» di Parigi, fascicolo N, «Teoria della conoscenza, teoria del progresso», N1a,8."
+    },
+    {
+      "n": 67,
+      "lang": "en",
+      "voice": "female",
+      "title": "When the Dummy Gets Undressed",
+      "panels": [
+        "At closing time a clerk takes the coat off a wax mannequin. Outside, someone recognizes the loose cuff that made the figure look rakish.",
+        "Yesterday that stranger wanted the mannequin’s life. Today she can see the pinhole in its wrist.",
+        "Benjamin’s notes on dolls invite a second look at what we lend an object."
+      ],
+      "reading_label": "Reading",
+      "source": "Benjamin, The Arcades Project, convolute Z, The Doll, The Automaton."
+    },
+    {
+      "n": 68,
+      "lang": "fr",
+      "voice": "male",
+      "title": "L’enseigne derrière l’enseigne",
+      "panels": [
+        "Des ouvriers décrochent l’enseigne d’un magasin de téléphones. Dessous, des lettres pâles proposent de réparer des machines à écrire. Une passante prend une photo avec son portable.",
+        "Pendant un instant, aucune des deux machines ne ressemble à l’aboutissement évident de l’invention.",
+        "Le Livre des passages de Benjamin, resté inachevé, demande ce que le passé peut montrer à un présent qui ne remarque plus ses propres bizarreries."
+      ],
+      "reading_label": "Lecture",
+      "source": "Benjamin, Paris, capitale du XIXe siècle / Le Livre des passages, liasse N, « Théorie de la connaissance, théorie du progrès », N2a,3."
+    },
+    {
+      "n": 69,
+      "lang": "it",
+      "voice": "female",
+      "title": "Quattro lettori davanti a una porta bloccata",
+      "panels": [
+        "Una porta si incastra; due spalle insieme riescono a smuoverla. Spinoza si chiede che cosa possono fare i corpi insieme.",
+        "La scritta SPINGERE, sbiadita, sopravvive a chi l’ha dipinta: la domanda di Derrida. Il cardine urla in tutto l’atrio; Artaud fa voltare tutti.",
+        "Benjamin nota, accanto allo stipite, uno sportello di vendita murato. Siamo venuti ad aprire una porta. Quale ingresso abbiamo ereditato?"
+      ],
+      "reading_label": "Lettura",
+      "source": "Sintesi originale: Spinoza, Etica III, prop. 2, scolio; Derrida, Firma evento contesto; Artaud, Il teatro e il suo doppio, cap. VIII; Benjamin, I «passages» di Parigi, fascicoli A e N."
+    }
+  ]
+}

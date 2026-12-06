@@ -59,6 +59,18 @@ Sign-ins are never recorded in git.
 - Stop an account at its provider limit (YouTube's daily upload cap is shared with the voice memos)
   and continue the others.
 
+## Languages and voices (Edgar, 2026-12-06)
+
+Narration alternates female and male voices (young, playful, ironic; best-quality ElevenLabs
+voices) and splits evenly across English, French and Italian:
+`lang = [en, fr, it][(n-1) % 3]`, `voice = [female, male][(n-1) % 2]` — 23 episodes per language.
+`translations.json` holds the French and Italian titles, panels and reading references; on-screen
+text, narration and captions all use the episode's language.
+
+Render: `scripts/passage_render_v2.py` (runs on the Air in `~/passage-render` with a Pillow/NumPy
+venv and Homebrew FFmpeg). Photo screen: `scripts/passage_ocr_flag.swift` (macOS Vision OCR flags
+digit runs, `@`, and text-heavy images), then a visual review before a photo is approved.
+
 ## Status (2026-12-06 09:30 ET)
 
 Kit built. Not started: the v2 render (needs the voice gender, a host with FFmpeg, Pillow and
