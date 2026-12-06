@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Build the Passage Studies 69 posting kit from the iCloud series folder (read-only there).
+
+Writes series/passage-studies-69/episodes.json (per episode: title, transcript = ElevenLabs
+narration script, captions cut to each platform's limit) and queue.json (69 episodes x 9
+destinations, status per placement). Captions follow Edgar's rule: the transcript is the caption,
+cut at a word boundary where a platform's limit requires it. Account sign-ins are never recorded.
+Usage: python3 -I scripts/passage_studies_kit.py [series_dir]
+"""
+import json, os, re, sys, hashlib
+
+SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser(
+    "~/Library/Mobile Documents/com~apple~CloudDocs/Passage Studies 69")
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "series", "passage-studies-69")
+
+DESTS = [  # id, label, kind, caption field
+    ("youtube_podcast", "YouTube Podcast (playlist: Passage Studies)", "podcast", "long"),
+    ("apple_podcasts", "Apple Podcasts (independent show: Passage Studies)", "podcast", "long"),
+    ("spotify", "Spotify for Creators (show: Passage Studies)", "podcast", "long"),
+    ("x_pornotheologist", "X @pornotheologist", "social", "x"),
+    ("facebook_antigod_notgod", "Facebook AntiGod NotGod", "social", "long"),
+    ("instagram_edgar.dela.cruz", "Instagram @edgar.dela.cruz", "social", "long"),
+    ("instagram_pure_atheologist", "Instagram @pure_atheologist", "social", "long"),
+    ("bluesky_edgarinthemoment", "Bluesky edgarinthemoment.bsky.social", "social", "bluesky"),
+    ("youtube_shorts_daidalos_zeus", "YouTube Shorts @Daidalos_Zeus", "social", "long"),
+]
+LIMITS = {"x": 280, "bluesky": 300, "long": 2200, "youtube_title": 100, "podcast_description": 4000}
+
+
+def x_len(s):  # X weighted length: these code point ranges count 1, everything else 2
+    w = 0
+    for ch in s:
+        c = ord(ch)
+        w += 1 if (c <= 4351 or 8192 <= c <= 8205 or 8208 <= c <= 8223 or 8242 <= c <= 8247) else 2
+    return w
+
+
+def fit(header, body, tail, limit, measure=len):
+    """header + body (+ tail if it fits); body cut at a word boundary with '…' when needed."""
+    full = f"{header}\n\n{body}"
+    if measure(full + tail) <= limit:
+        return full + tail
+    if measure(full) <= limit:
+        return full
+    words = body.split()
+    while words and measure(f"{header}\n\n{' '.join(words)}…") > limit:
+        words.pop()
+    return f"{header}\n\n{' '.join(words)}…"
+
+
+def transcript(srt_path):
+    lines = []
+    for block in open(srt_path, encoding="utf-8").read().strip().split("\n\n"):
+        rows = block.splitlines()
+        text = " ".join(r.strip() for r in rows[2:] if r.strip())
+        if text:
+            lines.append(text)
+    return lines
+
+
+release = json.load(open(os.path.join(SRC, "RELEASE_INDEX.json"), encoding="utf-8"))
+published = {}
+for l in open(os.path.join(SRC, "PUBLICATION.jsonl"), encoding="utf-8"):
+    if l.strip():
+        r = json.loads(l)
+        if r.get("type") == "published_verified":
+            key = {"Instagram": "instagram_" + r.get("account", ""), "Facebook": "facebook_antigod_notgod"}.get(r["platform"])
+            if key:
+                published[(int(r["episode"]), key)] = r["url"]
+
+episodes, queue = [], []
+for e in sorted(release, key=lambda r: r["n"]):
+    n, title = e["n"], e["title"]
+    tags = e["full_caption"].strip().splitlines()[-1] if "#" in e["full_caption"] else "#PassageStudies"
+    panels = transcript(os.path.join(SRC, "subtitles", f"{n:03d}.srt"))
+    body = "\n\n".join(panels)
+    header = f"Passage Studies {n:03d}/069 · {title}"
+    tail_long = (f"\n\nReading: {e['source']}\nOriginal AI-assisted visual essay. "
+                 f"Narration: AI voice (ElevenLabs).\n{tags}")
+    caps = {
+        "long": fit(header, body, tail_long, LIMITS["long"]),
+        "x": fit(header, " ".join(panels), "\n\n#PassageStudies", LIMITS["x"], x_len),
+        "bluesky": fit(header, " ".join(panels), "\n\n#PassageStudies", LIMITS["bluesky"]),
+    }
+    yt_title = f"{title} · Passage Studies {n:03d}"
+    episodes.append({
+        "n": n, "title": title, "author": e["author"], "source": e["source"],
+        "film_v1": f"films/{n:03d}.mp4", "narration_script": " ".join(panels),
+        "narration_sha256": hashlib.sha256(" ".join(panels).encode()).hexdigest(),
+        "youtube_title": yt_title[:LIMITS["youtube_title"]],
+        "captions": caps,
+        "caption_lengths": {"long": len(caps["long"]), "x_weighted": x_len(caps["x"]), "bluesky": len(caps["bluesky"])},
+        "caption_trimmed": {k: v.endswith("…") for k, v in caps.items()},
+    })
+    for did, label, kind, field in DESTS:
+        url = published.get((n, did))
+        queue.append({
+            "n": n, "dest": did, "caption": field,
+            "status": "posted_v1_music_only" if url else "needs_render_v2",
+            "url": url, "note": "posted before the narrated v2; do not repost" if url else "",
+        })
+
+os.makedirs(OUT, exist_ok=True)
+json.dump({"schema": "voice-memo-bot.passage-studies-69.episodes/v1", "source_dir": "iCloud Drive/Passage Studies 69",
+           "limits": LIMITS, "destinations": [{"id": d, "label": l, "kind": k, "caption": f} for d, l, k, f in DESTS],
+           "episodes": episodes}, open(os.path.join(OUT, "episodes.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+json.dump({"schema": "voice-memo-bot.passage-studies-69.queue/v1", "order": "001 -> 069",
+           "status_values": ["needs_render_v2", "ready", "reconcile_before_post", "posted", "posted_v1_music_only", "blocked"],
+           "placements": queue}, open(os.path.join(OUT, "queue.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+trim = {k: sum(ep["caption_trimmed"][k] for ep in episodes) for k in ("long", "x", "bluesky")}
+print(f"episodes {len(episodes)} | placements {len(queue)} | already posted {len(published)} | trimmed captions {trim}")
