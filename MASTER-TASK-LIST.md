@@ -37,3 +37,13 @@ Dated 2026-12-03 (America/Detroit). Write-forward lane list. This document does 
 | VMB-SI-01 | Still blocked on Edgar, wider than before | 2026-12-05 6:49 AM blocker: Chrome Profile 1 is signed out of Facebook, X and Truth Social; posting of 172/173+ on those is paused until Edgar signs back in. |
 | VMB-EL-02 | Still waiting on Edgar's go | YouTube publish stays STOP until Edgar says go. |
 | VMB-CF-01 to CF-04 | Unchanged | Hub ingest, heartbeat install and domain confirmation still wait on GbotAR0 and Edgar. |
+
+## Update 2026-12-07 1:20 PM ET (append-only; earlier rows above left as written)
+
+| ID | Task | Status | Evidence |
+|---|---|---|---|
+| VMB-RUN-21-50 | Post rounds 21–50: X, Facebook, Instagram @pure_atheologist and YouTube, one memo each per round, each post passing the five checks (SOP §13) | In progress. Rounds 21–29 are done: 36 posts, all PASS. Rounds 30–50 are next. | Results ledger rows marked "round N; … PASS"; `data/vm-photo-ledger.jsonl` (0 repeats). |
+| VMB-PH-02 | Widen the fresh-photo pool so rounds 30–50 can post | Done. Edgar approved it 2026-12-07. Rounds 29–50 are planned. | SOP §13: 30 near-miss photos looked at and approved; 1,186 figure artworks re-screened; shortest side 720 px. Two widened artworks were rejected at full size. |
+| VMB-YT-03 | YouTube descriptions over 5,000 characters lost their date line | Fixed 2026-12-07. Only the body is cut; "Voice memo, <date>." is kept. | Memo 200 is live with its date. |
+| VMB-IG-02 | Instagram @edgar.dela.cruz posting | Blocked on Edgar, who must sign in. Agents never type passwords. | — |
+| VMB-YT-174 | YouTube 174 draft that reused a picture | Stays an unpublished draft. Agents never delete it. | SOP §11. |

@@ -78,3 +78,15 @@ Recorded write-forward from Edgar in Master Team 2 (GO at 7:59 PM ET). Text abov
 - **New iCloud rule (GbotAR0):** never run find, stat, du, rsync or grep over `~/Library/Mobile Documents` / iCloud Drive on any Mac; use ls or brctl only. Photos are exported item-by-item, never by scanning iCloud Drive.
 - A post counts only with a verified live URL. Stop a platform on any rate limit/block and archive its queue.
 
+## 2026-12-07 1:20 PM ET addendum: rounds 21–50 and the widened photo pool
+Recorded write-forward. Text above is preserved unchanged.
+- **Run:** Edgar asked to post rounds 21–50 the same way as before. A round is one memo each on X @pornotheologist, Facebook AntiGod NotGod, Instagram @pure_atheologist and YouTube @Daidalos_Zeus (Public), taken from each platform's own next unposted memo in catalog order. Bluesky stays off.
+- **Photos:** each post gets its own never-used photo (SOP §11). Edgar approved widening the pool so rounds 30–50 can post ("Yes widen so 30-50 can post"). How it was widened, and the stricter full-size look at any figure, is in SOP §13.
+- **Pace:** at least 8 minutes between posts on X, Facebook and Instagram, and 10 on YouTube. Quiet windows at :03–:08 and :28–:33 are kept clear for the other lanes that post to the same accounts.
+- **A post counts only when it passes all five checks** in SOP §13:
+  - duplicate check;
+  - fresh photo;
+  - playback;
+  - full caption with its date;
+  - recorded in the ledger, in git and on Cosmos.
+- **The run's list** is the results ledger plus `data/vm-photo-ledger.jsonl` / `docs/VM-PHOTO-LEDGER.md`. Each post's row names its round and its PASS.

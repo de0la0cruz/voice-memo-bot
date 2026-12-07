@@ -164,3 +164,42 @@ Edgar, in chat: "For YouTube, we're doing both YouTube podcasts and YouTube Reel
 
 - (2026-12-07 8:46 AM ET, write-forward) **Cross-Mac photo ids differ.** The Studio's `photo_uuid` values are not found in the Mini's Photos (6 of 6 tested, 104,381 items) or the Air's (6 of 6, 111,137 items). An id-only check on another Mac cannot see Studio-used photos. Fresh-photo media is built only where the used set can be matched (the Studio, or any Mac with a cloud-GUID or CLIP content match against the Studio's used set and pre-12-06 packs).
 - Planned cross-Mac key (proposed by the Air session): once the Studio is online, one read-only query on the Studio's Photos.sqlite maps each used ZUUID to its ZCLOUDASSETGUID, covering every audit row with `photo_uuid` plus the photo-pool and pack logs. The map is committed as ids only. Other Macs then check repeats by cloud GUID; a CLIP content match still covers non-iCloud and edited copies.
+
+## 13. Widened photo supply for rounds 30–50, with the checks that came with it (Edgar 2026-12-07, write-forward)
+
+Edgar, in chat, 2026-12-07: "Yes widen so 30-50 can post".
+
+Rounds 21–50 post four platforms per round (X, Facebook, Instagram @pure_atheologist, YouTube), so they need 120 never-used photos. The §11 pool ran short at round 29, so Edgar approved widening it. §11 still applies in full. What changed:
+
+- **Three ways in, all still one photo per post:**
+  1. **Near-miss photos.** A photo that only just failed one CLIP screen is shown on a near-miss contact sheet. It is admitted only after it has been looked at, and only with a reason, in the append-only approved list. 30 were admitted on 2026-12-07.
+  2. **Figure artworks.** 1,186 artworks had been held back only as "unsure figure". They are admitted if all of these hold:
+     - CLIP nude-art scores below 0.20;
+     - NudeNet finds nothing;
+     - the artwork is not in the people category.
+     Each one is marked in the plan as `widen2`.
+  3. **Smaller photos.** The shortest side may now be 720 px (it was 900 px). These scale up slightly in the 1080 frame.
+- **What did not change:**
+  - the never-repeat rule;
+  - the near-twin screen: CLIP 0.90 against every earlier frame and every used photo, and 0.85 between photos in the same plan;
+  - the text, child, nude, machine and shirtless screens;
+  - §4's never-show list.
+- **Look at it full size.** Any planned picture that shows a figure (painting, print, sculpture, figurine, people in a scene) is looked at full size before its video is made, not only as a contact-sheet thumbnail. This applies to every widened photo.
+- **No nudity and no children, even in art.** This covers schematic or stylized nudes, nude figurines, and child figures in prints or paintings. If in doubt, reject and refill. On 2026-12-07 two widened artworks were caught at full size and put in the rejected list:
+  - a painting with schematic nude figures;
+  - a print with a child figure.
+- **YouTube descriptions keep their date.** When a description runs over 5,000 characters, only the body is cut, ending in "et cetera". The closing "Voice memo, <date>." line is never cut. This was found on memo 200 (fixed before upload): cutting the whole text had dropped the date, and a post without its date fails the check below.
+- **Sharing the accounts with other lanes.** Other lanes post to the same Facebook and Instagram accounts.
+  - Space posts at least 8 minutes apart on X, Facebook and Instagram, and at least 10 minutes on YouTube. Count from the last recorded post.
+  - Make no X, Facebook or Instagram post at :03–:08 or :28–:33 past the hour. These are the quiet windows agreed with the other lanes.
+  - Find our post by its caption, never by its place in the grid.
+- **Every post must PASS five checks, or it is not recorded:**
+  1. **Duplicate check:** 0 earlier ledger rows for that memo and platform.
+  2. **Fresh photo:** never used before, and looked at.
+  3. **Playback:** checked on the live page (the video loads and plays, at the full length).
+  4. **Full caption with its date:** the live text shows the caption's first words, its last words and "Voice memo, <date>.".
+  5. **Recorded:** a ledger row, a git commit and push, and a Cosmos entry.
+- **Still waiting on Edgar:**
+  - Instagram @edgar.dela.cruz stays out until Edgar signs in. Agents never type passwords.
+  - Bluesky stays off for this run.
+  - The YouTube 174 draft stays unpublished.
