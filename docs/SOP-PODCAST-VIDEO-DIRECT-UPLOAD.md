@@ -24,3 +24,9 @@ Set by Edgar de la Cruz on 2026-12-04, 5:33 PM ET (America/Detroit). His words:
 - Apple Podcasts: audio, by direct upload (Podcasters Program).
 - YouTube and Spotify: the same animated, captioned video file.
 - Still HOLD per platform until Edgar reviews and gives the go.
+
+## 2026-12-07 7:59 AM ET — GO from Edgar (write-forward; supersedes the HOLD above for these three platforms)
+- Edgar gave the go for Edgar's Life: **YouTube = video, Spotify = video, Apple Podcasts = audio (MP3) by direct upload**.
+  He first wrote "direct upload to YouTube as MP3"; asked against this SOP, he confirmed the MP3 goes to Apple.
+- Show = **Edgar's Life** (not merged into AntiGod NotGod Rhizombics).
+- Episodes are still SPECIFICATION_ONLY: the ElevenLabs intro/segue/outro audio and the episode videos must be made (Studio only) before any upload.
