@@ -15,7 +15,7 @@ Ollama where it helps).
 | YouTube Podcast (playlist "Passage Studies") | long |
 | Apple Podcasts (independent show "Passage Studies") | long |
 | Spotify for Creators (show "Passage Studies") | long |
-| X @pornotheologist | `x` (≤ 280, weighted) |
+| X @pornotheologist | long (the account is verified, so long posts are allowed; `x` ≤ 280 kept as a fallback) |
 | Facebook AntiGod NotGod | long |
 | Instagram @edgar.dela.cruz | long |
 | Instagram @pure_atheologist | long |
