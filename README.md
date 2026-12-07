@@ -73,6 +73,15 @@ Lane-scoped modus operandi for Edgar's Cloudflare rhizome control room (2026-12-
 ## WRITE_FORWARD: posting backlog across every series (2026-12-06)
 Everything still to post on this host's records: the Rhizome originals, Passage Studies 69, Teatro Lluvia, Wes Zissou 100, Aphorism Reel, the Rhizombics, Edgar's Life and Weekly AI Updates podcasts, and the voice memos per account. See `docs/POSTING-BACKLOG-2026-12-06.md` (read-only snapshot; recheck each account before posting).
 
+## WRITE_FORWARD: Teatro Lluvia posted (2026-12-07)
+Teatro Lluvia now has its own app, `teatro-lluvia`, listed in APPS-REGISTRY with a private repo. That app holds the authoritative state and the how-to (`README.md`) and the receipts (`data/receipts.jsonl`). Look there, not here.
+- One driver per account. The Air posts to X, Facebook AntiGod NotGod and Instagram @pure_atheologist. The Mac mini posts to Bluesky, YouTube and Instagram @edgar.dela.cruz.
+- As of 2026-12-07 at ~1:45 PM ET:
+  - Bluesky and YouTube are 10/10.
+  - The Air's three accounts are verified through 09. Chapter 10 must be reconciled on each profile before any new post.
+  - Instagram @edgar.dela.cruz is 0/10, waiting for Edgar's sign-in on the mini.
+- The backlog row in `docs/POSTING-BACKLOG-2026-12-06.md` has a dated update line.
+
 ## WRITE_FORWARD: Passage Studies 69 narrated release kit (2026-12-06)
 Edgar's request to post Passage Studies 69 to nine destinations with ElevenLabs narration, Collage-album animation and transcript captions: kit, spec and queue in `series/passage-studies-69/` (built by `scripts/passage_studies_kit.py`). Not yet rendered or posted; see that README's Status.
 Later the same day Edgar switched narration for 002–069 from ElevenLabs to ChatGPT Read Aloud (001 stays ElevenLabs); voices and method are in the series README.
