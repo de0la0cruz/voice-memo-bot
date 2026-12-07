@@ -17,7 +17,7 @@ DESTS = [  # id, label, kind, caption field
     ("youtube_podcast", "YouTube Podcast (playlist: Passage Studies)", "podcast", "long"),
     ("apple_podcasts", "Apple Podcasts (independent show: Passage Studies)", "podcast", "long"),
     ("spotify", "Spotify for Creators (show: Passage Studies)", "podcast", "long"),
-    ("x_pornotheologist", "X @pornotheologist", "social", "x"),
+    ("x_pornotheologist", "X @pornotheologist", "social", "long"),  # verified account: long posts (2026-12-07)
     ("facebook_antigod_notgod", "Facebook AntiGod NotGod", "social", "long"),
     ("instagram_edgar.dela.cruz", "Instagram @edgar.dela.cruz", "social", "long"),
     ("instagram_pure_atheologist", "Instagram @pure_atheologist", "social", "long"),
@@ -59,14 +59,17 @@ def transcript(srt_path):
 
 
 release = json.load(open(os.path.join(SRC, "RELEASE_INDEX.json"), encoding="utf-8"))
-published = {}
+published, published_v2 = {}, {}
+PLATFORM_KEY = {"Facebook": "facebook_antigod_notgod", "X": "x_pornotheologist", "Bluesky": "bluesky_edgarinthemoment",
+                "YouTube Shorts": "youtube_shorts_daidalos_zeus", "YouTube Podcast": "youtube_podcast",
+                "Spotify": "spotify", "Apple Podcasts": "apple_podcasts"}
 for l in open(os.path.join(SRC, "PUBLICATION.jsonl"), encoding="utf-8"):
     if l.strip():
         r = json.loads(l)
         if r.get("type") == "published_verified":
-            key = {"Instagram": "instagram_" + r.get("account", ""), "Facebook": "facebook_antigod_notgod"}.get(r["platform"])
-            if key:
-                published[(int(r["episode"]), key)] = r["url"]
+            key = ("instagram_" + r.get("account", "")) if r["platform"] == "Instagram" else PLATFORM_KEY.get(r["platform"])
+            if key:  # v2 = the narrated film (2026-12-07 on); older rows are the music-only v1
+                (published_v2 if r.get("film") == "v2" else published)[(int(r["episode"]), key)] = r["url"]
 
 # Narration language and voice per episode (translations.json: lang=[en,fr,it][(n-1)%3], voice=[female,male][(n-1)%2])
 TR_PATH = os.path.join(OUT, "translations.json")
@@ -119,11 +122,12 @@ for e in sorted(release, key=lambda r: r["n"]):
     film_v2 = os.path.exists(os.path.join(SRC, "films-v2", f"{n:03d}.mp4"))
     episodes[-1]["film_v2"] = f"films-v2/{n:03d}.mp4" if film_v2 else None
     for did, label, kind, field in DESTS:
-        url = published.get((n, did))
+        url_v2, url = published_v2.get((n, did)), published.get((n, did))
+        status = ("posted" if url_v2 else "posted_v1_music_only" if url
+                  else "ready" if film_v2 else "needs_render_v2")
         queue.append({
-            "n": n, "dest": did, "caption": field,
-            "status": "posted_v1_music_only" if url else ("ready" if film_v2 else "needs_render_v2"),
-            "url": url, "note": "posted before the narrated v2; do not repost" if url else "",
+            "n": n, "dest": did, "caption": field, "status": status, "url": url_v2 or url,
+            "note": "" if url_v2 else ("posted before the narrated v2; do not repost" if url else ""),
         })
 
 os.makedirs(OUT, exist_ok=True)
