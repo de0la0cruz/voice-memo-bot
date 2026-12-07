@@ -1567,3 +1567,7 @@
   - risk: Bluesky daily video quota used up
   - risk: Instagram @edgar.dela.cruz not signed in
   - note: All platforms are being considered for the next steps, with Facebook, Instagram @pure_atheologist, X, and YouTube ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-07 9:28 AM ET — llama3.3:70b-32k (23.9s)
+  - x memo 209: post not before 9:36 AM — next_memo_preflight_ok and spacing
+  - note: Waiting for the next allowed time for each platform
