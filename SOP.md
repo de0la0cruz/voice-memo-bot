@@ -151,3 +151,12 @@ Edgar, 2026-12-06: "i have seen reused images there is a 15k photos library in m
   - Every change is committed, pushed and given a Cosmos entry like every other post.
 - **The video.** Square 1080×1080 for X, Facebook and Instagram (the frame every earlier pack used); 16:9 1920×1080 for YouTube, so it is always a regular video and never a Short. The photo is fitted whole over a blurred fill of itself. The memo's audio is copied unchanged.
 - The YouTube 174 upload that reused a picture stays a Draft (never published). Edgar may delete it himself; posts and drafts are never deleted by an agent.
+
+## 12. WRITE_FORWARD M.O. — all-platform voice memos, both YouTube formats, iCloud Photos (Edgar 2026-12-07 7:59 AM ET)
+
+Edgar, in chat: "For YouTube, we're doing both YouTube podcasts and YouTube Reels. So do both. ... this is voice memos ... if it's the same, lift that hold and do it. ... you're using every picture in my photos. It's 15,000 pictures plus on my iCloud photos. Access it. ... I meant Apple Podcasts direct as MP3 because only Apple Podcasts is going to be audio. The rest are going to be video".
+
+- **Platforms (video):** X @pornotheologist, Facebook AntiGod NotGod, Instagram @pure_atheologist, Instagram @edgar.dela.cruz, Bluesky edgarinthemoment, YouTube @Daidalos_Zeus, Spotify podcast, YouTube podcast. **Audio only:** Apple Podcasts, direct upload (MP3), no RSS.
+- **YouTube: both formats.** Every memo goes to YouTube as (a) the regular 16:9 video in the podcast/playlist and (b) a vertical YouTube Short ("Reel"). This supersedes §11's "never a Short" for YouTube; the two uploads are one memo in two formats, not a duplicate repost. Public, never Verify.
+- **Edgar's Life = the voice-memo podcast** (backlog: "Edgar's Life (voice-memo podcast)"). Its HOLD is lifted; go recorded in .
+- **Photo source = Edgar's whole iCloud Photos library (15,000+).** A photo not yet downloaded still counts: fetch the original (Photos app download or icloud.com/photos in Chrome) and use it. §11 still applies in full: one never-used photo per post, thematic, eyeballed first, and every hard exclusion (nudity, children, never-show people, documents/screenshots).
