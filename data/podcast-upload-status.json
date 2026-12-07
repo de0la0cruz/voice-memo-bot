@@ -8,7 +8,18 @@
   "Edgar's Life": {
    "youtube": {
     "uploads": [],
-    "go_from_edgar": true
+    "go_from_edgar": true,
+    "show_publish_log": [
+     {
+      "et": "2026-12-07 1:52 PM ET",
+      "action": "Published the RSS-fed Edgar's Life podcast in YouTube Studio (Private -> Public; YouTube sets the show and all its episodes Public)",
+      "url": "https://www.youtube.com/playlist?list=PLRFPerr2wmFQ",
+      "episodes": 155,
+      "verified": "public playlist page shows 'Podcast • Public • 155 episodes'",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET",
+      "by": "Claude lane 2 second run (Studio)"
+     }
+    ]
    },
    "spotify": {
     "uploads": [],
@@ -40,6 +51,28 @@
     "apple": "audio (mp3) direct upload"
    },
    "source": "Edgar in chat: post voice memos per SOP to all platforms, 'YouTube Podcasts as video, Spotify Podcast as video, and direct upload ... as MP3'; confirmed: MP3 = Apple Podcasts (per SOP-PODCAST-VIDEO-DIRECT-UPLOAD), show = Edgar's Life"
+  },
+  {
+   "et": "2026-12-07 1:44 PM ET",
+   "show": "Edgar's Life",
+   "go": {
+    "youtube": "publish the show (owner: \"Edgar's Life, you should publish the YouTube show.\")",
+    "spotify": "video; owner signs in on the Studio Chrome",
+    "apple": "skip (owner: \"Everything has to be live on all podcast platforms and all social media platforms as videos, except for Apple Podcasts.\")"
+   },
+   "source": "Edgar in chat, relayed by the overseer session to lane 2 second run"
+  }
+ ],
+ "observations": [
+  {
+   "et": "2026-12-07 1:10 PM ET",
+   "by": "Claude lane 2 (parallel posting lanes, Studio)",
+   "show": "Edgar's Life",
+   "youtube": "Show already exists in YouTube Studio > Content > Podcasts as an RSS-fed podcast with 155 episodes (from the Dec 3 GitHub feed). The episodes checked (30 of 155) are Public videos; the show/playlist itself is Private with a 'Publish' button. No new uploads made.",
+   "spotify": "Spotify for Creators is signed out in the Studio Chrome (redirects to login). Not checked further.",
+   "apple": "Apple Podcasts Connect is signed out in the Studio Chrome (Apple Account sign-in page). Edgar's Life not found in Apple's public directory.",
+   "episode_set_question": "155 single-memo episodes (built, on YouTube via RSS) vs 16 compiled v2 video episodes (SPECIFICATION_ONLY; ElevenLabs narration not made, voice not chosen).",
+   "uploads_this_check": 0
   }
  ]
 }
