@@ -1446,3 +1446,124 @@
 - Edgar saw reused images. New rule: every post on every platform gets its own never-used thematic photo (art / people / places / things), eyeballed first; never a repeat.
 - `scripts/photo_ledger.py` writes `data/vm-photo-ledger.jsonl` + `docs/VM-PHOTO-LEDGER.md` from the audit (ids and themes only) and fails on any repeat.
 - Posted with fresh photos so far: YT 174 (re-upload; the reused-picture Draft stays unpublished), X 194, FB 196, IG 189. Rounds 7–20: 53 slots planned, 53 photos eyeballed, 53 unique; 20 picks rejected at the eyeball check and refilled.
+
+## Ollama steer 2026-12-06 10:04 AM ET — llama3.3:70b-32k (28.5s)
+  - instagram_pure_atheologist memo 190: post not before 10:04 AM — next_memo_preflight_ok and within spacing rules
+  - x memo 197: post not before 10:09 AM — next_memo_preflight_ok and within spacing rules
+  - facebook memo 198: post not before 10:12 AM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 177: post not before 10:13 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with Instagram @pure_atheologist, X, Facebook, and YouTube ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 10:14 AM ET — llama3.3:70b-32k (72.7s)
+  - x memo 198: post not before 10:17 AM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 191: post not before 10:15 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - dropped facebook memo 198: pre-flight: REFUSE: already posted (audit 2026-12-06 10:14 AM ET) https://www.facebook.com/reel/1010570614947171
+  - dropped youtube memo 177: pre-flight: REFUSE: already posted (audit 2026-12-06 10:13 AM ET) https://youtu.be/mrfBCO9WV-Y
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with Facebook, YouTube, X, and Instagram @pure_atheologist ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 10:22 AM ET — llama3.3:70b-32k (27.7s)
+  - facebook memo 199: post not before 10:23 AM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 192: post not before 10:25 AM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 178: post not before 10:24 AM — next_memo_preflight_ok and within spacing rules
+  - x memo 199: post not before 10:28 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with Facebook, Instagram @pure_atheologist, YouTube, and X ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 10:31 AM ET — llama3.3:70b-32k (23.0s)
+  - youtube memo 179: post not before 10:35 AM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 193: post not before 10:37 AM — next_memo_preflight_ok and within spacing rules
+  - facebook memo 200: post not before 10:33 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - dropped x memo 199: pre-flight: REFUSE: already posted (audit 2026-12-06 10:30 AM ET) https://x.com/pornotheologist/status/2129599285758931405
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with X, YouTube, Instagram @pure_atheologist, and Facebook ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 10:39 AM ET — llama3.3:70b-32k (51.3s)
+  - instagram_pure_atheologist memo 194: post not before 10:48 AM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 181: post not before 10:46 AM — next_memo_preflight_ok and within spacing rules
+  - x memo 200: post not before 10:39 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - dropped facebook memo 200: pre-flight: REFUSE: already posted (audit 2026-12-06 10:39 AM ET) https://www.facebook.com/reel/1490951079647924
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with Facebook, Instagram @pure_atheologist, YouTube, and X ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 10:48 AM ET — llama3.3:70b-32k (42.6s)
+  - facebook memo 201: post not before 10:48 AM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 194: post not before 10:48 AM — next_memo_preflight_ok and within spacing rules
+  - x memo 201: post not before 10:52 AM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 182: post not before 10:57 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with Facebook, Instagram @pure_atheologist, YouTube, and X ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 10:57 AM ET — llama3.3:70b-32k (32.7s)
+  - facebook memo 203: post not before 10:58 AM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 196: post not before 10:59 AM — next_memo_preflight_ok and within spacing rules
+  - x memo 203: post not before 11:01 AM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 183: post not before 11:07 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with Facebook, Instagram @pure_atheologist, X, and YouTube ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 11:06 AM ET — llama3.3:70b-32k (53.3s)
+  - facebook memo 204: post not before 11:09 AM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 197: post not before 11:09 AM — next_memo_preflight_ok and within spacing rules
+  - x memo 204: post not before 11:12 AM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 183: post not before 11:07 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with Facebook, Instagram @pure_atheologist, X, and YouTube ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 11:14 AM ET — llama3.3:70b-32k (35.8s)
+  - facebook memo 205: post not before 11:20 AM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 198: post not before 11:20 AM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 184: post not before 11:18 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - dropped x memo 204: pre-flight: REFUSE: already posted (audit 2026-12-06 11:14 AM ET) https://x.com/pornotheologist/status/2129610173077491863
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with X, Facebook, Instagram @pure_atheologist, and YouTube ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 11:23 AM ET — llama3.3:70b-32k (54.3s)
+  - youtube memo 185: post not before 11:28 AM — next_memo_preflight_ok and within spacing rules
+  - x memo 205: post not before 11:23 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - dropped instagram_pure_atheologist memo 198: pre-flight: REFUSE: already posted (audit 2026-12-06 11:22 AM ET) https://www.instagram.com/pure_atheologist/reel/DgnRTIesGQ9/
+  - dropped facebook memo 205: pre-flight: REFUSE: already posted (audit 2026-12-06 11:22 AM ET) https://www.facebook.com/reel/1023855194113505
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with Facebook, Instagram @pure_atheologist, X, and YouTube ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
+
+## Ollama steer 2026-12-06 11:32 AM ET — llama3.3:70b-32k (31.0s)
+  - facebook memo 206: post not before 11:31 AM — next_memo_preflight_ok and within spacing rules
+  - instagram_pure_atheologist memo 199: post not before 11:31 AM — next_memo_preflight_ok and within spacing rules
+  - x memo 206: post not before 11:35 AM — next_memo_preflight_ok and within spacing rules
+  - youtube memo 186: post not before 11:39 AM — next_memo_preflight_ok and within spacing rules
+  - bluesky memo 247: wait not before now — daily video quota used up (daily_vid_limit_exceeded); the Terminal lane re-checks every 30 min
+  - instagram_edgar.dela.cruz memo 159: wait not before now — not signed in on the Studio Chrome; Edgar must sign in himself
+  - risk: Bluesky daily video quota used up
+  - risk: Instagram @edgar.dela.cruz not signed in
+  - note: All platforms are being considered for the next steps, with Facebook, Instagram @pure_atheologist, X, and YouTube ready for their next posts, while Bluesky and Instagram @edgar.dela.cruz are waiting due to their respective issues.
