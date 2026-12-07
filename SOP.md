@@ -151,3 +151,16 @@ Edgar, 2026-12-06: "i have seen reused images there is a 15k photos library in m
   - Every change is committed, pushed and given a Cosmos entry like every other post.
 - **The video.** Square 1080×1080 for X, Facebook and Instagram (the frame every earlier pack used); 16:9 1920×1080 for YouTube, so it is always a regular video and never a Short. The photo is fitted whole over a blurred fill of itself. The memo's audio is copied unchanged.
 - The YouTube 174 upload that reused a picture stays a Draft (never published). Edgar may delete it himself; posts and drafts are never deleted by an agent.
+
+## 12. WRITE_FORWARD M.O. — all-platform voice memos, both YouTube formats, iCloud Photos (Edgar 2026-12-07 7:59 AM ET)
+
+Edgar, in chat: "For YouTube, we're doing both YouTube podcasts and YouTube Reels. So do both. ... this is voice memos ... if it's the same, lift that hold and do it. ... you're using every picture in my photos. It's 15,000 pictures plus on my iCloud photos. Access it. ... I meant Apple Podcasts direct as MP3 because only Apple Podcasts is going to be audio. The rest are going to be video".
+
+- **Platforms (video):** X @pornotheologist, Facebook AntiGod NotGod, Instagram @pure_atheologist, Instagram @edgar.dela.cruz, Bluesky edgarinthemoment, YouTube @Daidalos_Zeus, Spotify podcast, YouTube podcast. **Audio only:** Apple Podcasts, direct upload (MP3), no RSS.
+- **YouTube: both formats.** Every memo goes to YouTube as (a) the regular 16:9 video in the podcast/playlist and (b) a vertical YouTube Short ("Reel"). This supersedes §11's "never a Short" for YouTube; the two uploads are one memo in two formats, not a duplicate repost. Public, never Verify.
+- **Edgar's Life = the voice-memo podcast** (backlog: "Edgar's Life (voice-memo podcast)"). Its HOLD is lifted; go recorded in .
+- **Photo source = Edgar's whole iCloud Photos library (15,000+).** A photo not yet downloaded still counts: fetch the original (Photos app download or icloud.com/photos in Chrome) and use it. §11 still applies in full: one never-used photo per post, thematic, eyeballed first, and every hard exclusion (nudity, children, never-show people, documents/screenshots).
+- (Correction, write-forward: the go above is recorded in `data/podcast-upload-status.json`; the path was dropped from the line above by a shell quoting slip.)
+
+- (2026-12-07 8:46 AM ET, write-forward) **Cross-Mac photo ids differ.** The Studio's `photo_uuid` values are not found in the Mini's Photos (6 of 6 tested, 104,381 items) or the Air's (6 of 6, 111,137 items). An id-only check on another Mac cannot see Studio-used photos. Fresh-photo media is built only where the used set can be matched (the Studio, or any Mac with a cloud-GUID or CLIP content match against the Studio's used set and pre-12-06 packs).
+- Planned cross-Mac key (proposed by the Air session): once the Studio is online, one read-only query on the Studio's Photos.sqlite maps each used ZUUID to its ZCLOUDASSETGUID, covering every audit row with `photo_uuid` plus the photo-pool and pack logs. The map is committed as ids only. Other Macs then check repeats by cloud GUID; a CLIP content match still covers non-iCloud and edited copies.

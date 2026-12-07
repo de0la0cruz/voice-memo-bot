@@ -97,7 +97,22 @@ writes one `narration-production/v1` record per episode: voice, pitch check, sou
 capture and output SHA-256, and the provider switch. The captions' disclosure line names the provider
 per episode (`narration_provider`, `narration_voice` in `episodes.json`).
 
-## Status (2026-12-06 09:30 ET, superseded by the section above for narration)
+## Status (2026-12-06 11:45 ET)
+
+- **Narration:** 69 of 69 (001 ElevenLabs, 002–069 ChatGPT), each with a provenance record on the Air.
+- **Films (v2):** 720 × 1280, 24 fps, H.264 + AAC, voice over the v1 score at 0.18; MP4 and M4A per
+  episode in iCloud `Passage Studies 69/films-v2/`. Each film runs 2.2 s longer than its narration
+  (0.6 s lead-in, tail fade). Upload copies under 10 MB (x264, CRF 20) are in `~/passage-render/out/upload/`
+  on the Air, for the browser upload tool's 10 MB limit. `queue.json` marks an episode `ready` once its
+  v2 film is in iCloud.
+- **Posting:** nothing posted yet. On the Air's Chrome, X, Facebook (AntiGod NotGod), Instagram
+  @pure_atheologist and YouTube (channel "Edgar de la Cruz") are signed in, but the Studio's
+  voice-memo lane is posting to those same four accounts every few minutes, so this lane waits for it
+  (one driver per account). Bluesky, Spotify for Creators and Instagram @edgar.dela.cruz need Edgar's
+  sign-in on the Air; the YouTube Shorts channel Daidalos Zeus is not selected; Apple Podcasts waits
+  for Edgar's Apple sign-in and Podcasters Program confirmation.
+
+## Status (2026-12-06 09:30 ET, superseded by the sections above)
 
 Kit built. Not started: the v2 render (needs the voice gender, a host with FFmpeg, Pillow and
 NumPy, the Collage album, and the ElevenLabs session) and posting (the only connected Chrome is the

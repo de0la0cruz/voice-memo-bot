@@ -2,21 +2,21 @@
  "schema": "voice-memo-bot.podcast-upload-status/v1",
  "created_et": "2026-12-04 5:33 PM ET (America/Detroit)",
  "rule": "docs/SOP-PODCAST-VIDEO-DIRECT-UPLOAD.md",
- "state": "HOLD - no uploads yet",
+ "state": "GO given per platform; nothing uploaded yet (episodes still SPECIFICATION_ONLY)",
  "log_policy": "append one entry per show/platform/episode upload; never delete or rewrite entries",
  "shows": {
   "Edgar's Life": {
    "youtube": {
     "uploads": [],
-    "go_from_edgar": false
+    "go_from_edgar": true
    },
    "spotify": {
     "uploads": [],
-    "go_from_edgar": false
+    "go_from_edgar": true
    },
    "apple": {
     "uploads": [],
-    "go_from_edgar": false
+    "go_from_edgar": true
    }
   }
  },
@@ -29,5 +29,17 @@
   "url_or_id": "",
   "sha256": "",
   "go_reference": ""
- }
+ },
+ "go_log": [
+  {
+   "et": "2026-12-07 7:59 AM ET",
+   "show": "Edgar's Life",
+   "go": {
+    "youtube": "video",
+    "spotify": "video",
+    "apple": "audio (mp3) direct upload"
+   },
+   "source": "Edgar in chat: post voice memos per SOP to all platforms, 'YouTube Podcasts as video, Spotify Podcast as video, and direct upload ... as MP3'; confirmed: MP3 = Apple Podcasts (per SOP-PODCAST-VIDEO-DIRECT-UPLOAD), show = Edgar's Life"
+  }
+ ]
 }
