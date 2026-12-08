@@ -81,6 +81,9 @@ Teatro Lluvia now has its own app, `teatro-lluvia`, listed in APPS-REGISTRY with
   - The Air's three accounts are verified through 09. Chapter 10 must be reconciled on each profile before any new post.
   - Instagram @edgar.dela.cruz is 0/10, waiting for Edgar's sign-in on the mini.
 - The backlog row in `docs/POSTING-BACKLOG-2026-12-06.md` has a dated update line.
+- Update, ~2:40 PM ET:
+  - Instagram @pure_atheologist already had all ten chapters from a Nov 27 release, still live. Today's 01–09 there are second copies; none have been removed (Edgar's call).
+  - Edgar moved the Air's three accounts to the Mac mini, which now owns chapter 10 on X and Facebook.
 
 ## WRITE_FORWARD: Passage Studies 69 narrated release kit (2026-12-06)
 Edgar's request to post Passage Studies 69 to nine destinations with ElevenLabs narration, Collage-album animation and transcript captions: kit, spec and queue in `series/passage-studies-69/` (built by `scripts/passage_studies_kit.py`). Not yet rendered or posted; see that README's Status.
