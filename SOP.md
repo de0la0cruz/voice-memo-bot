@@ -203,3 +203,17 @@ Rounds 21–50 post four platforms per round (X, Facebook, Instagram @pure_atheo
   - Instagram @edgar.dela.cruz stays out until Edgar signs in. Agents never type passwords.
   - Bluesky stays off for this run.
   - The YouTube 174 draft stays unpublished.
+
+## 14. Instagram's caption count, a third widening, and Facebook's copyright pre-check (2026-12-08, write-forward)
+
+- **Instagram counts accented letters as two.** Instagram measures its 2,200 limit on the decomposed (NFD) text, so "é" counts as 2. On IG 218 a 2,198-character Spanish caption lost its "Voice memo, <date>." line. The fix was to edit the live caption to a cut body ending in "…" plus the date line, then verify it.
+  - `ext_post.py prep` now measures the NFD length for Instagram. When it is over 2,200, it cuts only the body, at a word, and keeps the date line.
+  - Before sharing, check that the composer counter reads ≤ 2,200 and that the text ends with the date line.
+- **Third widening (`widen3`), within §13's approval.** When rounds 39–50 ran out of photos, the shortest side was lowered to 600 px for a small set. These photos are marked `src widen3` in the plan. Every other §11/§13 screen is unchanged, and each photo is looked at full size.
+  - One candidate showed a real payment card inside a print and was rejected. Edgar decides whether it leaves the pool for good.
+- **Look at the rendered frame, not the plan's scene label.** The plan's "scene" text is a CLIP guess and is often wrong. For example, "man in shadows" turned out to be a church door, and "Balinese mask" turned out to be a painted bird. Before posting, pull a frame from the prepared video and check it against §4 and §13. Record what the frame actually shows.
+- **Facebook's "Checking for copyrighted content" can hang.** On 2026-12-08 it hung for more than 12 minutes on FB 236.
+  - The stuck composer was discarded unposted, re-uploaded and checked again.
+  - If the Post button is enabled, Public is set and Story is off, post outside the quiet windows. Facebook keeps checking after publishing.
+  - Then confirm there is exactly one live reel for that memo, found by its caption.
+- **Record time vs click time.** The ledger row is written after verification. Near a quiet window the row's time can fall inside the window even though the post click was outside it, so the report notes the click time.
