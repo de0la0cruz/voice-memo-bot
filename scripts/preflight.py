@@ -58,6 +58,19 @@ def check(memo, platforms=None):
             out[p] = 'OK: not in ledger'
     return out
 
+# --- PROTOCOL_GATE hook (Edgar's Posting Protocol Ruling, 2026-12-09) ---
+# Wraps check() so every OK is re-checked by scripts/protocol_gate.py (selection + platform matrix).
+# Fail closed: if the gate cannot load, every platform is REFUSED. Original kept as _check_unguarded.
+_check_unguarded = check
+def check(memo, platforms=None):
+    out = _check_unguarded(memo, platforms)
+    try:
+        import protocol_gate as _pg
+        return _pg.apply_to_preflight(memo, out, caller="preflight.check")
+    except Exception as _e:
+        return {p: (v if not v.startswith("OK") else "REFUSE: PROTOCOL_GATE unavailable (fail closed): %s" % str(_e)[:200]) for p, v in out.items()}
+# --- end PROTOCOL_GATE hook ---
+
 if __name__ == '__main__':
     if len(sys.argv) < 2: print('usage: preflight.py <memo#> [platform...]'); sys.exit(2)
     r = check(int(sys.argv[1]), sys.argv[2:] or None)

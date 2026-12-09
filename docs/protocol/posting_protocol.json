@@ -1,0 +1,136 @@
+{
+ "schema": "voice-memo-bot.posting-protocol/v1",
+ "name": "Edgar's Posting Protocol Ruling",
+ "version": "1.0.0",
+ "issued_et": "2026-12-09 ~3:25-3:30 PM ET (voice call ce9aa676)",
+ "sealed_et": "2026-12-09 3:50 PM ET",
+ "ruling_file": "Edgars-Posting-Protocol-Ruling.md",
+ "ruling_layer1_sha256": "5981c233accae9d1af1b9ade1a63895f4fa6d4f40713e5242c0daff21f9f0378",
+ "hash_scope": "Layer 1 only: text between <!-- LAYER1:BEGIN --> and <!-- LAYER1:END -->, stripped of leading/trailing newlines, plus one trailing newline, UTF-8, sha256. Layer 2 and Open items are not hashed.",
+ "reseal_policy": "Any Layer 1 change (e.g. inserting the verbatim transcript) makes the gate fail closed until this file's ruling_layer1_sha256 and version are updated deliberately and the change is logged.",
+ "selection": {
+  "rule": "Eligible only from the coverage-gap ranking built from what is already posted: partly-covered memos first (ascending memo number), then the never-posted pool (ascending). No raw-volume posting.",
+  "window": 25,
+  "hold_memos": [
+   16,
+   91,
+   99,
+   119,
+   141,
+   155
+  ],
+  "unpublished_pool_expected": 2082
+ },
+ "targets": {
+  "apple_podcasts_video": {
+   "required": true,
+   "label": "Apple Podcasts — podcast video (Edgar's Life, direct upload)",
+   "ledger_platforms": [
+    "podcast_apple"
+   ]
+  },
+  "spotify_podcast_video": {
+   "required": true,
+   "label": "Spotify — podcast video on Edgar's account (Edgar's Life)",
+   "ledger_platforms": [
+    "podcast_spotify"
+   ]
+  },
+  "youtube_short": {
+   "required": true,
+   "label": "YouTube Short (reel)",
+   "channel": "@Daidalos_Zeus",
+   "channel_id": "UCu8m4hZOpTtpmazTa3WffRg",
+   "channel_unconfirmed_alias": "Zetalo Zeus (said on the call; unconfirmed)",
+   "ledger_platforms": [
+    "youtube_short"
+   ]
+  },
+  "youtube_podcast_video": {
+   "required": true,
+   "label": "YouTube podcast video (separate post from the Short)",
+   "channel": "@Daidalos_Zeus",
+   "channel_id": "UCu8m4hZOpTtpmazTa3WffRg",
+   "channel_unconfirmed_alias": "Zetalo Zeus (said on the call; unconfirmed)",
+   "ledger_platforms": [
+    "youtube",
+    "podcast_youtube"
+   ],
+   "note": "Ledger 'youtube' rows are regular 16:9 uploads (SOP §11/§12) and are counted here; set ledger_platforms to ['podcast_youtube'] to require the Edgar's Life podcast playlist specifically."
+  },
+  "instagram_1": {
+   "required": true,
+   "label": "Instagram @pure_atheologist (Meta login)",
+   "ledger_platforms": [
+    "instagram_pure_atheologist"
+   ]
+  },
+  "instagram_2": {
+   "required": true,
+   "label": "Instagram @edgar.dela.cruz (same Meta login)",
+   "ledger_platforms": [
+    "instagram_edgar.dela.cruz"
+   ]
+  },
+  "threads": {
+   "required": true,
+   "label": "Threads @pure_atheologist (same Meta account)",
+   "ledger_platforms": [
+    "threads"
+   ]
+  },
+  "facebook": {
+   "required": true,
+   "label": "Facebook page AntiGod NotGod (same Meta account)",
+   "ledger_platforms": [
+    "facebook"
+   ]
+  },
+  "bluesky": {
+   "required": true,
+   "label": "Bluesky — Edgar in the Moment (edgarinthemoment.bsky.social)",
+   "ledger_platforms": [
+    "bluesky"
+   ]
+  },
+  "truthsocial": {
+   "required": false,
+   "skip_if_blocked": true,
+   "label": "Truth Social @daidalos — skip if access is an issue, never blocks",
+   "ledger_platforms": [
+    "truthsocial"
+   ]
+  }
+ },
+ "ledger_platform_to_target": {
+  "podcast_apple": "apple_podcasts_video",
+  "podcast_spotify": "spotify_podcast_video",
+  "podcast_youtube": "youtube_podcast_video",
+  "youtube_short": "youtube_short",
+  "youtube": "youtube_podcast_video",
+  "instagram_pure_atheologist": "instagram_1",
+  "instagram_edgar.dela.cruz": "instagram_2",
+  "threads": "threads",
+  "facebook": "facebook",
+  "bluesky": "bluesky",
+  "truthsocial": "truthsocial"
+ },
+ "non_matrix_platforms": {
+  "x": "X @pornotheologist is not named in the ruling; not required, not banned; dispatch still needs the memo-level gate to PASS. Flagged for Edgar."
+ },
+ "extra_results_ledgers": [
+  "~/Desktop/AGNG-Posting/state/results.jsonl"
+ ],
+ "routes": {
+  "working_window_days": 7,
+  "rule": "A target has a WORKING route only with a ledger post inside the window or an explicit override with evidence.",
+  "overrides": {},
+  "no_dated_post_evidence": {
+   "apple_podcasts_video": "no driver: podcast-upload-status.json shows 0 Apple uploads; Apple Podcasts Connect signed out in Studio Chrome at the 2026-12-07 1:10 PM ET check",
+   "spotify_podcast_video": "no driver: podcast-upload-status.json shows 0 Spotify uploads; Spotify for Creators signed out in Studio Chrome at the 2026-12-07 1:10 PM ET check",
+   "youtube_short": "no driver: 0 public Shorts in the ledger; every YouTube render is 16:9 (SOP §11); the only Short (memo 160, iPFrPcluyJ8) was superseded and kept Private",
+   "instagram_2": "stale: last post Nov 26, 2026 2:10 PM ET (Mini AGNG results.jsonl, vm130); no post in the Studio audit ledger since; codex_chrome adapter on the Mini is configured but unverified",
+   "threads": "stale: last post Nov 26, 2026 3:48 PM ET (Mini AGNG results.jsonl, vm158); no post in the Studio audit ledger since; codex_chrome adapter on the Mini is configured but unverified"
+  }
+ }
+}

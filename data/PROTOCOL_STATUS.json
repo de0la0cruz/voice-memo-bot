@@ -1,0 +1,28 @@
+{
+ "schema": "voice-memo-bot.protocol-status/v1",
+ "active": true,
+ "protocol": "Edgar's Posting Protocol Ruling",
+ "protocol_version": "1.0.0",
+ "ruling_layer1_sha256": "5981c233accae9d1af1b9ade1a63895f4fa6d4f40713e5242c0daff21f9f0378",
+ "sealed_layer1_sha256": "5981c233accae9d1af1b9ade1a63895f4fa6d4f40713e5242c0daff21f9f0378",
+ "ruling_file": "/Users/edgardelacruz/Desktop/voice-memo-bot/docs/protocol/Edgars-Posting-Protocol-Ruling.md",
+ "last_check_et": "2026-12-09 3:40:38 PM ET",
+ "host": "Edgars-Mac-Studio.local",
+ "indicator": "PROTOCOL GATE ACTIVE · ruling 5981c233acca · last BLOCK 2026-12-09 3:40:38 PM ET",
+ "last_decision": {
+  "ts_et": "2026-12-09 3:39:29 PM ET",
+  "memo": 228,
+  "platform": "youtube",
+  "caller": "agng_dispatch.prepare",
+  "decision": "BLOCK",
+  "reasons": [
+   "SELECTION: memo 228 is #215 in the coverage-gap ranking, outside the window of 25 (gap-fill order starts 1, 2, 3, 4, 5)",
+   "MATRIX: required target apple_podcasts_video has NO_ROUTE (no driver: podcast-upload-status.json shows 0 Apple uploads; Apple Podcasts Connect signed out in Studio Chrome at the 2026-12-07 1:10 PM ET check)",
+   "MATRIX: required target spotify_podcast_video has NO_ROUTE (no driver: podcast-upload-status.json shows 0 Spotify uploads; Spotify for Creators signed out in Studio Chrome at the 2026-12-07 1:10 PM ET check)",
+   "MATRIX: required target youtube_short has NO_ROUTE (no driver: 0 public Shorts in the ledger; every YouTube render is 16:9 (SOP §11); the only Short (memo 160, iPFrPcluyJ8) was superseded and kept Private)",
+   "MATRIX: required target instagram_2 has NO_ROUTE (stale: last post Nov 26, 2026 2:10 PM ET (Mini AGNG results.jsonl, vm130); no post in the Studio audit ledger since; codex_chrome adapter on the Mini is configured but unverified)",
+   "MATRIX: required target threads has NO_ROUTE (stale: last post Nov 26, 2026 3:48 PM ET (Mini AGNG results.jsonl, vm158); no post in the Studio audit ledger since; codex_chrome adapter on the Mini is configured but unverified)"
+  ],
+  "dry_run": true
+ }
+}
