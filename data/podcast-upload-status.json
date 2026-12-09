@@ -1112,6 +1112,16 @@
       "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1Reee535Xs3syCqFFyQtwR",
       "sha256": "",
       "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 110,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-09T14:17:10Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2Crf4U1rE3bxW0j9vpMLzq",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
      }
     ],
     "go_from_edgar": true
