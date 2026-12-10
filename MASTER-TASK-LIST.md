@@ -79,3 +79,20 @@ The next memo is **1, The Metrics Of Brené Brown**. Fourteen of the 25 memos no
 | Next publishing action | Edgar completes the Apple Podcasts Connect sign-in and approves the audio-only change in the designated posting session. That session must verify its Shorts route, publish eligible missing versions, and record their public links and playback results. |
 
 [Private handoff with each memo’s files and receipts](</Users/edgardelacruz/tmp/vm-posts/shorts-window-20261210/Posting handoff.md>)
+
+### December 10 public playback follow-up
+
+**Memo 1 has four shortened releases.** Public playback on Facebook, @pure_atheologist and regular YouTube stops near 2:59. Waveform checks matched those uploads to the opening of the 3:18.677 original, which has speech through 3:16. Spotify’s public player reports 2:59.002 and its publisher source is also cut short. The four full-length corrections are staged privately with distinct photos and every original audio packet. The originals remain public. Edgar’s decision on issuing additional corrections is pending. Personal Instagram and Threads already play the closing words.
+
+| Account | What the receipts establish |
+|---|---|
+| Facebook | Both tracks played to the end for all 25 window reels and the December 10 checkpoint, memo 256. The one substantial runtime shortfall was memo 1. [Memo 256](https://www.facebook.com/reel/1762877888730324) |
+| Instagram @pure_atheologist | All 25 window reels and checkpoint 235 played through. Memo 1 was the only substantially shortened recording. |
+| Instagram @edgar.dela.cruz | The 25 window reels and six additional reels for 114–118 and 210 all played through. The 25 window audio tracks are within 0.21 seconds of their originals. [Memo 210](https://www.instagram.com/reel/DgkyolmSwTi/) |
+| Threads | Both tracks played through for all 25 videos. All audio runtimes are within 0.116 seconds of the catalog. Checkpoint 158 has verifiable caption text, but the public embed did not offer its media. |
+| Bluesky | Both tracks played through for 24 of the 25 window posts and checkpoint 246. The remaining memo, 1, has unavailable media and an existing no-repost decision. |
+| X and Truth Social | X confirmed the author and post ID for 25 window posts and checkpoint 239 via its public embed. Their video playback remains unverified. Truth Social returned generic pages for 1 and 171 and HTTP 403 on its public status lookup. The recorded Truth Social receipts remain playback-unverified. |
+| Spotify | All 155 public episode IDs and memo numbers matched the publisher receipts. Spotify reports video for each, and 154 runtimes match the catalog within one second. The one exception is memo 1. This was public player metadata. |
+| YouTube Shorts | On the same channel and Chrome profile, a separate CERG chat published *The Last Ferry* through native YouTube Studio at 2:52 p.m. and verified it at 2:55 p.m. The Voice Memos posting session can use that workflow for its own route check. The CERG Short has its own series and receipt. [Live Short](https://www.youtube.com/shorts/CDApIqhOSp8) |
+
+Live posting still waits for Apple sign-in, approval of the Apple audio-only change in the assigned posting session, and that session’s Shorts route check. No new Voice Memo was published in this follow-up.
