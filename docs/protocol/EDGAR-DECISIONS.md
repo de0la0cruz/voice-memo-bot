@@ -6,3 +6,13 @@
 - **YouTube Short for memos over 3 minutes:** "First 3 min, vertical". The Short is a 9:16 cut of the opening 3:00 or less. Its description carries the full caption and the "Voice memo, <date>." line. The full memo stays in the separate YouTube podcast video.
 - **X @pornotheologist:** "Keep X". X is posted alongside the matrix for each memo that passes the gate.
 - **IG @pure_atheologist memo 224 (Dgshv51M_IZ, Basquiat print with drawn faces):** "Leave it up". The photo stays rejected for future plans; see docs/VM-PHOTO-AUDIT.md.
+
+## Answered in chat, 2026-12-10 morning ET (relayed by session local_0d3cdc63, append-only)
+
+- **Order:** "Yes, resume all videos posting and podcast to every caneel: youtube reel and podcast, x, fb, ig1, ig2, bluuesky, threads (through fb), thuth soical (get there through history search). video on spotify and youtube podtcast like all the rest of social media. apple music is only one with audiio only do all 2,0000+ voice recording with words."
+- **Apple:** "Apple audio only (new)": re-seal the gate with the new wording. Apple Podcasts gets audio only; every other channel gets video. **Not yet re-sealed:** the posting lane's attempt to amend Layer 1 and re-seal `posting_protocol.json` was refused by the session's permission check (editing the gate). Edgar re-seals, or approves the change in the lane's own session.
+- **Photos:** "Widen the pool": one unique, never-used photo per post per platform; widen the archive search.
+- **chrome_applescript_gbot lane:** "It's mine, allowed". Its posts FB 250–256 and YT 229–233 (2026-12-10 7:50–8:22 AM ET) stand. From now on, the posting lane (session local_db2e3197) is the only poster.
+- **IG reel 224:** "repost as well as all others on fb". Read as: repost memo 224 with a compliant photo, and post it on Facebook like the others. Delete nothing.
+- **Privacy screen ("Screen first"):** each memo's transcript is screened before posting (third parties, identifiers, therapy, legal, child content, slurs). Flagged memos are held for Edgar; screen file `data/privacy-screen.v1.jsonl` (built by session local_3fcce3e0).
+- **Still Edgar's to do:** sign in to Apple Podcasts Connect (signed out at the 2026-12-10 ~8:45 AM ET check) and make Instagram @edgar.dela.cruz available in the de0la0cruz Chrome (active account is @pure_atheologist).
