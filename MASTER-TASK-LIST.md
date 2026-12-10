@@ -63,3 +63,19 @@ Resume by filling gaps in existing memos. Memo 1, *The Metrics Of Brené Brown*,
 Latest posting receipts include X 239, Facebook 256, Instagram @pure_atheologist 235, Bluesky 246, Truth Social 171, and regular YouTube 233. These are per-account checkpoints. Some higher-numbered memos were published out of sequence.
 
 [Podcast receipts](data/podcast-upload-status.json) · [Posting decisions](docs/protocol/EDGAR-DECISIONS.md) · [Posting audit](data/vm-posting-audit.jsonl)
+
+### December 10 afternoon handoff
+
+The next memo is **1, The Metrics Of Brené Brown**. Fourteen of the 25 memos now have both a verified full-length Apple MP3 and a verified, captioned YouTube Short. The 14 are **1–5, 8, 10, 11, 15, 17–19, 25 and 26**. Each Short has its own reviewed photograph. The window’s private handoff includes 225 existing post links across nine destinations. No new public post was made during this preparation.
+
+| Item | Verified state |
+|---|---|
+| Holds within the window | The initial transcript screen held 12, 21, 22 and 23. Context review added 9, 13, 14, 20 and 24 for owner privacy review. Memo 6 has an uncertain opening word. In memo 7 the audio does not support the repeated transcript. These eleven stay out of publication. Memo 16 remains on its separate global hold. |
+| Personal Instagram | Six reel links matched the dated captions for 114–118 and 210 on @edgar.dela.cruz. The December 5 reel for 210 advances the known account history. These six receipts still lack playback verification. [Memo 210](https://www.instagram.com/reel/DgkyolmSwTi/) |
+| Threads and Spotify checkpoints | The last dated Threads posting entry is memo 158 on November 26. Threads also has older out-of-sequence receipts for 252 and 254. Spotify’s most recent reconciled upload was episode 155, memo 254, on December 10 at 3:44 a.m. Eastern. |
+| YouTube | All 25 existing regular videos on @Daidalos_Zeus played through with audio. Both tracks matched the catalog runtime within 0.174 seconds for 24 of them. Memo 1 ends at 179.044 seconds. Comparing its public audio to the original confirmed that the last 19.6 seconds, including speech, are missing. No title among the channel’s 262 public Shorts matched this window. The publishing session still needs to check drafts and scheduled uploads. |
+| Bluesky and Spotify | Twenty of 21 Bluesky streams checked played through. Memo 1 still has an unavailable stream and a standing no-repost decision. Of the 155 local source videos behind the Spotify receipts, 154 match the catalog runtime within one second. The exception is memo 1. |
+| Memo 1 podcast correction | Two private video files, one each for Spotify and regular YouTube, restore the full 198.677 seconds with distinct reviewed photos. Both match all original audio packets. All 53 caption cues were checked, including the closing words at 3:14.72. The existing versions remain public. Edgar’s decision on issuing clearly labeled corrections is pending. |
+| Next publishing action | Edgar completes the Apple Podcasts Connect sign-in and approves the audio-only change in the designated posting session. That session must verify its Shorts route, publish eligible missing versions, and record their public links and playback results. |
+
+[Private handoff with each memo’s files and receipts](</Users/edgardelacruz/tmp/vm-posts/shorts-window-20261210/Posting handoff.md>)
