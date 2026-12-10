@@ -9,3 +9,4 @@ Findings from audits of posted photos. Nothing is deleted or edited here. Removi
   - **Live since:** 2026-12-08 about 12:20 PM ET.
   - **Action:** the photo is rejected from all future plans. The post is left as is, pending Edgar's decision.
   - **Precedent:** `614EE0A2`, rejected 2026-12-07 for a drawn face.
+  - **Edgar's decision, 2026-12-09 late evening ET:** "Leave it up". The post stays; no replacement.
