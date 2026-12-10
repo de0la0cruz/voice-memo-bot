@@ -47,3 +47,19 @@ Dated 2026-12-03 (America/Detroit). Write-forward lane list. This document does 
 | VMB-YT-03 | YouTube descriptions over 5,000 characters lost their date line | Fixed 2026-12-07. Only the body is cut; "Voice memo, <date>." is kept. | Memo 200 is live with its date. |
 | VMB-IG-02 | Instagram @edgar.dela.cruz posting | Blocked on Edgar, who must sign in. Agents never type passwords. | — |
 | VMB-YT-174 | YouTube 174 draft that reused a picture | Stays an unpublished draft. Agents never delete it. | SOP §11. |
+
+## Voice Memos critical path · December 10, 2026
+
+Resume by filling gaps in existing memos. Memo 1, *The Metrics Of Brené Brown*, is first. The current selection window contains 25 memos. Twenty-one passed the transcript screen, and memos 12, 21, 22, and 23 are on hold.
+
+| Work | Current state |
+|---|---|
+| Reconcile Spotify before another upload | All 155 memo numbers and episode IDs in the publisher receipts matched videos marked Published in the Edgar’s Life creator dashboard. The main podcast ledger now includes all 155. Episodes 1–155 span memo numbers 1–254. |
+| Prepare Apple audio | The Studio has 21 full-length MP3s in the private Apple direct-upload folder. The files passed full decoding and match the SHA-256 values in the selection-window manifest. |
+| Prepare the first YouTube Short | Memo 1 has a local 1080 × 1920, 3:00 export from the opening of the catalog recording, with timed captions and a full dated description. The separate YouTube podcast video already has a receipt. |
+| Resume publishing | Apple Podcasts Connect requested sign-in in Edgar’s Chrome profile today. The assigned posting session still needs approval for the audio-only Apple update and a verified Shorts upload route. The live posting check for memo 1 still blocks on Apple and Shorts after the Spotify reconciliation. |
+| Preserve existing posts | Memo 1 already has two Bluesky posts with unavailable video streams. The existing decision holds both against reposting. Spotify lists 2:59 for memo 1. The catalog recording runs 3:18.677, and the older local feed cut omits closing speech. The full recording supplied the Apple MP3 and the Short excerpt. |
+
+Latest posting receipts include X 239, Facebook 256, Instagram @pure_atheologist 235, Bluesky 246, Truth Social 171, and regular YouTube 233. These are per-account checkpoints. Some higher-numbered memos were published out of sequence.
+
+[Podcast receipts](data/podcast-upload-status.json) · [Posting decisions](docs/protocol/EDGAR-DECISIONS.md) · [Posting audit](data/vm-posting-audit.jsonl)
