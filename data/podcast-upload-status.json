@@ -1312,6 +1312,266 @@
       "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5kPKHKrW2qC5ZKicUXYuWI",
       "sha256": "",
       "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 130,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T07:45:25Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/34c5tb3OOpraKmCRiM2rAA",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 131,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T07:47:09Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/455X4EZvKb1Yaxry0y9Tmx",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 132,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T07:52:51Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5CGYfYLXc6J8GqIcgOsNW2",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 133,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T07:54:48Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1j4b0sBvIFFl33tsBQEQKK",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 134,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T07:56:21Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7lhWXQRA931ETYbtidUXp9",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 135,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T07:57:41Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/0k1ngBfQJxfsZSVgnxHyv4",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 136,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T07:58:39Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1Mfw0CXQ5uhm0XJ6gyUuXV",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 137,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:00:50Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7AW5FdNF8IClBPkB2577Be",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 138,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:07:21Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3ghsepN6ia41dffuYOPDqI",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 139,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:09:09Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3P3vshdTt4nqrkoah84vaA",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 140,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:10:15Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3Su3TtTT2TWGfQs7n3BiEW",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 141,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:11:16Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5vCzB3UNvL9DkUgLUdNcrP",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 142,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:12:33Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/08QIE0tyAuKZtGcX78wjWE",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 143,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:14:01Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5NIneVkhTwExhrmgtFpzO1",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 144,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:21:50Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6yyg6uQnKprrl8cP8W53HL",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 145,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:22:50Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6GFovwq6zhDjADtPlX7HRE",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 146,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:24:40Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5eaGHpBKpjDuLg0r2NkKzJ",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 147,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:25:50Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5LTNxxx4y7GmvYOEBUD9hd",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 148,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:27:01Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2GNuOJXaFxiCgg1p5MmVHU",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 149,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:32:02Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6tgqNQ0rVwLi1VHqxc4Ors",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 150,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:33:01Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2fuIKdnN4yhQrJq8z3hysc",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 151,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:34:27Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/4UeG0i0rwlFmsDdrvdHJzq",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 152,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:36:11Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/35uRk5ZRgtFzCuy3zamP1v",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 153,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:37:36Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/67xIgYP6lNosavUbVau7sU",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 154,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:42:32Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/0ZM3258fVyKwO8MXdEchSP",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 155,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10T08:44:10Z",
+      "url_or_id": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/20UEEMJmT9tjdCdwzdgiVK",
+      "sha256": "",
+      "go_reference": "go_log 2026-12-07 1:44 PM ET"
      }
     ],
     "go_from_edgar": true
