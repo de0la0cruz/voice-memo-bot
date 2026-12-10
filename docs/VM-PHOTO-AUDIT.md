@@ -15,3 +15,7 @@ Findings from audits of posted photos. Nothing is deleted or edited here. Removi
   - **YT 228:** an unpublished Studio **Draft** titled "vm228 youtube fresh", 3:44 long. Finish this draft with title.txt ("Detroit Medical Center — Voice Memo 228") and desc.txt. Never re-upload it.
   - **FB 249:** never posted.
   - **Both are held:** the protocol gate BLOCKs memos 228 and 249 (outside the selection window, ranked #215 and #232), so neither is finished or posted until they come into the window.
+- **Update, 2026-12-10 8:40 AM ET:** both were posted by the "Resume voice-memo posting to all channels" lane:
+  - **FB 249**, 7:42 AM: https://www.facebook.com/reel/1097043940062958
+  - **YT 228**, 7:44 AM, by finishing the draft with no re-upload: https://youtu.be/QZXuJUwMdY8
+  - **Gate log:** data/protocol-gate.jsonl has no PASS for these or for that lane's other 12-10 posts (FB 250–256, YT 229–233). The gate logged BLOCK, outside the selection window. Some gaps were under SOP §13 spacing: FB 7:56→8:00 and YT 7:53→7:58. Flagged to Edgar and to that lane.
