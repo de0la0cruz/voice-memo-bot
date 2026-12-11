@@ -30,3 +30,10 @@
 - **Already-posted memos that the privacy screen would hold:** asked "Should the 32 already-posted memos that the screen would hold stay up, or come down?", Edgar answered **"Leave them up"**. Nothing is taken down; those posts stand. The screen (`data/privacy-screen.v2.jsonl`) still applies to everything not yet posted.
   - Count note: the question said 32. On 2026-12-11 7:28 AM ET the audit ledger shows 36 posted memos with a HOLD row (12, 21, 22, 23, 30, 31, 42, 44, 48, 53, 55, 56, 67, 100, 115, 116, 120, 140, 157, 161, 165, 170, 172, 174, 190, 199, 200, 203, 204, 205, 228, 246, 247, 248, 252, 255). Any HOLD memo first posted after Edgar's answer is not covered by it.
 - **Open conflict for Edgar (not resolved here):** the 2026-12-11 section above records "Video all three" for Apple with no re-seal, while commit eb72355 (same minute) re-sealed the gate at v1.1.0 with Apple audio only (MP3). The two cannot both hold.
+
+## Answered in chat, 2026-12-11 morning ET (relayed by session local_0d3cdc63, append-only)
+
+- **The 11 screen-held gbot posts** (YouTube 246; Spotify 161, 165, 172, 174, 190, 199, 200, 203, 204, 228): **"Leave them up"**. Nothing is taken down.
+- **gbot lane from now on:** **"Stop gbot (Recommended)"**. Only the posting lane (session local_db2e3197) posts, and only memos the privacy screen marks CLEAN. Session local_0d3cdc63 is locating the gbot process; the posting lane does not stop it without Edgar's word in its own session.
+- **Apple format: NOT answered.** The video/audio conflict recorded above stands. Nothing is posted to Apple until Edgar settles it.
+- **Open, awaiting Edgar's confirmation in the posting lane's session:** a second relay (session local_3962df7b, 7:29 AM ET) reports "Take both down" for memo 255 on Facebook and memo 228 on YouTube and Instagram. It arrived within minutes of "Leave them up" for the already-posted held memos. No post has been hidden or removed.
