@@ -1,0 +1,5156 @@
+{
+ "schema": "voice-memo-bot.podcast-slot-audit/v1",
+ "created_et": "2026-12-10 07:44 PM ET",
+ "by": "GbotV1 · Voice (executor), read-only audit, write-forward new file",
+ "order": "Edgar, Dec 10 2026 7:41 PM ET, own words in GbotV1 chat: \"Video all three\" = Apple Podcasts video, Spotify video, YouTube @Daidalos_Zeus Short + podcast video, one memo at a time, fill only missing slots; memo 1 set aside.",
+ "sources": {
+  "social_ledger": "data/vm-posting-audit.jsonl (2200 rows at audit time)",
+  "podcast_log": "data/podcast-upload-status.json",
+  "youtube_podcast_feed": "https://de0la0cruz.github.io/edgars-life-feed/feed-video.xml (fetched at audit time, sha256 75bb20139e3d29f946e6eb5525d18daa3d105b33cd93e1598392ff9ee2add99c, 155 items)",
+  "privacy_screen": "data/privacy-screen.v2.jsonl (untracked, lexical; advisory column only)"
+ },
+ "slot_rules": {
+  "spotify_video": "Edgar's Life on Spotify for Creators (show 0B5nj9Hxzdt25swEY6RskV); from podcast-upload-status spotify uploads (155; public metadata re-checked 2026-12-10 2:33 PM ET).",
+  "youtube_podcast_video": "Edgar's Life RSS-fed podcast in YouTube Studio; the 155 RSS-imported episode videos (ledger rows \"ledger gap closed\", same memo set as feed-video.xml). Regular 16:9 memo uploads for 159+ are NOT in the podcast. Podcast playlist visibility was Private on 2026-12-07 and is unverified since.",
+  "youtube_short": "A public vertical Short for the memo. None recorded. The only Short in the ledger (memo 160, youtube.com/shorts/iPFrPcluyJ8) is Private/superseded and does not count. Local unpublished Shorts exist for memos 2-5, 8, 10, 11, 15, 17-19, 25, 26 in ~/tmp/vm-posts/shorts-window-20261210/outputs.",
+  "apple_video": "No Edgar's Life show on Apple Podcasts on record; AntiGod NotGod Rhizombics (6842717667) is a different show and is excluded."
+ },
+ "summary": {
+  "posted_memos": 241,
+  "missing_slots_all_posted": {
+   "apple_video": 241,
+   "youtube_short": 241,
+   "spotify_video": 86,
+   "youtube_podcast_video": 86
+  },
+  "missing_slots_eligible_this_run": {
+   "apple_video": 226,
+   "youtube_short": 226,
+   "spotify_video": 79,
+   "youtube_podcast_video": 79
+  },
+  "eligible_memos": 226,
+  "held_or_set_aside": [
+   1,
+   6,
+   7,
+   9,
+   13,
+   14,
+   20,
+   24,
+   166,
+   169,
+   170,
+   180,
+   187,
+   202,
+   205
+  ]
+ },
+ "memos": [
+  {
+   "memo": 1,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3ewA0vKkeiqBD5JDrrFwtM",
+    "youtube_podcast_video": "https://youtu.be/wVuAw_utolY",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "memo 1 set aside by Edgar (truncated uploads; separate decision)",
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 2,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3o2aKIPnIupuhnumEtgJBb",
+    "youtube_podcast_video": "https://youtu.be/Crq_GJbfMo8",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 3,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3WgIFwZRQ6ij4Hw1jVgiCt",
+    "youtube_podcast_video": "https://youtu.be/9eUFSnJ0jAY",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 4,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1MH6CCZFtBrDY9upczsdyR",
+    "youtube_podcast_video": "https://youtu.be/KQN_T-pzS3o",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 5,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2sfm65kVzA9GBvj71EjeDL",
+    "youtube_podcast_video": "https://youtu.be/S5cwL5qZ1G4",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 6,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7rFbDEZMsBBTnWNUWWLi9u",
+    "youtube_podcast_video": "https://youtu.be/YZ-NjM3-iQU",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold released via relay 2026-12-10 06:54 PM ET (ledger row written by GbotAR0 relaying Edgar's call; not yet confirmed in Edgar's own words in the GbotV1 chat)",
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 7,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/4oZ9GhjS88djEOIcyEZ5s4",
+    "youtube_podcast_video": "https://youtu.be/3XDS6tO1hjw",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold released via relay 2026-12-10 06:54 PM ET (ledger row written by GbotAR0 relaying Edgar's call; not yet confirmed in Edgar's own words in the GbotV1 chat)",
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 8,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/4mulXaRee7tVkRLRtsRRxb",
+    "youtube_podcast_video": "https://youtu.be/zWgu19UiBSE",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 9,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/07GcNHwKmbRm0hIXWqHm1g",
+    "youtube_podcast_video": "https://youtu.be/Q8pdRcP2oC0",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold released via relay 2026-12-10 06:54 PM ET (ledger row written by GbotAR0 relaying Edgar's call; not yet confirmed in Edgar's own words in the GbotV1 chat)",
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 10,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1TayadJuE4VvtZRtZVpged",
+    "youtube_podcast_video": "https://youtu.be/-U1QwrafNaI",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 11,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7dLMfJLy5f9HNVUJx7eFP6",
+    "youtube_podcast_video": "https://youtu.be/kiXbfrlxYsk",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 12,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1qkJH06LAJ83TwtS9yWmxT",
+    "youtube_podcast_video": "https://youtu.be/9zlVkIu1EMM",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 13,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/4zV8ivru8yDpAPQyTkZzo4",
+    "youtube_podcast_video": "https://youtu.be/9TBjYOxGL0M",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold released via relay 2026-12-10 06:54 PM ET (ledger row written by GbotAR0 relaying Edgar's call; not yet confirmed in Edgar's own words in the GbotV1 chat)",
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 14,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5jpUTaN1OKAPXd9EbflQAJ",
+    "youtube_podcast_video": "https://youtu.be/ViH3NNcq6o4",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold released via relay 2026-12-10 06:54 PM ET (ledger row written by GbotAR0 relaying Edgar's call; not yet confirmed in Edgar's own words in the GbotV1 chat)",
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 15,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1EFB8tlq07aeOis0AA9tnL",
+    "youtube_podcast_video": "https://youtu.be/Lbp2q1GIP8I",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 17,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/25qwla9E8Zv2kMrCMVeiP6",
+    "youtube_podcast_video": "https://youtu.be/cIZAMLNkFLY",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 18,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/0Y6pP4R7RPCvBz6jGnYyLm",
+    "youtube_podcast_video": "https://youtu.be/se6nrA-rBg0",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 19,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1cPbhrxs676MZ8w5ghgYOq",
+    "youtube_podcast_video": "https://youtu.be/4xFsJ-gYD2s",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 20,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5rCN8wUfpQm6W7tfw6HNDF",
+    "youtube_podcast_video": "https://youtu.be/vzQO_ccL40k",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold released via relay 2026-12-10 06:54 PM ET (ledger row written by GbotAR0 relaying Edgar's call; not yet confirmed in Edgar's own words in the GbotV1 chat)",
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 21,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3UNd0h1wGLrOPpRsAeGX9D",
+    "youtube_podcast_video": "https://youtu.be/tWiYLy9Y3OQ",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 22,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6Boi6FWlUO6dO01HUabQKO",
+    "youtube_podcast_video": "https://youtu.be/cj489q7X4L4",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 23,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7GoygcuQlsNoBVMk5AG3UY",
+    "youtube_podcast_video": "https://youtu.be/g7uIw9P-xSU",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 24,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5AoE3Dl7tlrztea5qLCQAT",
+    "youtube_podcast_video": "https://youtu.be/oicv3Qf4lvs",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold released via relay 2026-12-10 06:54 PM ET (ledger row written by GbotAR0 relaying Edgar's call; not yet confirmed in Edgar's own words in the GbotV1 chat)",
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 25,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/74mP8ikBczsQ0yXaMRiHVc",
+    "youtube_podcast_video": "https://youtu.be/-CHBKyowEOo",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 26,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3j7KhmrZDLsz1fLaj3gzvC",
+    "youtube_podcast_video": "https://youtu.be/yWhEjVe8zUE",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 27,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/30FJu7iMDnsGIdccoDAk2H",
+    "youtube_podcast_video": "https://youtu.be/fyNVAvAvc6E",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 28,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/05Q0wRDTB0jszxr87UxRHG",
+    "youtube_podcast_video": "https://youtu.be/ReHfKuG3S6k",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 29,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6G4aoRk7EAkZjtUrwJ5wJH",
+    "youtube_podcast_video": "https://youtu.be/CMPQFff0jsA",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 30,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/62GcSGdT9SjEgAL7OcM9zA",
+    "youtube_podcast_video": "https://youtu.be/dyBz0j9LWgc",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 31,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5PzLpw4D0jNtacnr6bIp91",
+    "youtube_podcast_video": "https://youtu.be/55vDXYZcRYo",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 32,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7kWkBiQlxwIa3ZYITbvIGJ",
+    "youtube_podcast_video": "https://youtu.be/aNd9PnoMWOE",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 33,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/49jexa50i0VSMh4lWG52tt",
+    "youtube_podcast_video": "https://youtu.be/4MDJEsOjb6I",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 34,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/4w3CaBokw6EBqmKKLtXleB",
+    "youtube_podcast_video": "https://youtu.be/8AV_tmUC0o0",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 35,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2r1pOV7UorxfsJrqi7y1Nh",
+    "youtube_podcast_video": "https://youtu.be/SJ7UzDDP6l4",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 36,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/73mjetHydQpdSnXKVKCV4H",
+    "youtube_podcast_video": "https://youtu.be/RLqpBUhFjus",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 37,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7gHwL6kIYb4XovWIYPuJVe",
+    "youtube_podcast_video": "https://youtu.be/Gs7wJswlK3I",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 38,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/0brCLsrNZxtGyykuB1Hrho",
+    "youtube_podcast_video": "https://youtu.be/KNajBub1SNg",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 39,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/42yfhTubnU3nXYSetGdzVt",
+    "youtube_podcast_video": "https://youtu.be/oRVj0CrEXLs",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 40,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3Gqapa5Y2O4PSeve7m2WDO",
+    "youtube_podcast_video": "https://youtu.be/6u5XCOc3nkQ",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 41,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7enQdALG7ERGGflkpYjqwY",
+    "youtube_podcast_video": "https://youtu.be/7CtKsxV7z8o",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 42,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6veurFQjwehrULeuccn3cV",
+    "youtube_podcast_video": "https://youtu.be/FoBynYVFDws",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 43,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1CYjionBwkQqaXyhCyeBv0",
+    "youtube_podcast_video": "https://youtu.be/bruz-UXghk0",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 44,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6umtBNZd0iNkv4QffnEZAF",
+    "youtube_podcast_video": "https://youtu.be/X-Wu8U3sJuU",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 45,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5brfEtpHijkrNXnGzjqkne",
+    "youtube_podcast_video": "https://youtu.be/MgteWxQKrRs",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 46,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/35hTb8qd43sSjvNdEozxnT",
+    "youtube_podcast_video": "https://youtu.be/ENc_FsBscIo",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 47,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1T8Twlavk6mPIFTidhvrZG",
+    "youtube_podcast_video": "https://youtu.be/G9_9ah8yC_4",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 48,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7mHHLXrOjfqF6008I76iK0",
+    "youtube_podcast_video": "https://youtu.be/5H8tzNfkw-g",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 49,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7rTaBWfSJO8bl4FYeB3QxS",
+    "youtube_podcast_video": "https://youtu.be/h7_sOfoZTyw",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 50,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/4feuAXV78NnoBT61GwvlYp",
+    "youtube_podcast_video": "https://youtu.be/Kg0UA0AqQIE",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 51,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/31g2YJks07CFtd8nzMsejO",
+    "youtube_podcast_video": "https://youtu.be/yvcV9vAJsQA",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 52,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2MoWQchcCMjb6nYLOeTRcj",
+    "youtube_podcast_video": "https://youtu.be/MzneNH4Pkog",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 53,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2A9cmkN9BYOiSoZi0uzfr0",
+    "youtube_podcast_video": "https://youtu.be/BLdRg9G8FFk",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 54,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/4Sf9dCEZlIiFXCvGXWdjZd",
+    "youtube_podcast_video": "https://youtu.be/_I65HtA0WbQ",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 55,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1NjDDoagaVjt0jcXRK59sY",
+    "youtube_podcast_video": "https://youtu.be/Jy2pPl7gvag",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 56,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1R3GaudlVTydCnLPlrjgEb",
+    "youtube_podcast_video": "https://youtu.be/o6iRttnlChY",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 57,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6qc3cpsErXfyuZpSG0hAAo",
+    "youtube_podcast_video": "https://youtu.be/AJWs6fBUhoM",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 58,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7IWqJlk2DzfUHfm4MeVWWr",
+    "youtube_podcast_video": "https://youtu.be/WgF_wtsSnrc",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 59,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7FQwEmms0IpAb5WjFhbH0e",
+    "youtube_podcast_video": "https://youtu.be/_IOFiPmCIuQ",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 60,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1N47IVGIAP5olL3SUAoUEi",
+    "youtube_podcast_video": "https://youtu.be/rZDyeoUKOyE",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 61,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7w3wAdCm7IOygCmZiduqVn",
+    "youtube_podcast_video": "https://youtu.be/ijIVO1u5m0g",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 62,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/4XL7PFTOvk21idRDZl7d5K",
+    "youtube_podcast_video": "https://youtu.be/3cshmKeQmuk",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 63,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/616Y3O9Niurz6vlbsqIl4i",
+    "youtube_podcast_video": "https://youtu.be/H6SUAPUQJQc",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 64,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/37msDdens2dlxD3jKpVpcS",
+    "youtube_podcast_video": "https://youtu.be/_n47LG8CyyU",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 65,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1sUQLMgAgjXzP4jk1xVUDO",
+    "youtube_podcast_video": "https://youtu.be/ljxEy-ZFfXk",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 66,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3jbobhMLz9mRYH3g2rMMAM",
+    "youtube_podcast_video": "https://youtu.be/EZ5QU95sGaA",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 67,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6uCmJk0U6SED7RxpdCa5I3",
+    "youtube_podcast_video": "https://youtu.be/xPxpa3-4bZQ",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 68,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/4f87A07Dr5oUxaULjXoSFQ",
+    "youtube_podcast_video": "https://youtu.be/2pvhAalrYyk",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 69,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/35B9s949VikXLH6QMoatMw",
+    "youtube_podcast_video": "https://youtu.be/KRFwyndbVz4",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 70,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5WbgdCv2uCT3rVE4TwPQNJ",
+    "youtube_podcast_video": "https://youtu.be/xneku7EihSQ",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 71,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/0Tp9hMevJBmzKBrBOVjPjk",
+    "youtube_podcast_video": "https://youtu.be/nu3obeuy1HM",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 72,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/517efxDHMq7pRqvzaP9Q5F",
+    "youtube_podcast_video": "https://youtu.be/cgQt7j6G4Tc",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 73,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7fMs1gEXgiCMtiR8yRqJiC",
+    "youtube_podcast_video": "https://youtu.be/0dHYntyLhdY",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 74,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3SYCRnTsNw9cPKb9jmlyol",
+    "youtube_podcast_video": "https://youtu.be/jR9FfaiWKYs",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 75,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/0Ni1a66fXV2waGSdbgBEmF",
+    "youtube_podcast_video": "https://youtu.be/3IDobn0c6CM",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 76,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/10lXNje3NBqHvFbqHWqlXz",
+    "youtube_podcast_video": "https://youtu.be/0zc0blaYHZQ",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 77,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/43l2aWa1wJOsVnMnHfvICW",
+    "youtube_podcast_video": "https://youtu.be/uZE87acgg6M",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 78,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/37vSfU2vDFw20BWnPQNSTW",
+    "youtube_podcast_video": "https://youtu.be/hk2fz5pXXHg",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 79,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1WWD6MZURs5NB8gbIvAyNZ",
+    "youtube_podcast_video": "https://youtu.be/G_1Hm_QcTm4",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 80,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2jQcRPJlFw7xb98AeJrpG1",
+    "youtube_podcast_video": "https://youtu.be/XXRrIsaq2Lk",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 81,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7x5OriUrqJccmexgUYnevl",
+    "youtube_podcast_video": "https://youtu.be/6bzKe9CcKDA",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 82,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2xQb0c1WdzaOwAYzyKVS8X",
+    "youtube_podcast_video": "https://youtu.be/o5vgJcKZaDo",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 83,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1x0HPsdSFsI6bWLb0IAPJN",
+    "youtube_podcast_video": "https://youtu.be/u0JeGvbqjxk",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 84,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3FumRl0BKfqqy3RdIwFlsO",
+    "youtube_podcast_video": "https://youtu.be/zpYrzoOrn6k",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 85,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6UgxHisuQVEoWV9w4jvpe7",
+    "youtube_podcast_video": "https://youtu.be/3hdcIYynp6o",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 86,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5thd5T6xrHeK5ADJWkJVxr",
+    "youtube_podcast_video": "https://youtu.be/n2_OegN4U7Y",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 87,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7G3U2sSKYbuaGfsPkcVHxc",
+    "youtube_podcast_video": "https://youtu.be/9WKVRTsusxI",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 88,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6AinMvS0XZMWsGGSUvYl8R",
+    "youtube_podcast_video": "https://youtu.be/C2VgefF3zMo",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 89,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/44RpSENlrT2zstf4EiXHw5",
+    "youtube_podcast_video": "https://youtu.be/ak4lwTuWOVQ",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 90,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/0jRlcY8gZJWj31uWZL7fnp",
+    "youtube_podcast_video": "https://youtu.be/uzsUkqvk6BE",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 92,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1MJ4vnRT9OLiwDVnURNyNG",
+    "youtube_podcast_video": "https://youtu.be/KR2i09-6bUc",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 93,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5SlDF94w9s8ew2LzB3UNeC",
+    "youtube_podcast_video": "https://youtu.be/1QKHPnrRJUc",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 94,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1ZcwozZCGKEmS2Fpl3tgHp",
+    "youtube_podcast_video": "https://youtu.be/Zdof9tZJ7L0",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 95,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/4IQcTCPneMJqvmZMjXbGWL",
+    "youtube_podcast_video": "https://youtu.be/TrBmfbD4qVE",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 96,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1ZrxlmuB9o03ZcTER04lpW",
+    "youtube_podcast_video": "https://youtu.be/pMsqoQqdhmY",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 97,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/21JI0DGGgta00DL5GePrRc",
+    "youtube_podcast_video": "https://youtu.be/2SXLR-fBuSE",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 98,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6wMTaE05eXgbjvYzv677tT",
+    "youtube_podcast_video": "https://youtu.be/qDxePMUYGBo",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 100,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1bofuz4YidZRAD8Qw1imTR",
+    "youtube_podcast_video": "https://youtu.be/-XbQg_3-4RQ",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 101,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3qCf3bdYjn58jTDgw1QjQS",
+    "youtube_podcast_video": "https://youtu.be/KcTNZ4et01A",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 102,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1k2DLUkNFTg4oT3cTkfjOY",
+    "youtube_podcast_video": "https://youtu.be/AhNPogF_N4s",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 103,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/0EZY3ji0ZeJEESHhEwy2B4",
+    "youtube_podcast_video": "https://youtu.be/p8ZiBhqQBMI",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 104,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3PJh0P3F5bsxNA8eJG51MQ",
+    "youtube_podcast_video": "https://youtu.be/26aVUZ77YrE",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 105,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/136jZPaA99j71mCjafcAX8",
+    "youtube_podcast_video": "https://youtu.be/rE6K4RrPpog",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 106,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/501TApLUfMZeYn8TDLq35Q",
+    "youtube_podcast_video": "https://youtu.be/itLpeGx8WN8",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 107,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/0oEPqPPjISUkupCAJJinur",
+    "youtube_podcast_video": "https://youtu.be/nsU3BoFQWV8",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 108,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5Pvwcv5umsiS8WAyd7EcDI",
+    "youtube_podcast_video": "https://youtu.be/B4aFQaJrvVU",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 109,
+   "posted_platforms": [
+    "bluesky",
+    "truthsocial",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6QA8pwengPNOsDznZflUlH",
+    "youtube_podcast_video": "https://youtu.be/tKmhflSlKCM",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 110,
+   "posted_platforms": [
+    "bluesky",
+    "truthsocial",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/70rt8iuXu9oy798swEOBgr",
+    "youtube_podcast_video": "https://youtu.be/nr9Yfo5PBWo",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 111,
+   "posted_platforms": [
+    "bluesky",
+    "truthsocial",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/36V7nt1i7HESEYRwvfLY8w",
+    "youtube_podcast_video": "https://youtu.be/jOf0sTf4uTk",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 112,
+   "posted_platforms": [
+    "bluesky",
+    "truthsocial",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1Reee535Xs3syCqFFyQtwR",
+    "youtube_podcast_video": "https://youtu.be/AMa798IGW-8",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 113,
+   "posted_platforms": [
+    "bluesky",
+    "truthsocial",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2Crf4U1rE3bxW0j9vpMLzq",
+    "youtube_podcast_video": "https://youtu.be/uPbD709TsMo",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 114,
+   "posted_platforms": [
+    "bluesky",
+    "truthsocial",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5x8PopWY6yiN0BHE3ws8PH",
+    "youtube_podcast_video": "https://youtu.be/AUyYKDDMPNs",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 115,
+   "posted_platforms": [
+    "bluesky",
+    "truthsocial",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6K8vVSkEsR0ZIjxFdNQnNs",
+    "youtube_podcast_video": "https://youtu.be/X4SBc8UNDTU",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 116,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3iBOx9AJjzpu8B4AtAUQb3",
+    "youtube_podcast_video": "https://youtu.be/2Q5a-7mxqYo",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 117,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2WWvASbKMoSa5BWFIKWSiP",
+    "youtube_podcast_video": "https://youtu.be/ZHhdTCICk9w",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 118,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1cllheO1flCUzrioEn7z3U",
+    "youtube_podcast_video": "https://youtu.be/vA--drJ7ZPM",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 120,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6VjkpKTHZC3sxzpu2CvRey",
+    "youtube_podcast_video": "https://youtu.be/8gEJ8G7I46I",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 121,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2fluEM1n7MU1uqamoNDhJX",
+    "youtube_podcast_video": "https://youtu.be/8T1qif8zFFM",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 122,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7FyfiU9zQRMdFX2TSsMrkr",
+    "youtube_podcast_video": "https://youtu.be/NqKyWJ38uxg",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 123,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/4q9n4AkOEVZwU1jk6FE8pz",
+    "youtube_podcast_video": "https://youtu.be/32o2YSTUN1k",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 124,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/76EnDwcwfEV89WX4pQ1lrr",
+    "youtube_podcast_video": "https://youtu.be/LSsSPYKkRfM",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 125,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1rDQPk5BwN5jwazk343HO3",
+    "youtube_podcast_video": "https://youtu.be/cBMoaFLTwCA",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 126,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1diRskoaOOwJB7LAe4NTN1",
+    "youtube_podcast_video": "https://youtu.be/2uyVxd-f_GM",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 127,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/16CBIHgqtpwKKFHfjPnON9",
+    "youtube_podcast_video": "https://youtu.be/hCjAM4mDW6c",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 128,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3D0IJhwxiUNdci08OlaYm2",
+    "youtube_podcast_video": "https://youtu.be/Ac8jE1ruPBc",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 129,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1weZcsdNWTIqBQMpJK1WjW",
+    "youtube_podcast_video": "https://youtu.be/FYPlWvbwbwM",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 130,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/0GQ7bxZ6Z3wzIpKXn6lWEv",
+    "youtube_podcast_video": "https://youtu.be/RwvLi2ndslg",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 131,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6AeULYAkn6KcFs91ixwsm7",
+    "youtube_podcast_video": "https://youtu.be/Co4xoEaS7Hc",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 132,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2IxZlh7z6TjlYM8LPQ2NYs",
+    "youtube_podcast_video": "https://youtu.be/dHKIyh5mUrc",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 133,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5kPKHKrW2qC5ZKicUXYuWI",
+    "youtube_podcast_video": "https://youtu.be/esNAu1DK0dQ",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 134,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/34c5tb3OOpraKmCRiM2rAA",
+    "youtube_podcast_video": "https://youtu.be/GVzQa-QcEH0",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 135,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/455X4EZvKb1Yaxry0y9Tmx",
+    "youtube_podcast_video": "https://youtu.be/vGoLv19faI0",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 136,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5CGYfYLXc6J8GqIcgOsNW2",
+    "youtube_podcast_video": "https://youtu.be/mTBHQO8qmNc",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 137,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1j4b0sBvIFFl33tsBQEQKK",
+    "youtube_podcast_video": "https://youtu.be/uBL6hW4gdAY",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 138,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7lhWXQRA931ETYbtidUXp9",
+    "youtube_podcast_video": "https://youtu.be/i9VV6YIn3-E",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 139,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/0k1ngBfQJxfsZSVgnxHyv4",
+    "youtube_podcast_video": "https://youtu.be/rCy_i9SiWaw",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 140,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/1Mfw0CXQ5uhm0XJ6gyUuXV",
+    "youtube_podcast_video": "https://youtu.be/p-IG4XERwAU",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 142,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/7AW5FdNF8IClBPkB2577Be",
+    "youtube_podcast_video": "https://youtu.be/Gii1yXRcOJk",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 143,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3ghsepN6ia41dffuYOPDqI",
+    "youtube_podcast_video": "https://youtu.be/4XFGujaYx90",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 144,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3P3vshdTt4nqrkoah84vaA",
+    "youtube_podcast_video": "https://youtu.be/jYs1vrOsiQE",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 145,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/3Su3TtTT2TWGfQs7n3BiEW",
+    "youtube_podcast_video": "https://youtu.be/cgvOf2L_nZQ",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 146,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5vCzB3UNvL9DkUgLUdNcrP",
+    "youtube_podcast_video": "https://youtu.be/yOjUPo-ObJY",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 147,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/08QIE0tyAuKZtGcX78wjWE",
+    "youtube_podcast_video": "https://youtu.be/MlgLpdjwt30",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 148,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5NIneVkhTwExhrmgtFpzO1",
+    "youtube_podcast_video": "https://youtu.be/9rQ0zJtQdYA",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 149,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6yyg6uQnKprrl8cP8W53HL",
+    "youtube_podcast_video": "https://youtu.be/15LD5tMr608",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 150,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6GFovwq6zhDjADtPlX7HRE",
+    "youtube_podcast_video": "https://youtu.be/-rdK52YVGhQ",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 151,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5eaGHpBKpjDuLg0r2NkKzJ",
+    "youtube_podcast_video": "https://youtu.be/bEmxapP81zw",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 152,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/5LTNxxx4y7GmvYOEBUD9hd",
+    "youtube_podcast_video": "https://youtu.be/FOHJfabQWWg",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 153,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2GNuOJXaFxiCgg1p5MmVHU",
+    "youtube_podcast_video": "https://youtu.be/fyHW_XfaTT4",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 154,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/6tgqNQ0rVwLi1VHqxc4Ors",
+    "youtube_podcast_video": "https://youtu.be/vnx1JelBgJE",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 156,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/2fuIKdnN4yhQrJq8z3hysc",
+    "youtube_podcast_video": "https://youtu.be/yttB3tC4d0o",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 157,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/4UeG0i0rwlFmsDdrvdHJzq",
+    "youtube_podcast_video": "https://youtu.be/QQcZgn9NjL0",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 158,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/35uRk5ZRgtFzCuy3zamP1v",
+    "youtube_podcast_video": "https://youtu.be/B336OVtjfJQ",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 159,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "truthsocial",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 160,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "truthsocial",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 161,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "truthsocial",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 162,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "truthsocial",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 163,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "truthsocial",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 164,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "truthsocial",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 165,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "truthsocial",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 166,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "truthsocial",
+    "x"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold since 2026-12-05 11:26 AM ET: ",
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 167,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "truthsocial",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 168,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "truthsocial",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 169,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "truthsocial",
+    "x"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold since 2026-12-05 11:26 AM ET: ",
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 170,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "truthsocial",
+    "x"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold since 2026-12-05 11:26 AM ET: ",
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 171,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "truthsocial",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 172,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 173,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 174,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 175,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 177,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 178,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 179,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 180,
+   "posted_platforms": [
+    "bluesky"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold since 2026-12-05 11:26 AM ET: ",
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 181,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 182,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 183,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 184,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 185,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 186,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 187,
+   "posted_platforms": [
+    "bluesky"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold since 2026-12-05 11:26 AM ET: ",
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 188,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 189,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 190,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 191,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 192,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 193,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 194,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 195,
+   "posted_platforms": [
+    "bluesky",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/67xIgYP6lNosavUbVau7sU",
+    "youtube_podcast_video": "https://youtu.be/gT8z39jz3WU",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 196,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 197,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 198,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 199,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 200,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 201,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 202,
+   "posted_platforms": [
+    "bluesky"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold since 2026-12-05 11:26 AM ET: ",
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 203,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 204,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 205,
+   "posted_platforms": [
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": "ledger hold since 2026-12-05 11:26 AM ET: ",
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": false
+  },
+  {
+   "memo": 206,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 207,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 208,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 209,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 210,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 211,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 212,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 213,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 214,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 215,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 216,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 218,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 221,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 224,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 226,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 227,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 228,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 229,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 230,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 232,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 233,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 234,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 235,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "instagram_pure_atheologist",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 236,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 237,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 238,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 239,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "x",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 241,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 243,
+   "posted_platforms": [
+    "bluesky",
+    "facebook",
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 245,
+   "posted_platforms": [
+    "bluesky",
+    "facebook"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 246,
+   "posted_platforms": [
+    "bluesky",
+    "facebook"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 247,
+   "posted_platforms": [
+    "facebook"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 248,
+   "posted_platforms": [
+    "facebook"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 249,
+   "posted_platforms": [
+    "facebook"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 250,
+   "posted_platforms": [
+    "facebook"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 251,
+   "posted_platforms": [
+    "facebook"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 252,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/0ZM3258fVyKwO8MXdEchSP",
+    "youtube_podcast_video": "https://youtu.be/GC8-AdNa51s",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 253,
+   "posted_platforms": [
+    "facebook"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 254,
+   "posted_platforms": [
+    "youtube"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/20UEEMJmT9tjdCdwzdgiVK",
+    "youtube_podcast_video": "https://youtu.be/I43LO4zF-5I",
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 255,
+   "posted_platforms": [
+    "facebook"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "HOLD",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 256,
+   "posted_platforms": [
+    "facebook"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 259,
+   "posted_platforms": [
+    "facebook"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  },
+  {
+   "memo": 260,
+   "posted_platforms": [
+    "facebook"
+   ],
+   "slots": {
+    "apple_video": null,
+    "spotify_video": null,
+    "youtube_podcast_video": null,
+    "youtube_short": null
+   },
+   "missing": [
+    "apple_video",
+    "spotify_video",
+    "youtube_podcast_video",
+    "youtube_short"
+   ],
+   "hold_for_new_podcast_uploads": null,
+   "privacy_screen_v2_advisory": "CLEAN",
+   "eligible_this_run": true
+  }
+ ]
+}
