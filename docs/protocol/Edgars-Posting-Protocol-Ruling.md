@@ -29,6 +29,12 @@
 
 > *Verbatim transcript, pending: inserted from the 2026-12-09 call ce9aa676 once its transcript is saved.*
 > (No quotation is supplied here until that transcript exists. Inserting it changes the Layer 1 hash, so the gate will block until the protocol is re-sealed against the new text.)
+### Amendment 1, Dec 11, 2026 (Edgar, in the Claude UI)
+
+Edgar's words: "video on spotify and youtube podtcast like all the rest of social media. apple music is only one with audiio only do all 2,0000+ voice recording with words."
+
+1. **Apple Podcasts is audio only (MP3).** This replaces "as a podcast video" in item 2.1. Every other target, including Spotify and the YouTube podcast, gets the video.
+2. **All recordings with words.** Every memo that has spoken words is posted, not just a window of 25. The order stays gap-fill: partly covered memos first, then the unposted pool, in ascending memo order.
 <!-- LAYER1:END -->
 
 ### Open items (outside both layers; not hashed)

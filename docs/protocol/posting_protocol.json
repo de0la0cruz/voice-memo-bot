@@ -1,16 +1,16 @@
 {
  "schema": "voice-memo-bot.posting-protocol/v1",
  "name": "Edgar's Posting Protocol Ruling",
- "version": "1.0.0",
+ "version": "1.1.0",
  "issued_et": "2026-12-09 ~3:25-3:30 PM ET (voice call ce9aa676)",
- "sealed_et": "2026-12-09 3:50 PM ET",
+ "sealed_et": "2026-12-11 (Amendment 1 re-seal); first sealed 2026-12-09 3:50 PM ET",
  "ruling_file": "Edgars-Posting-Protocol-Ruling.md",
- "ruling_layer1_sha256": "5981c233accae9d1af1b9ade1a63895f4fa6d4f40713e5242c0daff21f9f0378",
+ "ruling_layer1_sha256": "eaab24810e5b857ea39a028935126677c97d4d62016e99ee0bf1556e8798625c",
  "hash_scope": "Layer 1 only: text between <!-- LAYER1:BEGIN --> and <!-- LAYER1:END -->, stripped of leading/trailing newlines, plus one trailing newline, UTF-8, sha256. Layer 2 and Open items are not hashed.",
  "reseal_policy": "Any Layer 1 change (e.g. inserting the verbatim transcript) makes the gate fail closed until this file's ruling_layer1_sha256 and version are updated deliberately and the change is logged.",
  "selection": {
   "rule": "Eligible only from the coverage-gap ranking built from what is already posted: partly-covered memos first (ascending memo number), then the never-posted pool (ascending). No raw-volume posting.",
-  "window": 25,
+  "window": 2312,
   "hold_memos": [
    16,
    91,
@@ -19,15 +19,17 @@
    141,
    155
   ],
-  "unpublished_pool_expected": 2082
+  "unpublished_pool_expected": 2082,
+  "window_note": "Amendment 1 (Dec 11, 2026): all recordings with words, gap-fill order kept; window covers the whole catalog (2,312)."
  },
  "targets": {
   "apple_podcasts_video": {
    "required": true,
-   "label": "Apple Podcasts — podcast video (Edgar's Life, direct upload)",
+   "label": "Apple Podcasts — audio only, MP3 (Edgar's Life, direct upload). Amendment 1, Dec 11, 2026",
    "ledger_platforms": [
     "podcast_apple"
-   ]
+   ],
+   "format": "audio_mp3"
   },
   "spotify_podcast_video": {
    "required": true,
