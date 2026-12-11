@@ -1,0 +1,2 @@
+(function(){var b=document.body.innerText||'';var out=[];var re=/Error|Try again/g,m;while((m=re.exec(b))&&out.length<4){out.push(b.slice(Math.max(0,m.index-300),m.index+150).replace(/\n+/g,' / '));}
+var ce=Array.from(document.querySelectorAll('[contenteditable]')).map(e=>e.getAttribute('contenteditable')+':'+e.className.slice(0,60)+':'+(e.innerText||'').length);return out.join('\n#####\n')+'\nCE '+ce.join(' ; ');})()

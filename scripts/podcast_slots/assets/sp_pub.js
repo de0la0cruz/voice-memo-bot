@@ -1,0 +1,1 @@
+(function(){var n=document.getElementById('publish-date-now');if(n&&!n.checked)n.click();var b=Array.from(document.querySelectorAll('button')).filter(x=>(x.innerText||'').trim()==='Publish').pop();if(!b)return 'no publish';if(!n||!n.checked)return 'now not checked';b.click();return 'clicked publish';})()

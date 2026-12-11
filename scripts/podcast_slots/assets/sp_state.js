@@ -1,0 +1,1 @@
+(function(){var b=document.body.innerText||'';var i=b.indexOf('Episode info');return location.href+'\n'+b.slice(0,400).replace(/\n+/g,' / ')+'\n...\n'+b.slice(b.indexOf('Media')>=0?b.indexOf('Media'):b.length-1500).slice(0,1200).replace(/\n+/g,' / ');})()

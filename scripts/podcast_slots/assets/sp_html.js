@@ -1,0 +1,1 @@
+(function(){var cb=Array.from(document.querySelectorAll('input[type=checkbox]'))[0];var lab=cb.closest('label')||cb.parentElement;var t=(lab.innerText||'');cb.click();return 'toggled '+t+' now='+cb.checked+' textareas='+document.querySelectorAll('textarea').length;})()
