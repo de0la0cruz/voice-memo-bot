@@ -4,10 +4,8 @@
     gate(memo, platform=None, plan=None, caller="cli", dry_run=True) -> {"decision": "PASS"|"BLOCK", "reasons": [...], ...}
 
 Hard rules (from posting_protocol.json, which is sealed to the sha256 of the ruling's Layer 1 text):
-  1. Selection: the memo must come from the coverage-gap ranking built from what is already posted
-     (partly-covered memos first, then the unpublished pool), inside the selection window. No raw volume.
-  2. Platform matrix: every required target that the memo still lacks must be in the dispatch plan and must
-     have a working route. Truth Social is the only skip-if-blocked target (logged as SKIPPED, never blocks).
+  1. Select missing account slots in catalog order, respecting holds.
+  2. Unavailable routes defer individually. Already-covered accounts cannot receive a duplicate.
 Fails closed: a missing/altered ruling, an unreadable protocol file or any internal error is a BLOCK.
 Every decision is appended to data/protocol-gate.jsonl; data/PROTOCOL_STATUS.json is the live indicator.
 Never posts anything. Python 3.9 compatible.
@@ -18,7 +16,7 @@ CLI:
   protocol_gate.py routes
   protocol_gate.py rank [N]
 """
-import csv, hashlib, json, os, re, sys, time
+import csv, fcntl, hashlib, json, os, re, sys, tempfile, time
 from datetime import datetime, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -114,7 +112,7 @@ def coverage(proto):
     cov, last = {}, {}
 
     def mark(memo, platform, ev, dt=None):
-        tgt = pmap.get(platform)
+        tgt = platform if platform in proto["targets"] else pmap.get(platform)
         if memo is None:
             return
         try:
@@ -135,11 +133,10 @@ def coverage(proto):
         pass
     for r in _read_jsonl(os.path.join(DATA, "vm-posting-audit.jsonl")):
         e = r.get("event") or ""
-        if e == "posted":
-            mark(r.get("memo"), r.get("platform"), "audit %s %s" % (r.get("ts_et", ""), r.get("url") or ""), _parse_ts(r))
-        elif e == "verified_live" and isinstance(r.get("memos"), list):
-            for mm in r["memos"]:
-                mark(mm, r.get("platform"), "audit verified_live %s" % r.get("ts_et", ""))
+        if (e in {"posted", "posted_verified", "live", "repost_verified", "posted_live", "verified_live"}
+                or (e in {"provenance", "provenance_correction", "ledger_correction", "caption_added_as_comment", "visibility_change"} and r.get("url"))):
+            for mm in (r.get("memos") or [r.get("memo")]):
+                mark(mm, r.get("platform"), "audit %s %s" % (r.get("ts_et", ""), r.get("url") or ""), _parse_ts(r) if e in {"posted", "posted_verified", "posted_live", "repost_verified"} else None)
         elif e.startswith("skipped_duplicate") and r.get("memo") is not None:
             plats = r.get("platforms") or []
             if isinstance(plats, str):
@@ -161,10 +158,22 @@ def coverage(proto):
             for p, v in plats.items():
                 for u in v.get("uploads", []) or []:
                     for mm in (u.get("memos") or ([u["memo"]] if u.get("memo") is not None else [])):
-                        mark(mm, "podcast_" + p, "podcast-upload-status %s %s" % (show, u.get("url_or_id", "")),
+                        mark(mm, "youtube_short" if p == "youtube" and (u.get("slot") == "youtube_short" or "/shorts/" in str(u.get("url_or_id", ""))) else "podcast_" + p, "podcast-upload-status %s %s" % (show, u.get("url_or_id", "")),
                              _parse_ts({"ts_et": u.get("uploaded_et", "")}))
     except (OSError, ValueError):
         pass
+    for r in _read_jsonl(os.path.join(DATA, "verified-playlist-membership.jsonl")):
+        mark(r["memo"], "podcast_youtube", "public playlist %s" % r["url"], _parse_ts(r))
+    # The native publisher can finish before the general ledger is reconciled.
+    from pathlib import Path
+    native_dir = Path.home() / "tmp/vm-posts/gbotv1-podcast-20261210"
+    for receipt in native_dir.glob("*/live.txt"):
+        match = re.fullmatch(r"(short|spotify)([0-9]+)", receipt.parent.name)
+        if match:
+            url = receipt.read_text(encoding="utf-8").strip()
+            tgt = "youtube_short" if match[1] == "short" else "podcast_spotify"
+            if re.fullmatch(r"https://(?:www\.)?(?:youtube\.com/shorts/[\w-]+|open\.spotify\.com/episode/[A-Za-z0-9]+)(?:\?[^\s]*)?", url):
+                mark(int(match[2]), tgt, "native public receipt %s" % url)
     return cov, last
 
 
@@ -199,6 +208,9 @@ def routes(proto, last):
     out = {}
     for tgt, spec in proto["targets"].items():
         ov = proto["routes"]["overrides"].get(tgt)
+        if ov and ov.get("status") == "WORKING" and ov.get("verified_on"):
+            if now - datetime.fromisoformat(ov["verified_on"]) > win:
+                ov = None
         if ov:
             out[tgt] = {"status": ov["status"], "evidence": ov["evidence"]}
             continue
@@ -227,7 +239,7 @@ def ranking(proto, cov, hl):
         if not missing:
             continue
         (partial if have else pool).append(m)
-    return partial + pool, len(partial), len(pool)
+    return (sorted(partial + pool) if proto["selection"].get("order") == "catalog" else partial + pool), len(partial), len(pool)
 
 
 # ------------------------------------------------------------------ the gate
@@ -255,13 +267,18 @@ def _write_status(proto, meta, decision=None, error=None):
         st["last_decision"] = {k: decision[k] for k in ("ts_et", "memo", "platform", "caller", "decision", "reasons", "dry_run") if k in decision}
     st["indicator"] = ("PROTOCOL GATE ACTIVE · ruling %s · last %s %s" % ((st["ruling_layer1_sha256"] or "?")[:12], (st.get("last_decision") or {}).get("decision", "-"), st["last_check_et"])
                        if st["active"] else "PROTOCOL GATE FAIL-CLOSED · every voice-memo dispatch is blocked · %s" % (error or "Layer 1 sha mismatch"))
-    tmp = STATUS + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as fh:
+    with tempfile.NamedTemporaryFile("w", dir=os.path.dirname(STATUS), encoding="utf-8", delete=False) as fh:
         json.dump(st, fh, indent=1, ensure_ascii=False)
-    os.replace(tmp, STATUS)
+    os.replace(fh.name, STATUS)
 
 
 def _log(row, dedupe_s):
+    with open(DEDUPE + ".lock", "a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        return _append_decision(row, dedupe_s)
+
+
+def _append_decision(row, dedupe_s):
     key = "%s|%s|%s|%s|%s" % (row.get("memo"), row.get("platform"), row.get("caller"), row["decision"], ";".join(row["reasons"]))
     try:
         last = json.load(open(DEDUPE, encoding="utf-8"))
@@ -272,8 +289,9 @@ def _log(row, dedupe_s):
         return False
     last = {k: v for k, v in last.items() if v > t - 3600}
     last[key] = t
-    with open(DEDUPE, "w", encoding="utf-8") as fh:
+    with tempfile.NamedTemporaryFile("w", dir=os.path.dirname(DEDUPE), encoding="utf-8", delete=False) as fh:
         json.dump(last, fh)
+    os.replace(fh.name, DEDUPE)
     with open(LOG, "a", encoding="utf-8") as fh:
         fh.write(json.dumps(row, ensure_ascii=False) + "\n")
     return True
@@ -304,11 +322,15 @@ def gate(memo, platform=None, plan=None, caller="cli", dry_run=True, assume_rout
         missing_req = [t for t in req if t not in have]
         missing_opt = [t for t in opt if t not in have]
         row["missing_required"] = missing_req
+        with open(os.path.join(DATA, "privacy-screen.v2.jsonl"), encoding="utf-8") as privacy_rows:
+            screened = next((r for r in map(json.loads, privacy_rows) if r["memo"] == memo), None)
+        if not screened or screened.get("decision") != "CLEAN" or not screened.get("words"):
+            row["reasons"].append("CONTENT: positive speech and clean privacy review required")
         # 1. selection
         rank, n_partial, n_pool = ranking(proto, cov, hl)
         win = proto["selection"]["window"]
         row["selection"] = {"rank": (rank.index(memo) + 1) if memo in rank else None, "window": win,
-                            "partly_covered": n_partial, "unpublished_pool": n_pool, "top": rank[:win]}
+                            "partly_covered": n_partial, "unpublished_pool": n_pool, "top": rank[:min(win, 25)]}
         if memo in hl:
             row["reasons"].append("SELECTION: memo %d is an owner hold / pending-decision gap" % memo)
         elif not missing_req and not missing_opt:
@@ -321,34 +343,39 @@ def gate(memo, platform=None, plan=None, caller="cli", dry_run=True, assume_rout
             row["reasons"].append("SELECTION: memo %d is #%d in the coverage-gap ranking, outside the window of %d (gap-fill order starts %s)"
                                   % (memo, rank.index(memo) + 1, win, ", ".join(str(x) for x in rank[:5])))
         # 2. platform matrix
-        tplan = None
-        if plan is not None:
-            tplan = set(plan)
-            absent = [t for t in missing_req if t not in tplan]
-            if absent:
-                row["reasons"].append("MATRIX: dispatch plan omits required target(s): " + ", ".join(absent))
-        for t in missing_req:
-            if not assume_routes and rt[t]["status"] != "WORKING":
-                row["reasons"].append("MATRIX: required target %s has NO_ROUTE (%s)" % (t, rt[t]["evidence"]))
-        for t in missing_opt:
-            if not assume_routes and rt[t]["status"] != "WORKING":
-                row["skipped"].append("%s: SKIPPED (skip-if-blocked: %s)" % (t, rt[t]["evidence"]))
-        # 3. this dispatch
+        pmap = proto["ledger_platform_to_target"]
+        def target(name):
+            return name if name in proto["targets"] else pmap.get(name)
+        requested = list(dict.fromkeys(target(t) for t in plan)) if plan is not None else missing_req + missing_opt
+        if None in requested:
+            row["reasons"].append("DISPATCH: plan includes an unknown account")
+        chosen = [t for t in requested if t is not None and t not in have]
+        row["ready"] = [t for t in chosen if assume_routes or rt[t]["status"] == "WORKING"]
+        row["deferred"] = {t: rt[t]["evidence"] for t in missing_req + missing_opt if not assume_routes and rt[t]["status"] != "WORKING"}
+        row["skipped"] = [t + ": " + why for t, why in row["deferred"].items() if t in opt]
         if platform:
-            pmap = proto["ledger_platform_to_target"]
-            tgt = pmap.get(platform)
-            if platform in proto.get("non_matrix_platforms", {}):
-                row["notes"] = ["%s is not in the ruling matrix: %s" % (platform, proto["non_matrix_platforms"][platform])]
-            elif not tgt:
-                row["reasons"].append("DISPATCH: platform %s is not a matrix target" % platform)
+            tgt = target(platform)
+            import preflight
+            if platform in preflight.PLATFORMS:
+                reservation = preflight.audit_refusals().get((memo, platform))
+                if reservation and tgt not in have:
+                    row["reasons"].append("DISPATCH: account ledger records a prior outcome or a hold; reconcile before dispatch")
+            if not tgt:
+                row["reasons"].append("DISPATCH: unknown account %s" % platform)
             elif tgt in have:
                 row["reasons"].append("DISPATCH: memo %d already covered on %s (%s)" % (memo, tgt, have[tgt][:120]))
-            elif not assume_routes and rt[tgt]["status"] != "WORKING" and tgt in opt:
-                row["reasons"].append("DISPATCH: %s skipped by rule (skip-if-blocked); nothing to dispatch" % tgt)
+            elif tgt not in requested:
+                row["reasons"].append("DISPATCH: account %s omitted from this plan" % tgt)
+            elif tgt in row["deferred"]:
+                row["reasons"].append("DISPATCH: %s deferred (%s)" % (tgt, row["deferred"][tgt]))
+        elif not row["ready"]:
+            row["reasons"].append("DISPATCH: no requested missing account has a working route")
         if not row["reasons"]:
             row["decision"] = "PASS"
     except Exception as e:  # fail closed
         row["reasons"].append("GATE_ERROR (fail closed): %s: %s" % (type(e).__name__, str(e)[:200]))
+    if row["decision"] == "BLOCK":
+        row["ready"] = []
     _log(row, dedupe_s if caller != "cli" else 0)
     try:
         _write_status(proto, meta, row, None if meta and meta.get("sealed_ok") else (row["reasons"][0] if row["reasons"] else "protocol not loaded"))

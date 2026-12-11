@@ -35,6 +35,11 @@ Edgar's words: "video on spotify and youtube podtcast like all the rest of socia
 
 1. **Apple Podcasts is audio only (MP3).** This replaces "as a podcast video" in item 2.1. Every other target, including Spotify and the YouTube podcast, gets the video.
 2. **All recordings with words.** Every memo that has spoken words is posted, not just a window of 25. The order stays gap-fill: partly covered memos first, then the unposted pool, in ascending memo order.
+### Amendment 2, Dec 11, 2026, owner direction
+
+Voice Memos take priority over Rhizome in the ordinary dispatcher. The Rhizome lane retains its own work. Process spoken recordings in catalog order for each account. Fill only that account’s missing slots. A disconnected, stopped or unavailable route stays pending with its reason. Other available accounts can proceed independently. Preserve account identity, privacy and content review, one approved photo per placement, duplicate and uncertain-outcome checks, existing warning stops, pacing and single-publisher ownership.
+
+Include X @pornotheologist. Per SOP §15, the Apple-only video RSS feed excludes memo 1 and Edgar submits it to Apple. Add eligible existing regular YouTube videos to the Edgar’s Life playlist without a second upload. A regular upload, a playlist membership and a Short have separate receipts.
 <!-- LAYER1:END -->
 
 ### Open items (outside both layers; not hashed)

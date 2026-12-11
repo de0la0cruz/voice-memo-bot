@@ -18,8 +18,8 @@ SCRIPT = {"spotify": "spotify_post.sh", "youtube_short": "short_post.sh"}
 def log(rec):
     rec["ts_et"] = time.strftime("%Y-%m-%d %I:%M:%S %p ET")
     with open(RUNLOG, "a") as f: f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-def gate(memo, slot):
-    g = protocol_gate.gate(memo, platform=GATE_PLATFORM[slot], caller="podcast_slots", dry_run=True)
+def gate(memo, slot, live=False):
+    g = protocol_gate.gate(memo, platform=GATE_PLATFORM[slot], caller="podcast_slots", dry_run=not live)
     log({"event": "gate", "memo": memo, "slot": slot, "decision": g.get("decision"), "reasons": g.get("reasons")}); return g
 def main(a):
     if a[:1] == ["gate"]:
@@ -32,6 +32,10 @@ def main(a):
                 print("BLOCK memo", memo, *g.get("reasons", []), sep="\n - "); return 1
             with open(LOCK, "a") as lk:
                 fcntl.flock(lk, fcntl.LOCK_EX)
+                # Another publisher can complete while this process waits for Chrome.
+                g = gate(memo, slot, live=True)
+                if g.get("decision") != "PASS":
+                    print("DEFER memo", memo, *g.get("reasons", []), sep="\n - "); continue
                 rc = subprocess.call(["bash", os.path.join(HERE, SCRIPT[slot]), str(memo)])
             log({"event": "post_attempt", "memo": memo, "slot": slot, "rc": rc})
             if rc: return rc

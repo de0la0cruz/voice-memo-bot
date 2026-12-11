@@ -231,3 +231,10 @@ Source: Edgar, Dec 11, 2026: 7:11 AM ET ("post voice memos on ollama on studio l
 - **Holds kept (do not post):** 1, 6, 7, 9, 13, 14, 16, 20, 24, 27, 91, 99, 119, 141, 155, 166, 189, 231, 241, 243, 257, 258. Only Edgar releases a hold.
 - **Bluesky STOP file stays.** Do not clear or move it; only Edgar lifts it.
 - **Speed:** Edgar (9:56 AM ET) said posting is too slow. Overnight, after 1:17 AM ET, the ledger records only two posts (YouTube Short 28 at 8:35 AM and Spotify 259 at 8:41 AM). Report the posting rate from ledger timestamps, and name blockers rather than monitoring silently.
+
+
+## 16. Independent Voice Memo routes, December 11, 2026
+
+Voice Memos take priority in the ordinary posting app. Each signed-in account receives its reviewed missing recordings in catalog order. A stopped or disconnected account retains its gap while other accounts proceed. The Rhizome lane keeps ownership of its own work.
+
+The Studio and Mini each run one ordinary posting app. Their Voice Memo jobs use a per-host Chrome lock shared with the native publisher, preserve existing warnings and account stops, and verify the account, photo, spoken content, dated caption and public receipt. The ordinary queue accepts a reviewed package only for its named account and assigned publisher. Direct a manual handoff to a single publisher before a post.

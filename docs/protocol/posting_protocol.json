@@ -1,35 +1,52 @@
 {
  "schema": "voice-memo-bot.posting-protocol/v1",
  "name": "Edgar's Posting Protocol Ruling",
- "version": "1.1.0",
+ "version": "1.2.0",
  "issued_et": "2026-12-09 ~3:25-3:30 PM ET (voice call ce9aa676)",
- "sealed_et": "2026-12-11 (Amendment 1 re-seal); first sealed 2026-12-09 3:50 PM ET",
+ "sealed_et": "2026-12-11 (Amendment 2: Voice Memos first, independent routes)",
  "ruling_file": "Edgars-Posting-Protocol-Ruling.md",
- "ruling_layer1_sha256": "eaab24810e5b857ea39a028935126677c97d4d62016e99ee0bf1556e8798625c",
+ "ruling_layer1_sha256": "6e62b32d9c3c2eff8e4ef9e0ac0b2dcacf3df062579226250d511db301a12321",
  "hash_scope": "Layer 1 only: text between <!-- LAYER1:BEGIN --> and <!-- LAYER1:END -->, stripped of leading/trailing newlines, plus one trailing newline, UTF-8, sha256. Layer 2 and Open items are not hashed.",
  "reseal_policy": "Any Layer 1 change (e.g. inserting the verbatim transcript) makes the gate fail closed until this file's ruling_layer1_sha256 and version are updated deliberately and the change is logged.",
  "selection": {
-  "rule": "Eligible only from the coverage-gap ranking built from what is already posted: partly-covered memos first (ascending memo number), then the never-posted pool (ascending). No raw-volume posting.",
+  "rule": "Ascending catalog order among missing slots for the selected account.",
   "window": 2312,
   "hold_memos": [
+   1,
+   6,
+   7,
+   9,
+   13,
+   14,
    16,
+   20,
+   24,
+   27,
    91,
    99,
    119,
    141,
-   155
+   155,
+   166,
+   189,
+   231,
+   241,
+   243,
+   257,
+   258
   ],
   "unpublished_pool_expected": 2082,
-  "window_note": "Amendment 1 (Dec 11, 2026): all recordings with words, gap-fill order kept; window covers the whole catalog (2,312)."
+  "window_note": "All catalog recordings with spoken words; owner and content holds remain in force.",
+  "order": "catalog"
  },
  "targets": {
   "apple_podcasts_video": {
    "required": true,
-   "label": "Apple Podcasts — audio only, MP3 (Edgar's Life, direct upload). Amendment 1, Dec 11, 2026",
+   "label": "Apple-only podcast video RSS feed, owner submits to Apple",
    "ledger_platforms": [
     "podcast_apple"
    ],
-   "format": "audio_mp3"
+   "format": "video_rss"
   },
   "spotify_podcast_video": {
    "required": true,
@@ -50,15 +67,14 @@
   },
   "youtube_podcast_video": {
    "required": true,
-   "label": "YouTube podcast video (separate post from the Short)",
+   "label": "Existing video included in Edgar’s Life podcast playlist",
    "channel": "@Daidalos_Zeus",
    "channel_id": "UCu8m4hZOpTtpmazTa3WffRg",
    "channel_unconfirmed_alias": "Zetalo Zeus (said on the call; unconfirmed)",
    "ledger_platforms": [
-    "youtube",
     "podcast_youtube"
    ],
-   "note": "Ledger 'youtube' rows are regular 16:9 uploads (SOP §11/§12) and are counted here; set ledger_platforms to ['podcast_youtube'] to require the Edgar's Life podcast playlist specifically."
+   "note": "Only confirmed playlist membership covers this target."
   },
   "instagram_1": {
    "required": true,
@@ -102,6 +118,20 @@
    "ledger_platforms": [
     "truthsocial"
    ]
+  },
+  "x": {
+   "required": true,
+   "label": "X @pornotheologist",
+   "ledger_platforms": [
+    "x"
+   ]
+  },
+  "youtube_regular": {
+   "required": true,
+   "label": "Regular YouTube video, existing upload first",
+   "ledger_platforms": [
+    "youtube"
+   ]
   }
  },
  "ledger_platform_to_target": {
@@ -109,26 +139,51 @@
   "podcast_spotify": "spotify_podcast_video",
   "podcast_youtube": "youtube_podcast_video",
   "youtube_short": "youtube_short",
-  "youtube": "youtube_podcast_video",
+  "youtube": "youtube_regular",
   "instagram_pure_atheologist": "instagram_1",
   "instagram_edgar.dela.cruz": "instagram_2",
   "threads": "threads",
   "facebook": "facebook",
   "bluesky": "bluesky",
-  "truthsocial": "truthsocial"
+  "truthsocial": "truthsocial",
+  "x": "x",
+  "truth_social": "truthsocial",
+  "spotify_podcast": "spotify_podcast_video",
+  "twitter": "x",
+  "x_twitter": "x"
  },
- "non_matrix_platforms": {
-  "x": "X @pornotheologist is not named in the ruling; not required, not banned; dispatch still needs the memo-level gate to PASS. Flagged for Edgar."
- },
+ "non_matrix_platforms": {},
  "extra_results_ledgers": [
   "~/Desktop/AGNG-Posting/state/results.jsonl"
  ],
  "routes": {
   "working_window_days": 7,
   "rule": "A target has a WORKING route only with a ledger post inside the window or an explicit override with evidence.",
-  "overrides": {},
+  "overrides": {
+   "bluesky": {
+    "status": "NO_ROUTE",
+    "evidence": "SOP §15: owner STOP remains in effect; only Edgar releases this account."
+   },
+   "instagram_2": {
+    "status": "NO_ROUTE",
+    "evidence": "Dec 11 Mini session check verified a different active account. Owner account sign-in remains pending."
+   },
+   "facebook": {
+    "status": "NO_ROUTE",
+    "evidence": "Mini assigned ordinary Facebook account retains STOP_facebook: Advanced Protection account-security prompt. Reconcile native warning before ordinary release."
+   },
+   "threads": {
+    "status": "WORKING",
+    "evidence": "Verified owner account and creation control on assigned Mini Chrome Dec 11. Historical removal notices were recorded; stop on any current posting warning.",
+    "verified_on": "2026-12-11T07:21:00"
+   },
+   "truthsocial": {
+    "status": "NO_ROUTE",
+    "evidence": "Assigned ordinary adapter is disabled; retain the missing slot for the authorized account."
+   }
+  },
   "no_dated_post_evidence": {
-   "apple_podcasts_video": "no driver: podcast-upload-status.json shows 0 Apple uploads; Apple Podcasts Connect signed out in Studio Chrome at the 2026-12-07 1:10 PM ET check",
+   "apple_podcasts_video": "Feed publication and Apple Podcasts Connect acceptance have separate receipts. Catalog delivery to Apple requires an account-specific receipt.",
    "spotify_podcast_video": "no driver: podcast-upload-status.json shows 0 Spotify uploads; Spotify for Creators signed out in Studio Chrome at the 2026-12-07 1:10 PM ET check",
    "youtube_short": "no driver: 0 public Shorts in the ledger; every YouTube render is 16:9 (SOP §11); the only Short (memo 160, iPFrPcluyJ8) was superseded and kept Private",
    "instagram_2": "stale: last post Nov 26, 2026 2:10 PM ET (Mini AGNG results.jsonl, vm130); no post in the Studio audit ledger since; codex_chrome adapter on the Mini is configured but unverified",
@@ -145,10 +200,45 @@
    "scope": "Podcast slot queue only (Spotify video, YouTube Short, Apple video feed). Write-forward addendum outside Layer 1; Layer 1 text, ruling_layer1_sha256, version and every existing key are unchanged.",
    "order": "catalog order",
    "no_connection_rule": "A required target with no connection is skipped and logged, not a block.",
-   "spotify_queue": [245, 249, 250, 251, 253, 256, 260],
+   "spotify_queue": [
+    245,
+    249,
+    250,
+    251,
+    253,
+    256,
+    260
+   ],
    "spotify_queue_note": "From 245-251, 253, 255, 256, 259, 260: 241 and 243 newly held; 246, 247, 248, 255 are privacy-screen HOLD in data/privacy-screen.v2.jsonl; 259 already live on Spotify (0QU0GnllSISQCv52iqdRks, 8:41 AM ET).",
-   "holds": [1, 6, 7, 9, 13, 14, 16, 20, 24, 27, 91, 99, 119, 141, 155, 166, 189, 231, 241, 243, 257, 258],
+   "holds": [
+    1,
+    6,
+    7,
+    9,
+    13,
+    14,
+    16,
+    20,
+    24,
+    27,
+    91,
+    99,
+    119,
+    141,
+    155,
+    166,
+    189,
+    231,
+    241,
+    243,
+    257,
+    258
+   ],
    "enforcement_note": "scripts/protocol_gate.py reads only the existing keys and does not read 'addenda'. This record does not change any gate decision by itself; the gate code was not edited."
   }
- ]
+ ],
+ "dispatch": {
+  "route_policy": "independent",
+  "voice_memos_first": true
+ }
 }
