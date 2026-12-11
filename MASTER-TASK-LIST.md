@@ -113,3 +113,13 @@ The December 10 evening GbotV1 instruction sets memo 1 aside and calls for video
 Both newly prepared jobs are private. The assigned publishers must check native drafts and scheduled items before submitting them. [Short 28](</Users/edgardelacruz/tmp/vm-posts/resume-20261211/short28/outputs/0028/YouTube Short.mp4>) · [Spotify video 259](</Users/edgardelacruz/tmp/vm-posts/resume-20261211/spotify259/VM259 - Spotify full video.mp4>) · [December 11 receipt evidence](</Users/edgardelacruz/tmp/vm-posts/resume-20261211/podcast-public-receipts.json>)
 
 The existing YouTube video for memo 159 played through on both tracks. Its audio includes the end of the original recording followed by 2.34 seconds of padding. The podcast action for that video is playlist membership, subject to the existing review and publishing rules. [Playback and recording comparison](</Users/edgardelacruz/tmp/vm-posts/resume-20261211/playback-20261211/159-tail-source-match.json>)
+
+## December 11 GbotV1 release receipts
+
+As of December 11, 2026 at 08:52 AM ET, GbotV1 has completed the three actions Edgar assigned to this chat.
+
+- [YouTube Short 28, Accidental Standing Desk](https://www.youtube.com/shorts/Y7hsh3l8FZE) is public. Both published tracks decoded to the end, and the dated description matches the complete staged transcript.
+- [Spotify video 259, Home 35](https://open.spotify.com/episode/0QU0GnllSISQCv52iqdRks) is playable on Edgar’s Life. Spotify reports video and 56.32 seconds. The public episode description matches the full reviewed French transcript and recording date after correcting spaces at wrapped lines.
+- [Memo 159 in the YouTube podcast](https://www.youtube.com/watch?v=zE0nT7RneR8&list=PLRFPerr2wmFQ) uses the existing video. The public playlist grew from 156 to 157 entries. An exact ID check covered both pages.
+- The live social dispatcher offered zero Voice Memos on all eight ordinary accounts. Its Rhizome-first setting applies to several routes. Primary Instagram is exempt, but its worklist is exhausted and its next three recordings, 236–238, have outstanding transcript or visual checks. The protocol also reports missing routes for Apple Podcasts, personal Instagram and Threads. [Dispatch and route checks](</Users/edgardelacruz/tmp/vm-posts/resume-20261211/ordinary-social-routes.json>) · [Primary Instagram review](</Users/edgardelacruz/tmp/vm-posts/resume-20261211/Primary Instagram chronological review.json>)
+- Spotify 260 has a privately staged video and complete dated caption. The app’s live publishing eligibility remains outstanding. [Render verification](</Users/edgardelacruz/tmp/vm-posts/resume-20261211/spotify260/Spotify render verification.json>)
