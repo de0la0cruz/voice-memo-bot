@@ -2848,6 +2848,17 @@
     "apple": "skip (owner: \"Everything has to be live on all podcast platforms and all social media platforms as videos, except for Apple Podcasts.\")"
    },
    "source": "Edgar in chat, relayed by the overseer session to lane 2 second run"
+  },
+  {
+   "et": "2026-12-10 7:41 PM ET",
+   "show": "Edgar's Life",
+   "go": {
+    "spotify": "video",
+    "youtube": "separate Short and podcast video",
+    "apple": "video"
+   },
+   "scope": "GbotV1 podcast run. Fill missing destinations on previously posted memos, one memo at a time. Memo 1 is set aside.",
+   "source": "docs/podcast/SLOT-AUDIT-20261210.md records Edgar’s instruction in the GbotV1 chat."
   }
  ],
  "observations": [
@@ -2868,6 +2879,16 @@
    "receipt_source": "Podcast worktree ee4cbee and lane 2 spotify-receipts.jsonl",
    "memo_episode_map_sha256": "1e556838f55e2b1e2a682cf196c8098b2162ca28dc84b5c1f5b6c20c5c43f239",
    "new_uploads": 0
+  },
+  {
+   "id": "public-podcast-and-shorts-reconciliation-20261211",
+   "et": "2026-12-11 07:18 AM ET",
+   "show": "Edgar's Life",
+   "spotify": "60 overnight episode links are public videos on this show. Combined with the previous 155 verified episodes, the ledger contains 215 distinct memo numbers and 215 distinct episode IDs. The last overnight upload was memo 239.",
+   "youtube": "The public channel Podcasts tab links to PLRFPerr2wmFQ. All 155 episode IDs across its two pages match the original show receipts. Verified 12 new Shorts on their native Shorts pages. The attempted Short for memo 11 resolves to a regular watch page.",
+   "apple": "No published episode receipt in this ledger. The most recent recorded Connect check redirected to sign-in.",
+   "evidence_path": "/Users/edgardelacruz/tmp/vm-posts/resume-20261211/podcast-public-receipts.json",
+   "new_uploads_by_this_check": 0
   }
  ]
 }

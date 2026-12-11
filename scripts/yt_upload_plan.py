@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Emit a manual YouTube Studio upload checklist for Edgar's Life episodes.
 
-Reads the podcast video feed and data/posted-memos.json. Prints the next N
+Reads the podcast video feed and posting receipts. Prints the next N
 episodes that are not yet in the ledger under youtube. Never uploads, never
 opens Chrome, never writes the ledger or any other file.
 """
@@ -20,7 +20,7 @@ NS = {
     "itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
     "atom": "http://www.w3.org/2005/Atom",
 }
-PLAYLIST_ID = "PLG-BcFpFBY4o"
+PLAYLIST_ID = "PLRFPerr2wmFQ"
 PLAYLIST_URL = f"https://www.youtube.com/playlist?list={PLAYLIST_ID}"
 CHANNEL = "@Daidalos_Zeus"
 HOLDS = {91, 99, 119, 141, 155}
@@ -106,12 +106,38 @@ def load_ledger():
             continue
         yt = (m.get("posted") or {}).get("youtube") or {}
         url = (yt.get("url") or "").strip()
-        if url:
+        if url and "/shorts/" not in url:
             posted[int(n)] = url
         note = (m.get("not_posted") or {}).get("youtube") or {}
         if note:
             skipped[int(n)] = note
+    audit = ROOT / "data" / "vm-posting-audit.jsonl"
+    if audit.is_file():
+        with audit.open(encoding="utf-8") as receipts:
+            for line in receipts:
+                if not line.strip():
+                    continue
+                row = json.loads(line)
+                url = row.get("url") or ""
+                if (row.get("event") == "posted" and row.get("memo") is not None
+                        and row.get("platform") in {"youtube", "youtube_podcast", "podcast_youtube"}
+                        and url and "/shorts/" not in url):
+                    posted[int(row["memo"])] = url
     return data, posted, skipped
+
+
+def youtube_description(text):
+    if len(text) <= 5000:
+        return text
+    date = re.search(r"(?:^|\s)(Voice memo, [A-Za-z]+ \d{1,2}, \d{4}\.)\s*$", text)
+    footer = "\n\n" + date.group(1) if date else ""
+    body = text[:date.start()].rstrip() if date else text
+    ending = " et cetera"
+    available = 5000 - len(ending) - len(footer)
+    prefix = re.match(r"(?s).{0,%d}(?=\s|$)" % available, body)
+    if not prefix or not prefix.group().strip():
+        return "et cetera" + footer
+    return prefix.group().rstrip() + ending + footer
 
 
 def parse_items(feed_path: Path):
@@ -128,9 +154,7 @@ def parse_items(feed_path: Path):
         enc = item.find("enclosure")
         enclosure = enc.get("url") if enc is not None else ""
         title = text_of(item, "title") or text_of(item, "itunes:title")
-        desc = text_of(item, "itunes:summary") or text_of(item, "description")
-        if len(desc) > 5000:
-            desc = desc[:5000].rsplit(" ", 1)[0].rstrip(" ,;:.") + " et cetera"
+        desc = youtube_description(text_of(item, "description") or text_of(item, "itunes:summary"))
         rows.append(
             {
                 "memo": n,
@@ -205,10 +229,7 @@ def emit_text(result):
         lines.append(f"{i}. {ep['item']}  hold={ep['hold']}" + (f" ({ep['hold_reason']})" if ep["hold"] else ""))
         lines.append(f"   file_path:    {path}")
         lines.append(f"   title:        {ep['title']}")
-        desc = ep["description"].replace("\n", " ").strip()
-        if len(desc) > 240:
-            desc = desc[:237] + "..."
-        lines.append(f"   description:  {desc}")
+        lines.append(f"   description:  {ep['description']}")
         lines.append(f"   playlist:     {ep['playlist_id']}  {ep['playlist_url']}")
         if ep.get("enclosure_url"):
             lines.append(f"   enclosure:    {ep['enclosure_url']}")
