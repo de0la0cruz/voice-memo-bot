@@ -176,6 +176,19 @@
       "memo": 28,
       "slot": "youtube_short",
       "live_check": "oembed title match, author @Daidalos_Zeus; /shorts/ page HTTP 200 canonical /shorts/Y7hsh3l8FZE; playability OK, lengthSeconds 54, isPrivate false, isUnlisted false"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "youtube",
+      "episode": 32,
+      "format": "video/mp4 (YouTube Short, 1080x1920)",
+      "uploaded_et": "2026-12-11 11:21 AM ET",
+      "url_or_id": "https://youtube.com/shorts/yi_VYYNsJek",
+      "sha256": "d7264c2955ff2a5f0e920e71428428e523ab30cfda25b8d07f7cd2255bcbc419",
+      "go_reference": "Edgar in this chat on December 11, 2026: post YouTube Shorts 32, 35, 37 and Spotify video 260 now.",
+      "memo": 32,
+      "slot": "youtube_short",
+      "live_check": "YouTube Studio published the exact staged title. Public Shorts canonical and playability OK, isPrivate false, isUnlisted false, 175 seconds. Independent verification decoded 4,375 frames and audio through the end, and the complete dated description matches the staged transcript."
      }
     ],
     "go_from_edgar": true,
