@@ -37,7 +37,27 @@ echo "url=$u"; EID=$(echo "$u" | sed -n 's#.*/episode/\([A-Za-z0-9]*\)/wizard.*#
 p $B/sp_err.js | grep -q "can’t be published" && { echo "MEDIA ERROR"; p $B/sp_err.js | head -2; exit 4; }
 f=$(p $D/fill.js); echo "$f"; sleep 3; fa=$(p $B/sp_alert.js); echo "$fa" | grep -q "podcastEpisodeIsExplicit=on" && echo "$fa" | grep -q "description=<p>" && echo "$fa" | grep -q "podcastEpisodeType=full" && echo "$f" | grep -q "title=true desc=true" || { echo FILL FAIL; echo "$fa"; exit 3; }
 sleep 2; p $B/sp_next2.js; sleep 8
-p $B/sp_dom.js | grep -q "Review and publish" || { echo "NOT ON REVIEW"; exit 5; }
+python3 - "$EID" <<'PYJS' || exit 5
+import json,sys
+from pathlib import Path
+episode_id=sys.argv[1]
+stage=Path("title.txt").read_text().strip()
+path="/pod/show/0B5nj9Hxzdt25swEY6RskV/episode/"+episode_id+"/wizard"
+check="""(() => {
+ const text = document.body.innerText;
+ const buttons = [...document.querySelectorAll('button')].filter(b =>
+   b.getClientRects().length && !b.disabled && b.innerText.trim() === 'Publish');
+ return location.pathname === PATH && text.includes(TITLE) &&
+   text.includes('Review and publish') && buttons.length === 1 ? 'ready' : 'waiting';
+})()"""
+Path('check_review.js').write_text(check.replace('PATH',json.dumps(path)).replace('TITLE',json.dumps(stage)))
+PYJS
+for probe in {1..15}; do
+  review=$(p "$D/check_review.js")
+  [ "$review" = ready ] && break
+  sleep 2
+done
+[ "$review" = ready ] || { echo "Existing draft requires review before publishing"; exit 5; }
 r=$(p $B/sp_pub.js); echo "$r"; [ "$r" = "clicked publish" ] || exit 6
 sleep 12
 confirmed=$(p "$B/sp_state.js" | grep -o "Episode published![^/]*/[^/]*/[^/]*" | head -1)
