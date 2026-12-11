@@ -134,5 +134,21 @@
    "instagram_2": "stale: last post Nov 26, 2026 2:10 PM ET (Mini AGNG results.jsonl, vm130); no post in the Studio audit ledger since; codex_chrome adapter on the Mini is configured but unverified",
    "threads": "stale: last post Nov 26, 2026 3:48 PM ET (Mini AGNG results.jsonl, vm158); no post in the Studio audit ledger since; codex_chrome adapter on the Mini is configured but unverified"
   }
- }
+ },
+ "addenda": [
+  {
+   "id": "addendum-2026-12-11-0955-podcast-queue",
+   "recorded_et": "2026-12-11 9:58 AM ET",
+   "recorded_by": "GbotV1 (podcast slot lane)",
+   "source": "Edgar, Dec 11, 2026 9:55 AM ET, relayed by GbotAR0",
+   "quote": "(1) Finish the Apple-only video feed now (memo 1 left out). From here on, every voice memo goes into it as video. (2) His \"proceed\" answers the gate question: run the podcast queue through the voice-memo-bot app (llama3.3:70b on the Studio) in catalog order, skipping any platform with no connection instead of blocking on it.",
+   "scope": "Podcast slot queue only (Spotify video, YouTube Short, Apple video feed). Write-forward addendum outside Layer 1; Layer 1 text, ruling_layer1_sha256, version and every existing key are unchanged.",
+   "order": "catalog order",
+   "no_connection_rule": "A required target with no connection is skipped and logged, not a block.",
+   "spotify_queue": [245, 249, 250, 251, 253, 256, 260],
+   "spotify_queue_note": "From 245-251, 253, 255, 256, 259, 260: 241 and 243 newly held; 246, 247, 248, 255 are privacy-screen HOLD in data/privacy-screen.v2.jsonl; 259 already live on Spotify (0QU0GnllSISQCv52iqdRks, 8:41 AM ET).",
+   "holds": [1, 6, 7, 9, 13, 14, 16, 20, 24, 27, 91, 99, 119, 141, 155, 166, 189, 231, 241, 243, 257, 258],
+   "enforcement_note": "scripts/protocol_gate.py reads only the existing keys and does not read 'addenda'. This record does not change any gate decision by itself; the gate code was not edited."
+  }
+ ]
 }
