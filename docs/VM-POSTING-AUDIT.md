@@ -2073,3 +2073,4 @@ Append-only. Machine-readable: `data/vm-posting-audit.jsonl`. Copy filed forward
 - 2026-12-11 11:47 AM ET · memo 177 · existing video added to Edgar’s Life · https://www.youtube.com/watch?v=mrfBCO9WV-Y&list=PLRFPerr2wmFQ · public playlist and source recording verified.
 - 2026-12-11 11:47 AM ET · memo 181 · existing video added to Edgar’s Life · https://www.youtube.com/watch?v=uZL7qZIV_Uw&list=PLRFPerr2wmFQ · public playlist and source recording verified.
 - 2026-12-11 11:47 AM ET · memo 191 · existing video added to Edgar’s Life · https://www.youtube.com/watch?v=zmHRqTDZgIs&list=PLRFPerr2wmFQ · public playlist and source recording verified.
+- 2026-12-11 11:51 AM ET · memo 38 · youtube_short · https://youtube.com/shorts/O_OpWzao-Gg · posted from: Mac Studio · adapter chrome_applescript_gbot · Edgar's Google Chrome Default profile (own tab) · video: /Users/edgardelacruz/tmp/vm-posts/gbotv1-podcast-20261210/short38/vm38_short.mp4
