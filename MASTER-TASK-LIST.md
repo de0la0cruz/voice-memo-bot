@@ -124,3 +124,18 @@ As of December 11, 2026 at 08:52 AM ET, GbotV1 has completed the three actions E
 - The live social dispatcher offered zero Voice Memos on all eight ordinary accounts. Its Rhizome-first setting applies to several routes. Primary Instagram is exempt, but its worklist is exhausted and its next three recordings, 236–238, have outstanding transcript or visual checks. The protocol also reports missing routes for Apple Podcasts, personal Instagram and Threads. [Dispatch and route checks](</Users/edgardelacruz/tmp/vm-posts/resume-20261211/ordinary-social-routes.json>) · [Primary Instagram review](</Users/edgardelacruz/tmp/vm-posts/resume-20261211/Primary Instagram chronological review.json>)
 - Spotify 260 has a privately staged video and complete dated caption. The app’s live publishing eligibility remains outstanding. [Render verification](</Users/edgardelacruz/tmp/vm-posts/resume-20261211/spotify260/Spotify render verification.json>)
 - Next in the prepared Shorts queue are [32](</Users/edgardelacruz/tmp/vm-posts/gbotv1-podcast-20261210/short32>), [35](</Users/edgardelacruz/tmp/vm-posts/gbotv1-podcast-20261210/short35>) and [37](</Users/edgardelacruz/tmp/vm-posts/gbotv1-podcast-20261210/short37>). Each private job has a distinct reviewed photo, a checked video and its dated transcript. Memo 36 awaits spoken-word review.
+
+## December 11 Voice Memos critical path
+
+Master task MTL-0032 is first and in progress. GbotV1 verified the dated public transcript for each requested release.
+
+| Destination | Verified release |
+| --- | --- |
+| YouTube Shorts | [32](https://www.youtube.com/shorts/yi_VYYNsJek), [35](https://www.youtube.com/shorts/wt7N-6jHn8M), [37](https://www.youtube.com/shorts/jyIS5VEXp_0). Each published video played through the closing audio. |
+| Spotify | [260 on Edgar’s Life](https://open.spotify.com/episode/3xTLrt2tWS9ATqOAcOPii0). The public player reports 130.303 seconds and video. The 60-second public audio and video previews match the original recording. The listener page carries all 172 transcript words and the recording date. |
+| Instagram | [259 on @pure_atheologist](https://www.instagram.com/p/Dg0L19IswgC/). The full dated French caption is 476 characters. |
+| X | [259 on @pornotheologist](https://x.com/pornotheologist/status/2131429934258082238). The account accepted all 476 characters. |
+| YouTube podcast | Existing videos 173, 177, 181 and 191 joined the [Edgar’s Life playlist](https://www.youtube.com/playlist?list=PLRFPerr2wmFQ), bringing it to 161 entries. Memo 159 was already present. |
+| Apple audio RSS | Memos 159, 259 and 260 bring the [public audio feed](https://de0la0cruz.github.io/edgars-life-feed/feed-apple-audio.xml) to 157 items. Each complete audio file and dated transcript was verified. The Apple Podcasts directory submission still awaits sign-in. |
+
+The app keeps separate account gaps. Facebook requires Advanced Protection, the personal Instagram account needs its own sign-in, Threads displayed an account moderation notice, and Bluesky has Edgar’s stop. Mini confirmed the signed-in Truth Social account @daidalos and its last individual memo at 171.
