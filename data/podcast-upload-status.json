@@ -2971,6 +2971,19 @@
       "memo": 260,
       "slot": "spotify",
       "live_check": "Creator shows Published Video. Public Spotify embed verified show, title, playable video and 130303 ms. Both public 60-second previews decoded and matched original sound. Complete dated transcript accepted in Creators. Listener-page caption verification pending."
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 262,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-11 11:56 AM ET",
+      "url_or_id": "https://open.spotify.com/episode/48KfdoGBlw6N4gdG7X7vhM",
+      "sha256": "edcdd8acf68ecebfbd4b1a0ffa0b47086d9f368d492ae013a4021767ddaaf9c9",
+      "go_reference": "Edgar in GbotV1 chat 2026-12-10 7:41 PM ET: 'Video all three'",
+      "memo": 262,
+      "slot": "spotify",
+      "live_check": "Creator confirmed publication. Public native Spotify embed confirms show, title, playable video, 96.703 seconds. Complete dated transcript was entered in the native form. Public description verification pending."
      }
     ],
     "go_from_edgar": true
