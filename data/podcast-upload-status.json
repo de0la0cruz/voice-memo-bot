@@ -2093,6 +2093,19 @@
       "memo": 163,
       "slot": "spotify",
       "live_check": "Spotify for Creators wizard published (creators episode 0d4BIWP4uwVdfHQuorbgMd); public embed HTTP 200, title match 'Voice Memo 163', show Edgar's Life, \"duration\":207400 ms, hasVideo true"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 164,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-10 09:05 PM ET",
+      "url_or_id": "https://open.spotify.com/episode/6ojB3eFS7n25zfufTGZtkL",
+      "sha256": "25cc322bfe440a26581f61b6281e29c752574d2897ceac861707b6b15db6aaf4",
+      "go_reference": "Edgar in GbotV1 chat 2026-12-10 7:41 PM ET: 'Video all three'",
+      "memo": 164,
+      "slot": "spotify",
+      "live_check": "Spotify for Creators wizard published (creators episode 6ojB3eFS7n25zfufTGZtkL); public embed HTTP 200, title match 'Voice Memo 164', show Edgar's Life, \"duration\":178120 ms, hasVideo true"
      }
     ],
     "go_from_edgar": true
