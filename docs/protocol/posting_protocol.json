@@ -173,13 +173,13 @@
     "evidence": "Mini assigned ordinary Facebook account retains STOP_facebook: Advanced Protection account-security prompt. Reconcile native warning before ordinary release."
    },
    "threads": {
-    "status": "WORKING",
-    "evidence": "Verified owner account and creation control on assigned Mini Chrome Dec 11. Historical removal notices were recorded; stop on any current posting warning.",
-    "verified_on": "2026-12-11T07:21:00"
+    "status": "STOPPED",
+    "evidence": "Assigned Mini publisher recorded STOP_threads on December 11 at 11:35 ET. The signed-in profile displayed a native removal notice for four November posts. No new submit occurred. Preserve this account STOP pending reconciliation."
    },
    "truthsocial": {
-    "status": "NO_ROUTE",
-    "evidence": "Assigned ordinary adapter is disabled; retain the missing slot for the authorized account."
+    "status": "WORKING",
+    "verified_on": "2026-12-11T11:48:00",
+    "evidence": "Assigned Mini default Chrome: signed-in @daidalos identity, owner Edit profile, enabled Compose; no live warning or STOP. Latest individual memo #171 matches https://truthsocial.com/@daidalos/posts/117733422315125142. A later compilation is a separate post."
    }
   },
   "no_dated_post_evidence": {
