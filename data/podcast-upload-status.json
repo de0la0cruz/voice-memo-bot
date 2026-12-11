@@ -2889,6 +2889,19 @@
       "memo": 259,
       "slot": "spotify",
       "live_check": "Spotify for Creators wizard published (creators episode 0QU0GnllSISQCv52iqdRks); public embed HTTP 200, title match 'Voice Memo 259', show Edgar's Life, \"duration\":56320 ms, hasVideo true"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "spotify",
+      "episode": 260,
+      "format": "video/mp4",
+      "uploaded_et": "2026-12-11 11:42 AM ET",
+      "url_or_id": "https://open.spotify.com/episode/3xTLrt2tWS9ATqOAcOPii0",
+      "sha256": "72d3f7b605470a19bfb6d88eb737fbb00b2f31e45ca955b22e898954de3fee3e",
+      "go_reference": "Edgar in this chat on December 11, 2026: post YouTube Shorts 32, 35, 37 and Spotify video 260 now.",
+      "memo": 260,
+      "slot": "spotify",
+      "live_check": "Creator shows Published Video. Public Spotify embed verified show, title, playable video and 130303 ms. Both public 60-second previews decoded and matched original sound. Complete dated transcript accepted in Creators. Listener-page caption verification pending."
      }
     ],
     "go_from_edgar": true
