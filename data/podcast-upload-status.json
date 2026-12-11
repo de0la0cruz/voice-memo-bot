@@ -163,6 +163,19 @@
       "memo": 26,
       "slot": "youtube_short",
       "live_check": "oembed title match, author @Daidalos_Zeus; /shorts/ page HTTP 200 canonical /shorts/v1k4Gwn6OFI; playability OK, lengthSeconds 104, isPrivate false, isUnlisted false"
+     },
+     {
+      "show": "Edgar's Life",
+      "platform": "youtube",
+      "episode": 28,
+      "format": "video/mp4 (YouTube Short, 1080x1920)",
+      "uploaded_et": "2026-12-11 08:35 AM ET",
+      "url_or_id": "https://youtube.com/shorts/Y7hsh3l8FZE",
+      "sha256": "13e127291584c09263380c803a6f88f5463a760ae86344f92965cc8b96f4af45",
+      "go_reference": "Edgar, December 11, 2026 in this chat: run GbotV1 from this chat and post YouTube Short 28 and Spotify video 259 now.",
+      "memo": 28,
+      "slot": "youtube_short",
+      "live_check": "oembed title match, author @Daidalos_Zeus; /shorts/ page HTTP 200 canonical /shorts/Y7hsh3l8FZE; playability OK, lengthSeconds 54, isPrivate false, isUnlisted false"
      }
     ],
     "go_from_edgar": true
