@@ -24,3 +24,9 @@
 - **Partial routes:** "Post what's ready now". Post each gate-selected memo to the channels that work today (X, FB, IG @pure_atheologist, Threads, Bluesky, Truth Social, Spotify video, YouTube podcast and Short) and record it as partly covered; fill Apple and IG @edgar.dela.cruz once Edgar signs in. The gate's MATRIX NO_ROUTE rule needs a deliberate, logged change (outside Layer 1) for this; the Studio posting lane makes it.
 - **Chrome:** "Studio Chrome, now". The Studio posting lane (session local_db2e3197) stays the only voice-memo poster; the mini sessions do not post voice memos.
 - **Still Edgar's to do:** sign in to Apple Podcasts Connect and make IG @edgar.dela.cruz available in the Studio Chrome.
+
+## Answered in chat, 2026-12-10 (relayed by session local_0d3cdc63; recorded 2026-12-11 7:30 AM ET, append-only)
+
+- **Already-posted memos that the privacy screen would hold:** asked "Should the 32 already-posted memos that the screen would hold stay up, or come down?", Edgar answered **"Leave them up"**. Nothing is taken down; those posts stand. The screen (`data/privacy-screen.v2.jsonl`) still applies to everything not yet posted.
+  - Count note: the question said 32. On 2026-12-11 7:28 AM ET the audit ledger shows 36 posted memos with a HOLD row (12, 21, 22, 23, 30, 31, 42, 44, 48, 53, 55, 56, 67, 100, 115, 116, 120, 140, 157, 161, 165, 170, 172, 174, 190, 199, 200, 203, 204, 205, 228, 246, 247, 248, 252, 255). Any HOLD memo first posted after Edgar's answer is not covered by it.
+- **Open conflict for Edgar (not resolved here):** the 2026-12-11 section above records "Video all three" for Apple with no re-seal, while commit eb72355 (same minute) re-sealed the gate at v1.1.0 with Apple audio only (MP3). The two cannot both hold.
