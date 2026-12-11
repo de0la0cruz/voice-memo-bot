@@ -16,3 +16,11 @@
 - **IG reel 224:** "repost as well as all others on fb". Read as: repost memo 224 with a compliant photo, and post it on Facebook like the others. Delete nothing.
 - **Privacy screen ("Screen first"):** each memo's transcript is screened before posting (third parties, identifiers, therapy, legal, child content, slurs). Flagged memos are held for Edgar; screen file `data/privacy-screen.v1.jsonl` (built by session local_3fcce3e0).
 - **Still Edgar's to do:** sign in to Apple Podcasts Connect (signed out at the 2026-12-10 ~8:45 AM ET check) and make Instagram @edgar.dela.cruz available in the de0la0cruz Chrome (active account is @pure_atheologist).
+
+## Answered in the Claude UI, 2026-12-11 ~7:30 AM ET (mini session, relayed append-only)
+
+- **Apple Podcasts format:** "Video all three". Confirms the Dec 10 7:41 PM ET order: Apple Podcasts, Spotify and YouTube all get video (YouTube as two posts: a Short and a separate podcast video). This **supersedes** the Dec 10 morning "Apple audio only (new)" answer above. Layer 1 (Dec 9) already says Apple = podcast video, so **no re-seal is needed**; the gate stays sealed at 5981c233acca.
+- **Pace:** "50 memos/day" in gap-fill order. Stop on any limit, warning, removal or 429.
+- **Partial routes:** "Post what's ready now". Post each gate-selected memo to the channels that work today (X, FB, IG @pure_atheologist, Threads, Bluesky, Truth Social, Spotify video, YouTube podcast and Short) and record it as partly covered; fill Apple and IG @edgar.dela.cruz once Edgar signs in. The gate's MATRIX NO_ROUTE rule needs a deliberate, logged change (outside Layer 1) for this; the Studio posting lane makes it.
+- **Chrome:** "Studio Chrome, now". The Studio posting lane (session local_db2e3197) stays the only voice-memo poster; the mini sessions do not post voice memos.
+- **Still Edgar's to do:** sign in to Apple Podcasts Connect and make IG @edgar.dela.cruz available in the Studio Chrome.
