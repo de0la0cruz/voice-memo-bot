@@ -178,7 +178,23 @@
       "live_check": "oembed title match, author @Daidalos_Zeus; /shorts/ page HTTP 200 canonical /shorts/Y7hsh3l8FZE; playability OK, lengthSeconds 54, isPrivate false, isUnlisted false"
      }
     ],
-    "go_from_edgar": true
+    "go_from_edgar": true,
+    "playlist_memberships": [
+     {
+      "event": "playlist_membership_verified",
+      "ts_et": "2026-12-11 08:47 AM ET",
+      "memo": 159,
+      "platform": "youtube_podcast",
+      "slot": "youtube_podcast",
+      "show": "Edgar's Life",
+      "video_id": "zE0nT7RneR8",
+      "playlist_id": "PLRFPerr2wmFQ",
+      "url": "https://www.youtube.com/watch?v=zE0nT7RneR8&list=PLRFPerr2wmFQ",
+      "new_upload": false,
+      "verification": "Existing regular video selected by exact ID in Studio and confirmed on the public podcast playlist across 2 pages. Total entries 156 to 157.",
+      "driver": "chrome_applescript_gbot"
+     }
+    ]
    },
    "spotify": {
     "uploads": [
