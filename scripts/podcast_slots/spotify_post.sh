@@ -1,14 +1,34 @@
 #!/bin/bash
 # spost.sh MEMO : own new tab -> Spotify wizard, upload, fill, Next, Publish now; prints creators episode id
-M=$1; B=~/tmp/vm-posts/gbotv1-podcast-20261210; D=$B/spotify$M; cd $D || exit 1; A=~/tmp/vm-posts/gbotv1-20261210/activate.scpt
+ASSETS="$(cd "$(dirname "$0")/assets" && pwd)" || exit 7
+M=$1; B=~/tmp/vm-posts/gbotv1-podcast-20261210; D=$B/spotify$M; cd "$D" || exit 1; A=~/tmp/vm-posts/gbotv1-20261210/activate.scpt
+case "$M" in ''|*[!0-9]*) exit 2;; esac
+sed "s/__MEMO__/$M/g" "$ASSETS/spotify_list.template.js" > "$D/has.js" || exit 7
 [ -e live.txt ] && { echo "live.txt exists"; exit 9; }
 grep -q "\"memo\": $M," ~/Desktop/voice-memo-bot/data/podcast-upload-status.json && python3 -c "
 import json,sys;d=json.load(open('/Users/edgardelacruz/Desktop/voice-memo-bot/data/podcast-upload-status.json'));sys.exit(0 if any(u.get('memo')==$M for u in d['shows'][\"Edgar's Life\"]['spotify']['uploads']) else 1)" && { echo "ALREADY IN LEDGER"; exit 9; }
-T=$(bash ~/tmp/vm-posts/gbotv1-20261210/newtab.sh "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episodes"); echo $T > tab.txt; sleep 12
-p(){ osascript $A $T >/dev/null; osascript $B/peek.scpt "$1" $T 2>/dev/null; }
-h=$(p $D/has.js); echo "$h"; echo "$h" | grep -q "has=$M:true" && { echo "ON LIST - skip"; exit 9; }
-echo "$h" | grep -q "creators.spotify.com/pod/show" || { echo "NOT SIGNED IN?"; exit 7; }
-p $B/sp_new.js; sleep 7
+if [ -s eid.txt ]; then echo "Existing episode ID requires native verification"; exit 9; fi
+if [ -s tab.txt ]; then
+  T=$(cat tab.txt)
+else
+  T=$(bash ~/tmp/vm-posts/gbotv1-20261210/newtab.sh "https://creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episodes") || exit 7
+  echo "$T" > tab.txt
+fi
+p(){ osascript $A "$T" >/dev/null; osascript $B/peek.scpt "$1" "$T" 2>/dev/null; }
+h=''
+for probe in {1..16}; do
+  h=$(osascript "$B/peek.scpt" "$D/has.js" "$T" 2>/dev/null)
+  case "$h" in *"has=$M:true"*) echo "ON LIST - skip"; exit 9;; *"has=$M:false"*"creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episodes"*) break;; esac
+  if [ "$probe" = 2 ] || [ "$probe" = 9 ]; then
+    osascript "$B/peek.scpt" "$ASSETS/sp_retry_list.js" "$T" 2>/dev/null
+  fi
+  sleep 4
+done
+echo "$h"
+case "$h" in *"has=$M:false"*"creators.spotify.com/pod/show/0B5nj9Hxzdt25swEY6RskV/episodes"*) ;; *) echo "Episode list unavailable. No new episode created."; exit 7;; esac
+new=$(p "$B/sp_new.js"); echo "$new"
+case "$new" in *"/episode/wizard"*) ;; *) echo "New episode form unavailable"; exit 7;; esac
+sleep 7
 NCH=$(ls chunk*.js | wc -l | tr -d ' ')
 for i in $(seq 0 $((NCH-1))); do r=$(osascript $B/peek.scpt $D/chunk$i.js $T 2>/dev/null); [ "$r" = "c$i" ] || { echo "chunk $i -> $r"; exit 2; }; done
 p $D/attach.js; 
@@ -19,5 +39,9 @@ f=$(p $D/fill.js); echo "$f"; sleep 3; fa=$(p $B/sp_alert.js); echo "$fa" | grep
 sleep 2; p $B/sp_next2.js; sleep 8
 p $B/sp_dom.js | grep -q "Review and publish" || { echo "NOT ON REVIEW"; exit 5; }
 r=$(p $B/sp_pub.js); echo "$r"; [ "$r" = "clicked publish" ] || exit 6
-sleep 12; p $B/sp_state.js | grep -o "Episode published![^/]*/[^/]*/[^/]*" | head -1
+sleep 12
+confirmed=$(p "$B/sp_state.js" | grep -o "Episode published![^/]*/[^/]*/[^/]*" | head -1)
+[ -n "$confirmed" ] || { echo "Publication submitted; reconcile the existing episode ID"; exit 5; }
+echo "$confirmed"
+printf '%s\n' "$EID" > published.flag
 echo "EID=$EID"
