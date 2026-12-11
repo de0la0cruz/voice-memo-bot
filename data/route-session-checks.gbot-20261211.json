@@ -1,0 +1,25 @@
+{
+ "schema": "voice-memo-bot.route-session-check/v1",
+ "checked_by": "gbot lane (read-only; no posting, no sign-in, no account switching)",
+ "checked_et": "2026-12-11 07:18-07:21 AM ET",
+ "host": "Mac mini (ec55850d), Google Chrome Default profile",
+ "method": "Mini Chrome has 'Allow JavaScript from Apple Events' off, so pages were read via macOS accessibility and window screenshots of one window this lane opened (closed afterwards). Existing tabs were not touched.",
+ "checks": [
+  {
+   "target": "instagram_2",
+   "account_required": "@edgar.dela.cruz",
+   "result": "NOT_VERIFIED_WRONG_ACTIVE_ACCOUNT",
+   "evidence": "instagram.com home sidebar Profile link is labelled \"pure_atheologist's profile picture\"; instagram.com/accounts/edit/ shows Edit profile for pure_atheologist (AntiGod_ : NotGod). Session is live and 'New post' is present, but the active Instagram account on Mini Chrome is @pure_atheologist. @edgar.dela.cruz appears only as a followed story/feed author. Switching accounts was not attempted.",
+   "screenshot": "~/tmp/vm-posts/gbot-20261211-mini/ig_edit_win_s.png (Mini)"
+  },
+  {
+   "target": "threads",
+   "account_required": "@pure_atheologist",
+   "result": "SESSION_LIVE",
+   "evidence": "threads.com/@pure_atheologist shows the owner's 'Edit profile' and 'Insights', the left nav with the create (+) button, and a logged-in notification count (9+). A 'What happened - We removed some content or messages' notice lists 4 posts removed for 'Nudity or sexual activity' (Nov 6 - Nov 29, 2026 UTC); not dismissed.",
+   "screenshot": "~/tmp/vm-posts/gbot-20261211-mini/threads_win_s.png (Mini)"
+  }
+ ],
+ "gate_effect": "none. protocol_gate.py decides routes only from a ledger post within 7 days or docs/protocol/posting_protocol.json routes.overrides; it does not read this file. No override was written: overrides change gate behaviour and are a protocol-config decision for Edgar. instagram_2 could not be verified anyway.",
+ "note": "Threads removals for nudity/sexual activity are recorded for Edgar's awareness; relevant to the strict no-nudity visual rules."
+}
