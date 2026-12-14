@@ -37,3 +37,38 @@
 - **gbot lane from now on:** **"Stop gbot (Recommended)"**. Only the posting lane (session local_db2e3197) posts, and only memos the privacy screen marks CLEAN. Session local_0d3cdc63 is locating the gbot process; the posting lane does not stop it without Edgar's word in its own session.
 - **Apple format: NOT answered.** The video/audio conflict recorded above stands. Nothing is posted to Apple until Edgar settles it.
 - **Open, awaiting Edgar's confirmation in the posting lane's session:** a second relay (session local_3962df7b, 7:29 AM ET) reports "Take both down" for memo 255 on Facebook and memo 228 on YouTube and Instagram. It arrived within minutes of "Leave them up" for the already-posted held memos. No post has been hidden or removed.
+
+## Answered in chat, 2026-12-14 (relayed by session local_c6a20247 in its own words, "faithful"; recorded by Air session 9ca24be1, append-only)
+
+Relay caveat: this is a paraphrase passed between sessions, not Edgar's verbatim text. Gate and config changes stay with the posting lane, which confirms them with Edgar in its own session before acting.
+
+**Posting format**
+- **Apple = VIDEO, not audio-only.** Replaces Amendment 1 (eb72355, v1.1.0 audio-only). Video goes out by RSS feed, and also to YouTube and Spotify. Settles the Apple conflict recorded above. Layer 1 was re-sealed at v1.1.0 with audio-only, so a deliberate re-seal is needed (posting lane).
+- **Episode video:** silent footage plus the voice-memo audio, enhanced for clarity. Visuals come from Edgar's Apple Photos: videos and stills of him that relate to the memo's content.
+- **Visual order:** random. Never two similar images or two similar videos back to back. Pick visuals with no nudity (Threads removals).
+- **Partly used clips:** record the unused part in a ledger (for example, 3 min used of a 10-min clip) so a later round can use it. Leftover parts don't need to be used in order.
+- **Podcasts (Apple and Spotify)** start from memo 1. Check the YouTube podcast for which memos are already there.
+- **Caption or description** wherever allowed: title, date, author, optional TL;DR, then the transcript. Cut at each platform's character limit (for example Instagram). Facebook is nearly unlimited. Threads: as few posts in the thread as possible, each filled to the limit.
+- **Social:** post forward from each channel's last memo in this format, and fill in the memos not yet posted, in the same format.
+
+**Accounts** (Edgar signs in himself; never enter passwords)
+- Facebook: AntiGod NotGod. Threads: same as Facebook.
+- Instagram: @edgar.dela.cruz and @pure_atheologist.
+- Bluesky: edgarinthemoment.
+- YouTube Shorts and podcast: Daidalos_Zeus (main Gmail).
+- Apple: main Apple ID (same Gmail).
+- Spotify: the edgar.delacruz9 Gmail; username given as "Trauer".
+
+**Decisions**
+- **Yes, post to every other channel now while Apple is blocked.** Write the logged exception in `posting_protocol.json`; Apple is unblocked later. (Posting lane writes it.)
+- **Apple Podcasts Connect:** Edgar will sign in himself. Tell him which host, and open the sign-in page there.
+- **Truth Social:** dropped for now.
+- **IG @edgar.dela.cruz:** Edgar says the Studio Chrome is already signed in. Use the existing sign-in. If it really isn't signed in, open the page and tell him. Don't stop on this.
+- **X:** yes.
+- **Spotify:** fix the 55 descriptions that came from the wrong transcripts.
+- **YouTube:** add the 69 uploads to the podcast playlist.
+- **Short for memo 27:** keep holding it.
+- **Pace:** 50 memos a day; stop at any warning. Keep a ledger of what is posted and what isn't.
+
+**Models**
+- Mini Ollama: open to the other machines over Tailscale. Done 2026-12-14 (`http://100.127.206.115:11434` through Tailscale Serve; Wi-Fi left closed, Edgar: "No, Tailscale only").
